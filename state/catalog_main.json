@@ -6594,6 +6594,7 @@
    "low_max_d": "2026-11-27",
    "max": 300,
    "min": 300,
+   "miss": 1,
    "name": "Cerium Vest Men's",
    "price": 300,
    "seen": [
