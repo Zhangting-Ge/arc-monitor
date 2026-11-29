@@ -570,6 +570,24 @@ def test_colour_level_sale_and_new_colour_on_main():
     assert _pushes_after(cfg, sdir, site, t + timedelta(minutes=10)) == []      # 不重复推
 
 
+def test_restock_flapping_pushed_once():
+    """最后几件库存时状态来回跳（11/27 Cerium SV Vest 的情况）：3 小时内只推一次补货。"""
+    cfg, sdir, site, t = _baseline()
+    M = "arcteryx.com"
+    slug = "mens/gamma-mx-hoody-8485"
+    black = [c["label"] for c in site._product(M, slug)["colourOptions"] if c["label"] == "Black"][0]
+    pushes = []
+    for i, st in enumerate(["OutOfStock", "LowStock", "OutOfStock", "LowStock", "OutOfStock", "LowStock"]):
+        site.stock_override[(M, slug, black, "M")] = st
+        pushes += [p.title for w, p in _pushes_after(cfg, sdir, site, t + timedelta(minutes=10 * i)) if w == "我"]
+    assert sum("补货了" in x for x in pushes) == 1, pushes
+    site.stock_override[(M, slug, black, "M")] = "OutOfStock"
+    _pushes_after(cfg, sdir, site, t + timedelta(hours=4))
+    site.stock_override[(M, slug, black, "M")] = "InStock"
+    later = [p.title for w, p in _pushes_after(cfg, sdir, site, t + timedelta(hours=4, minutes=10)) if w == "我"]
+    assert any("补货了" in x for x in later), later        # 过了 3 小时再补货，照常提醒
+
+
 def test_config_checks():
     from arcmon.config import ConfigError, load_config
     d = tempfile.mkdtemp()

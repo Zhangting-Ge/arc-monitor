@@ -28,6 +28,7 @@ PROMO_END_CONFIRM_MIN = 35  # 活动价回升要持续这么久才算结束（�
 PROMO_REANNOUNCE_HOURS = 48 # 活动结束后这么久内又「开始」，视为同一场活动，不再推送
 MISS_TO_REMOVE = 3          # 连续几次不在列表里才算下架
 BRIEF_GONE_HOURS = 6        # 下架不到这么久又回来，多半是数据抖动或短暂售罄，不推「重新上架」
+RESTOCK_QUIET_HOURS = 3     # 同一件关注商品补货提醒后，这么久内又「卖空→补货」不再重复推送
 BANNER_SITES = ("outlet",)  # 监控首页横幅的站点
 # 查尺码时服装优先：这些通常没有 S/M/L 尺码
 NON_APPAREL = re.compile(r"\b(shoe|boot|hat|cap|toque|beanie|glove|mitten|sock|backpack|pack|bag|belt|"
@@ -379,8 +380,15 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                     events.append({"t": t, "type": "watch_match", **base})
                 continue
             gained = sorted(set(cur["a"]) - set(prev.get("a") or []))
+            if prev.get("pushed_at"):
+                cur["pushed_at"] = prev["pushed_at"]
             if gained:
-                events.append({"t": t, "type": "watch_restock", "gained": gained, **base,
+                # 最后几件库存时，加购/取消会让状态在有货、无货之间来回跳，几小时内只推一次
+                quiet = bool(prev.get("pushed_at")) and prev["pushed_at"] >= (
+                    now - timedelta(hours=RESTOCK_QUIET_HOURS)).isoformat(timespec="seconds")
+                if not quiet:
+                    cur["pushed_at"] = t
+                events.append({"t": t, "type": "watch_restock", "gained": gained, **base, "quiet": quiet,
                                "low": any(g in cur["low"] for g in gained)})
             elif cur["a"] and prev.get("p") and cur["p"] and cur["p"] < prev["p"] - 0.005:
                 events.append({"t": t, "type": "watch_price", "old_price": prev["p"], **base})
@@ -527,7 +535,8 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
     for sub in cfg.subscribers:
         if initial.get(sub.name):
             bark.send(sub, initial_push(initial[sub.name]))
-        mine = [e for e in watch_events if e["sub"] == sub.name and e["type"] != "watch_soldout"]
+        mine = [e for e in watch_events if e["sub"] == sub.name and e["type"] != "watch_soldout"
+                and not e.get("quiet")]
         for p in watch_pushes(mine):
             bark.send(sub, p)
         watched = {(e["site"], e["slug"]) for e in mine}

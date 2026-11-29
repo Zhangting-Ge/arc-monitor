@@ -33,11 +33,10 @@ subscribers:
 
     # 关注清单：M 码黑色有货 / 补货 / 降价时单独推送（会穿透专注模式）
     watch:
-      - name: Cerium SV Vest 黑色 M
-        keywords: [cerium sv vest]      # 正价站和奥莱都盯，奥莱上了也会提醒
-        gender: mens
+      - name: Thorium Jacket 黑色 S
+        url: https://arcteryx.com/de/en/shop/mens/thorium-jacket-0695
         colours: [Black]
-        sizes: [M]
+        sizes: [S]
 
   # ---------------- 朋友：去掉下面每行开头的 "# " 启用，并添加同名 Secret ----------------
   # - name: 朋友A
