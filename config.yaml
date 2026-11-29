@@ -31,12 +31,13 @@ subscribers:
       gender: mens                    # 只推男款（配件、背包这类不分男女的照推）
       sizes: [M]                      # 推送里标出 M 码哪些颜色有货，M 有货的排前面
 
-    # 关注清单：M 码黑色有货 / 补货 / 降价时单独推送（会穿透专注模式）
-    watch:
-      - name: Thorium Jacket 黑色 S
-        url: https://arcteryx.com/de/en/shop/mens/thorium-jacket-0695
-        colours: [Black]
-        sizes: [S]
+    # 关注清单：指定款式/颜色/尺码有货、补货、降价时单独推送（会穿透专注模式）
+    # 目前没有在盯的单品。要加的话照下面的格式写：
+    #   - name: Thorium Jacket 黑色 S
+    #     url: https://arcteryx.com/de/en/shop/mens/thorium-jacket-0695
+    #     colours: [Black]
+    #     sizes: [S]
+    watch: []
 
   # ---------------- 朋友：去掉下面每行开头的 "# " 启用，并添加同名 Secret ----------------
   # - name: 朋友A
