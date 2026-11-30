@@ -565,11 +565,14 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
     for sub in cfg.subscribers:
         if not sub.feed.sizes:
             continue
-        for e in events:
-            if (e["type"] in ("new_product", "back_in_catalog", "price_drop", "colour_sale", "new_colour")
-                    and sub.feed.wants(e)
-                    and not (e["type"] == "price_drop" and e["site"] in promo_sites)):
-                feed_keys.append((e["site"], e["slug"]))
+        wanted = [e for e in events
+                  if e["type"] in ("new_product", "back_in_catalog", "price_drop", "colour_sale", "new_colour")
+                  and sub.feed.wants(e)
+                  and not (e["type"] == "price_drop" and e["site"] in promo_sites)]
+        # 各颜色价格不一样的新配色 / 上新优先查详情：不查就说不清新颜色本身打不打折
+        wanted.sort(key=lambda e: not (e["type"] in ("new_colour", "new_product")
+                                       and (e.get("max") or 0) > (e.get("min") or 0) + 0.005))
+        feed_keys += [(e["site"], e["slug"]) for e in wanted]
         for e in events:
             if e["type"] == "promo_start" and e["site"] in sub.feed.promo:
                 prods = catalogs[e["site"]]

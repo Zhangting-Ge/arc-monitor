@@ -44,11 +44,45 @@ def zhe(price, base) -> str:
 
 
 def price_text(lo, hi=None, regular=None) -> str:
-    s = eur(lo) + ("起" if hi is not None and hi > lo else "")
+    """单一价格：€320（8折，原价€400）。各颜色价格不同：€320–€400（最低8折，原价€400）。"""
     z = zhe(lo, regular)
-    if z:
-        s += f"（{z}，原价{eur(regular)}）"
-    return s
+    if hi is not None and lo is not None and hi > lo + 0.005:
+        return f"{eur(lo)}–{eur(hi)}" + (f"（最低{z}，原价{eur(regular)}）" if z else "")
+    return eur(lo) + (f"（{z}，原价{eur(regular)}）" if z else "")
+
+
+def colour_price_of(detail: dict | None, colours: list[str]) -> dict[str, float]:
+    """详情页里这几个颜色各自的价格（取该颜色所有尺码的最低价）。查不到的颜色不出现在结果里。"""
+    out: dict[str, float] = {}
+    if not detail:
+        return out
+    want = set(colours)
+    for v in detail["variants"]:
+        if v["colour"] in want and v.get("price") is not None:
+            out[v["colour"]] = min(out.get(v["colour"], v["price"]), v["price"])
+    return out
+
+
+def new_colour_text(ev: dict, detail: dict | None) -> str:
+    """新配色本身的价格。不能拿整款的最低价当新配色的价格：别的颜色在打折，新配色往往是原价。"""
+    names = ev["new_colours"]
+    lo, hi, regular = ev.get("min"), ev.get("max"), ev.get("price")
+    own = colour_price_of(detail, names)
+    if own:
+        groups: dict = defaultdict(list)
+        for c in names:
+            groups[own.get(c)].append(c)
+        parts = []
+        for pr, cs in groups.items():
+            if pr is None:
+                parts.append(f"{'、'.join(cs)}（价格没查到）")
+            else:
+                z = zhe(pr, regular)
+                parts.append(f"{'、'.join(cs)}（" + (f"{eur(pr)}，{z}，原价{eur(regular)}" if z else f"原价 {eur(pr)}") + "）")
+        return "；".join(parts)
+    if hi is not None and lo is not None and hi > lo + 0.005:
+        return f"{'、'.join(names)}（这款各颜色 {eur(lo)}–{eur(hi)}，新配色的价格没查到）"
+    return f"{'、'.join(names)}，现价 {price_text(lo, hi, regular)}"
 
 
 def _clip(body: str) -> str:
@@ -135,8 +169,7 @@ def feed_line(ev: dict, avail: list[str] | None = None, sizes: list[str] | None 
         head = (f"🏷️ {ev['name']} 更多颜色打折：最高价 {eur(ev['old_max'])}→{eur(ev['max'])}，"
                 f"现价 {price_text(ev['min'], ev['max'], ev['price'])}")
     elif t == "new_colour":
-        head = (f"🎨 {ev['name']} 新配色：{'、'.join(ev['new_colours'])}，"
-                f"现价 {price_text(ev['min'], ev['max'], ev['price'])}")
+        head = f"🎨 {ev['name']} 新配色：{new_colour_text(ev, detail)}"
     else:
         head = f"{t} {ev.get('name')}"
     extra = []

@@ -582,8 +582,39 @@ def test_colour_level_sale_and_new_colour_on_main():
     body = "\n".join(p.body for w, p in sent if w == "我")
     print("\n" + body)
     assert f"{mixed['marketingName']} 更多颜色打折" in body, body
-    assert f"{plain['marketingName']} 新配色：Brand New Teal，现价" in body, body
+    assert f"{plain['marketingName']} 新配色：Brand New Teal（原价 {_eur(plain['priceRange']['regularPrice'])}）" in body, body
     assert _pushes_after(cfg, sdir, site, t + timedelta(minutes=10)) == []      # 不重复推
+
+
+def _eur(x):
+    return f"€{x:.0f}" if float(x).is_integer() else f"€{x:.2f}"
+
+
+def test_new_colour_at_full_price_on_discounted_product():
+    """2026-11-30 真实情况：Gamma MX Hoody 5 个颜色 8 折，新上的 Night Shade 是原价。
+    推送不能说新配色打 8 折（之前拿整款最低价当新配色价格）。"""
+    M = "arcteryx.com"
+    cfg, sdir = _no_url_rules()
+    site = FakeSite()
+    hoody = site.find(M, "mens/gamma-mx-hoody-8485")
+    for i, c in enumerate([c["label"] for c in hoody["colourOptions"]] + ["Night Shade", "Ultima"]):
+        site.colour_price[(M, hoody["slug"], c)] = 320 if i < 5 else 400
+    hoody["priceRange"].update(minDiscountPrice=320, maxDiscountPrice=400)
+    cfg, sdir, site, t = _baseline(cfg, sdir, site=site)
+    hoody["colourOptions"].append({"label": "Night Shade", "badges": [{"code": "newcolour"}], "selected": False})
+    sent = _pushes_after(cfg, sdir, site, t)
+    body = "\n".join(p.body for w, p in sent if w == "我")
+    print("\n" + body)
+    line = next(x for x in body.splitlines() if "Gamma MX Hoody Men's 新配色" in x)
+    assert line.endswith("新配色：Night Shade（原价 €400）"), line
+    assert "原价：" in body and "Night Shade" in body.split("原价：")[1].splitlines()[0], body
+
+    # 详情页没查到时：只给整款的价格区间，明说新配色价格不确定
+    cfg.max_detail_pages = 0
+    hoody["colourOptions"].append({"label": "Ultima", "badges": [{"code": "newcolour"}], "selected": False})
+    sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=10))
+    body = "\n".join(p.body for w, p in sent if w == "我")
+    assert "新配色：Ultima（这款各颜色 €320–€400，新配色的价格没查到）" in body, body
 
 
 def _no_url_rules():
