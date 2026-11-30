@@ -55,7 +55,7 @@ jobs:
 
       - name: 临时诊断
         continue-on-error: true
-        run: python tools/dump_listing.py "gamma mx"
+        run: python tools/dump_listing.py
 
       - name: 保存状态
         if: always()
