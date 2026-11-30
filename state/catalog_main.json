@@ -101,6 +101,7 @@
     "24K Black",
     "Blurple / Kasumi",
     "Lt Renegade / Rose",
+    "Mongoose / Rune",
     "Nucleus / Mongoose",
     "Orca",
     "Solitude / Arctic Silk",
@@ -122,6 +123,7 @@
     "24K Black",
     "Blurple / Kasumi",
     "Lt Renegade / Rose",
+    "Mongoose / Rune",
     "Nucleus / Mongoose",
     "Orca",
     "Solitude / Arctic Silk",
@@ -298,6 +300,7 @@
   },
   "X000007423": {
    "colours": [
+    "Alpine Rose",
     "Black",
     "Blurple",
     "Shincha"
@@ -315,6 +318,7 @@
    "name": "Mallow Toque",
    "price": 55,
    "seen": [
+    "Alpine Rose",
     "Black",
     "Blurple",
     "Shincha"
@@ -353,7 +357,7 @@
    ],
    "gender": "unisex",
    "id": "X000007449",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Carrier-45-Gear-Tote-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Carrier-45-Gear-Tote-Black.jpg",
    "is_new": false,
    "low": 200,
    "low_d": "2026-11-20",
@@ -377,7 +381,7 @@
    ],
    "gender": "unisex",
    "id": "X000007469",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Carrier-40-Duffle-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Carrier-40-Duffle-Black.jpg",
    "is_new": false,
    "low": 260,
    "low_d": "2026-11-20",
@@ -626,7 +630,8 @@
    "colours": [
     "Black",
     "Bracken",
-    "Cloud"
+    "Cloud",
+    "Ultima"
    ],
    "gender": "mens",
    "id": "X000008446",
@@ -643,7 +648,8 @@
    "seen": [
     "Black",
     "Bracken",
-    "Cloud"
+    "Cloud",
+    "Ultima"
    ],
    "since": "2026-11-20",
    "slug": "mens/kyanite-hoody-8446"
@@ -653,7 +659,8 @@
     "Black",
     "Blurple",
     "Cloud",
-    "Mongoose"
+    "Mongoose",
+    "Ultima"
    ],
    "gender": "mens",
    "id": "X000008447",
@@ -671,7 +678,8 @@
     "Black",
     "Blurple",
     "Cloud",
-    "Mongoose"
+    "Mongoose",
+    "Ultima"
    ],
    "since": "2026-11-20",
    "slug": "mens/kyanite-jacket-8447"
@@ -734,6 +742,7 @@
     "Aquaculture",
     "Blurple",
     "Bracken",
+    "Ultima",
     "White Light"
    ],
    "gender": "mens",
@@ -753,6 +762,7 @@
     "Aquaculture",
     "Blurple",
     "Bracken",
+    "Ultima",
     "White Light"
    ],
    "since": "2026-11-20",
@@ -764,6 +774,7 @@
     "Black/Multi",
     "Kasumi",
     "Larch",
+    "Mongoose",
     "White Light / White"
    ],
    "gender": "womens",
@@ -783,6 +794,7 @@
     "Black/Multi",
     "Kasumi",
     "Larch",
+    "Mongoose",
     "White Light / White"
    ],
    "since": "2026-11-20",
@@ -849,6 +861,7 @@
     "Bracken / Mongoose",
     "Cloud",
     "Dark Jade",
+    "Night Shade",
     "Sea Salt",
     "Spotlight"
    ],
@@ -870,6 +883,7 @@
     "Bracken / Mongoose",
     "Cloud",
     "Dark Jade",
+    "Night Shade",
     "Sea Salt",
     "Spotlight"
    ],
@@ -1015,6 +1029,7 @@
     "Dark Jade",
     "Headwaters",
     "Kasumi",
+    "Night Shade",
     "Nucleus",
     "Renegade",
     "Rune",
@@ -1039,6 +1054,7 @@
     "Dark Jade",
     "Headwaters",
     "Kasumi",
+    "Night Shade",
     "Nucleus",
     "Renegade",
     "Rune",
@@ -1137,6 +1153,7 @@
     "Kasumi / Blurple",
     "Lodestar",
     "Mantis",
+    "Mistline",
     "Nucleus / Mongoose",
     "Renegade / Rocket",
     "Rune / Sea Salt",
@@ -1162,6 +1179,7 @@
     "Kasumi / Blurple",
     "Lodestar",
     "Mantis",
+    "Mistline",
     "Nucleus / Mongoose",
     "Renegade / Rocket",
     "Rune / Sea Salt",
@@ -1200,7 +1218,7 @@
    ],
    "gender": "mens",
    "id": "X000009316",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Cronin-Cotton-Pant-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Cronin-Cotton-Pant-Black.jpg",
    "is_new": false,
    "low": 200,
    "low_d": "2026-11-20",
@@ -1228,7 +1246,7 @@
    ],
    "gender": "womens",
    "id": "X000009318",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Clarkia-Cotton-Wide-Leg-Pant-W-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Clarkia-Cotton-Wide-Leg-Pant-W-Black.jpg",
    "is_new": false,
    "low": 200,
    "low_d": "2026-11-20",
@@ -1327,6 +1345,7 @@
     "Black",
     "Cloud",
     "Dark Jade",
+    "Night Shade",
     "Stratus"
    ],
    "gender": "mens",
@@ -1345,6 +1364,7 @@
     "Black",
     "Cloud",
     "Dark Jade",
+    "Night Shade",
     "Stratus"
    ],
    "since": "2026-11-20",
@@ -1352,10 +1372,12 @@
   },
   "X000009452": {
    "colours": [
+    "Alpine Rose",
     "Arctic Silk II",
     "Black",
     "Bracken",
     "Larch",
+    "Mistline",
     "Pineberry"
    ],
    "gender": "womens",
@@ -1371,10 +1393,12 @@
    "name": "Atom Hoody Women's",
    "price": 280,
    "seen": [
+    "Alpine Rose",
     "Arctic Silk II",
     "Black",
     "Bracken",
     "Larch",
+    "Mistline",
     "Pineberry"
    ],
    "since": "2026-11-20",
@@ -1386,6 +1410,7 @@
     "Arctic Silk",
     "Black",
     "Blurple",
+    "Mistline",
     "Mongoose",
     "Renegade / Rocket"
    ],
@@ -1406,6 +1431,7 @@
     "Arctic Silk",
     "Black",
     "Blurple",
+    "Mistline",
     "Mongoose",
     "Renegade / Rocket"
    ],
@@ -1472,7 +1498,7 @@
    ],
    "gender": "womens",
    "id": "X000009468",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Beta-Pant-W-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Beta-Pant-W-Black.jpg",
    "is_new": false,
    "low": 300,
    "low_d": "2026-11-20",
@@ -1994,6 +2020,7 @@
     "Headwaters",
     "Larch",
     "Mongoose / Bracken",
+    "Night Shade",
     "Solitude",
     "Spotlight",
     "Stone Red",
@@ -2020,6 +2047,7 @@
     "Headwaters",
     "Larch",
     "Mongoose / Bracken",
+    "Night Shade",
     "Solitude",
     "Spotlight",
     "Stone Red",
@@ -2290,7 +2318,7 @@
    ],
    "gender": "unisex",
    "id": "X000009660",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Alpha-SL-30-Backpack-White-Light.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Alpha-SL-30-Backpack-White-Light.jpg",
    "is_new": false,
    "low": 400,
    "low_d": "2026-11-20",
@@ -2542,7 +2570,7 @@
    ],
    "gender": "mens",
    "id": "X000009834",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Konseal-Shoe-Black-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Konseal-Shoe-Black-Black.jpg",
    "is_new": false,
    "low": 190,
    "low_d": "2026-11-20",
@@ -3027,7 +3055,8 @@
     "Black",
     "Blurple",
     "Bracken",
-    "Cloud"
+    "Cloud",
+    "Sea Salt"
    ],
    "gender": "mens",
    "id": "X000009902",
@@ -3045,7 +3074,8 @@
     "Black",
     "Blurple",
     "Bracken",
-    "Cloud"
+    "Cloud",
+    "Sea Salt"
    ],
    "since": "2026-11-20",
    "slug": "mens/atom-sv-hoody-9902"
@@ -3054,7 +3084,8 @@
    "colours": [
     "Black / Mongoose",
     "Blurple / Blk Sapphire",
-    "Mantis / Dark Jade"
+    "Mantis / Dark Jade",
+    "Vitality / Black"
    ],
    "gender": "mens",
    "id": "X000009903",
@@ -3071,7 +3102,8 @@
    "seen": [
     "Black / Mongoose",
     "Blurple / Blk Sapphire",
-    "Mantis / Dark Jade"
+    "Mantis / Dark Jade",
+    "Vitality / Black"
    ],
    "since": "2026-11-20",
    "slug": "mens/rush-jacket-9903"
@@ -3157,6 +3189,7 @@
   "X000009914": {
    "colours": [
     "Black",
+    "Cloud",
     "Dark Jade"
    ],
    "gender": "mens",
@@ -3173,6 +3206,7 @@
    "price": 900,
    "seen": [
     "Black",
+    "Cloud",
     "Dark Jade"
    ],
    "since": "2026-11-20",
@@ -3236,7 +3270,8 @@
     "Dark Jade",
     "Dk Stratus",
     "Rune",
-    "Sea Salt"
+    "Sea Salt",
+    "Ultima"
    ],
    "gender": "mens",
    "id": "X000009929",
@@ -3255,7 +3290,8 @@
     "Dark Jade",
     "Dk Stratus",
     "Rune",
-    "Sea Salt"
+    "Sea Salt",
+    "Ultima"
    ],
    "since": "2026-11-20",
    "slug": "mens/emblem-fleece-full-zip-hoody-9929"
@@ -3572,7 +3608,7 @@
    ],
    "gender": "womens",
    "id": "X000009970",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Konseal-Shoe-W-Black-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Konseal-Shoe-W-Black-Black.jpg",
    "is_new": false,
    "low": 190,
    "low_d": "2026-11-20",
@@ -3598,7 +3634,7 @@
    ],
    "gender": "womens",
    "id": "X000009972",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Konseal-GTX-Shoe-W-Black-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Konseal-GTX-Shoe-W-Black-Black.jpg",
    "is_new": false,
    "low": 220,
    "low_d": "2026-11-20",
@@ -3915,7 +3951,7 @@
    ],
    "gender": "mens",
    "id": "X000010037",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Rho-LT-Bottom-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Rho-LT-Bottom-Black.jpg",
    "is_new": false,
    "low": 100,
    "low_d": "2026-11-20",
@@ -4384,7 +4420,7 @@
    ],
    "gender": "womens",
    "id": "X000010222",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Jogger-W-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Emblem-Fleece-Jogger-W-Black.jpg",
    "is_new": false,
    "low": 84,
    "low_d": "2026-11-20",
@@ -5073,6 +5109,7 @@
     "Aquaculture",
     "Arctic Silk",
     "Black",
+    "Bracken",
     "Nucleus"
    ],
    "gender": "mens",
@@ -5091,6 +5128,7 @@
     "Aquaculture",
     "Arctic Silk",
     "Black",
+    "Bracken",
     "Nucleus"
    ],
    "since": "2026-11-20",
@@ -5319,7 +5357,7 @@
    ],
    "gender": "unisex",
    "id": "X000010348",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Alpha-FL-20-Backpack-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Alpha-FL-20-Backpack-Black.jpg",
    "is_new": false,
    "low": 250,
    "low_d": "2026-11-20",
@@ -5342,7 +5380,7 @@
    ],
    "gender": "unisex",
    "id": "X000010349",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Alpha-FL-30-Backpack-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Alpha-FL-30-Backpack-Black.jpg",
    "is_new": false,
    "low": 280,
    "low_d": "2026-11-20",
@@ -5361,7 +5399,8 @@
   "X000010350": {
    "colours": [
     "24K Black",
-    "Dark Jade"
+    "Dark Jade",
+    "Night Shade"
    ],
    "gender": "unisex",
    "id": "X000010350",
@@ -5377,7 +5416,8 @@
    "price": 50,
    "seen": [
     "24K Black",
-    "Dark Jade"
+    "Dark Jade",
+    "Night Shade"
    ],
    "since": "2026-11-20",
    "slug": "index-10-gear-organizer-0350"
@@ -5433,6 +5473,7 @@
   "X000010358": {
    "colours": [
     "Aquaculture",
+    "Black",
     "Dark Jade",
     "Kasumi",
     "Lt Renegade",
@@ -5442,7 +5483,7 @@
    ],
    "gender": "unisex",
    "id": "X000010358",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Heliad-15-Backpack-Sea-Salt.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Heliad-15-Backpack-Black.jpg",
    "is_new": false,
    "low": 64,
    "low_d": "2026-11-30",
@@ -5454,6 +5495,7 @@
    "price": 80,
    "seen": [
     "Aquaculture",
+    "Black",
     "Dark Jade",
     "Kasumi",
     "Lt Renegade",
@@ -5655,7 +5697,7 @@
    ],
    "gender": "mens",
    "id": "X000010391",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Beta-Pant-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Beta-Pant-Black.jpg",
    "is_new": false,
    "low": 300,
    "low_d": "2026-11-20",
@@ -5679,7 +5721,7 @@
    ],
    "gender": "mens",
    "id": "X000010393",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Jogger-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Emblem-Fleece-Jogger-Black.jpg",
    "is_new": false,
    "low": 84,
    "low_d": "2026-11-20",
@@ -5866,11 +5908,12 @@
    "colours": [
     "Aquaculture AC",
     "Black",
+    "Dark Jade",
     "Mongoose"
    ],
    "gender": "mens",
    "id": "X000010450",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Sabre-Pant-Black.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Sabre-Pant-Dark-Jade.jpg",
    "is_new": false,
    "low": 600,
    "low_d": "2026-11-20",
@@ -5883,6 +5926,7 @@
    "seen": [
     "Aquaculture AC",
     "Black",
+    "Dark Jade",
     "Mongoose"
    ],
    "since": "2026-11-20",
@@ -6329,6 +6373,7 @@
   "X000010499": {
    "colours": [
     "Black/Black",
+    "Mid Bracken/Cloud",
     "SL Velocity/Passport Grey"
    ],
    "gender": "womens",
@@ -6345,6 +6390,7 @@
    "price": 300,
    "seen": [
     "Black/Black",
+    "Mid Bracken/Cloud",
     "SL Velocity/Passport Grey"
    ],
    "since": "2026-11-20",
@@ -6358,7 +6404,7 @@
    ],
    "gender": "womens",
    "id": "X000010502",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Konseal-Trek-Boot-W-Mid-Bracken-Void.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Konseal-Trek-Boot-W-Mid-Bracken-Void.jpg",
    "is_new": true,
    "low": 280,
    "low_d": "2026-11-20",
@@ -6435,7 +6481,7 @@
    ],
    "gender": "mens",
    "id": "X000010505",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-Aura-Shoe-Black-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Kragg-Aura-Shoe-Black-Black.jpg",
    "is_new": false,
    "low": 140,
    "low_d": "2026-11-20",
@@ -6455,6 +6501,7 @@
   "X000010507": {
    "colours": [
     "Black/Black",
+    "SL Ultima/Graphite",
     "Tatsu/Black"
    ],
    "gender": "mens",
@@ -6471,6 +6518,7 @@
    "price": 300,
    "seen": [
     "Black/Black",
+    "SL Ultima/Graphite",
     "Tatsu/Black"
    ],
    "since": "2026-11-20",
@@ -6554,7 +6602,8 @@
     "Black",
     "Black Sapphire",
     "Dark Jade",
-    "Larch"
+    "Larch",
+    "Mongoose"
    ],
    "gender": "mens",
    "id": "X000010521",
@@ -6573,7 +6622,8 @@
     "Black",
     "Black Sapphire",
     "Dark Jade",
-    "Larch"
+    "Larch",
+    "Mongoose"
    ],
    "since": "2026-11-20",
    "slug": "mens/cerium-hoody-0521"
@@ -6732,6 +6782,7 @@
    "colours": [
     "Black",
     "Blurple",
+    "Mistline",
     "Mongoose"
    ],
    "gender": "womens",
@@ -6749,6 +6800,7 @@
    "seen": [
     "Black",
     "Blurple",
+    "Mistline",
     "Mongoose"
    ],
    "since": "2026-11-20",
@@ -6878,13 +6930,15 @@
   },
   "X000010561": {
    "colours": [
+    "Alpine Rose",
+    "Black",
     "Bracken",
     "Kasumi",
     "Lt Renegade"
    ],
    "gender": "womens",
    "id": "X000010561",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Gamma-Hoody-W-Lt-Renegade.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Gamma-Hoody-W-Black.jpg",
    "is_new": false,
    "low": 300,
    "low_d": "2026-11-20",
@@ -6895,6 +6949,8 @@
    "name": "Gamma Hoody Women's",
    "price": 300,
    "seen": [
+    "Alpine Rose",
+    "Black",
     "Bracken",
     "Kasumi",
     "Lt Renegade"
@@ -6981,7 +7037,8 @@
     "Aquaculture",
     "Black",
     "Black Sapphire",
-    "Larch"
+    "Larch",
+    "Mongoose"
    ],
    "gender": "mens",
    "id": "X000010579",
@@ -6999,7 +7056,8 @@
     "Aquaculture",
     "Black",
     "Black Sapphire",
-    "Larch"
+    "Larch",
+    "Mongoose"
    ],
    "since": "2026-11-20",
    "slug": "mens/cerium-jacket-0579"
@@ -7474,6 +7532,7 @@
    "colours": [
     "Black",
     "Blurple",
+    "Bracken",
     "Sea Salt"
    ],
    "gender": "mens",
@@ -7491,6 +7550,7 @@
    "seen": [
     "Black",
     "Blurple",
+    "Bracken",
     "Sea Salt"
    ],
    "since": "2026-11-20",
@@ -7600,6 +7660,7 @@
    "colours": [
     "Aquaculture AC / Stratus",
     "Black",
+    "Dark Jade",
     "Mantis / Dark Jade"
    ],
    "gender": "mens",
@@ -7617,6 +7678,7 @@
    "seen": [
     "Aquaculture AC / Stratus",
     "Black",
+    "Dark Jade",
     "Mantis / Dark Jade"
    ],
    "since": "2026-11-20",
@@ -7806,11 +7868,12 @@
    "colours": [
     "Black",
     "Stratus",
+    "Ultima",
     "White Light"
    ],
    "gender": "mens",
    "id": "X000010703",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-Cotton-V6-Shirt-SS-Black.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-Cotton-V6-Shirt-SS-Ultima.jpg",
    "is_new": true,
    "low": 80,
    "low_d": "2026-11-20",
@@ -7823,6 +7886,7 @@
    "seen": [
     "Black",
     "Stratus",
+    "Ultima",
     "White Light"
    ],
    "since": "2026-11-20",
@@ -7858,7 +7922,7 @@
    ],
    "gender": "unisex",
    "id": "X000010705",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Aerios-35-Backpack-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Aerios-35-Backpack-Black.jpg",
    "is_new": false,
    "low": 250,
    "low_d": "2026-11-20",
@@ -8098,6 +8162,54 @@
    "since": "2026-11-20",
    "slug": "auris-bucket-hat-0721"
   },
+  "X000010722": {
+   "colours": [
+    "Kasumi / Violectric",
+    "Void / Black"
+   ],
+   "gender": "unisex",
+   "id": "X000010722",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Rho-Neck-Gaiter-Keyline-Grotto-Print-Void-Black.jpg",
+   "is_new": false,
+   "low": 50,
+   "low_d": "2026-11-30",
+   "low_max": 50,
+   "low_max_d": "2026-11-30",
+   "max": 50,
+   "min": 50,
+   "name": "Rho Neck Gaiter - Keyline Grotto Print",
+   "price": 50,
+   "seen": [
+    "Kasumi / Violectric",
+    "Void / Black"
+   ],
+   "since": "2026-11-30",
+   "slug": "rho-neck-gaiter-keyline-grotto-print-0722"
+  },
+  "X000010723": {
+   "colours": [
+    "Kasumi / Violectric",
+    "Void / Black"
+   ],
+   "gender": "unisex",
+   "id": "X000010723",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Rho-Toque-Keyline-Grotto-Print-Void-Black.jpg",
+   "is_new": false,
+   "low": 50,
+   "low_d": "2026-11-30",
+   "low_max": 50,
+   "low_max_d": "2026-11-30",
+   "max": 50,
+   "min": 50,
+   "name": "Rho Toque - Keyline Grotto Print",
+   "price": 50,
+   "seen": [
+    "Kasumi / Violectric",
+    "Void / Black"
+   ],
+   "since": "2026-11-30",
+   "slug": "rho-toque-keyline-grotto-print-0723"
+  },
   "X000010726": {
    "colours": [
     "Black Heather",
@@ -8129,6 +8241,7 @@
     "Black Heather",
     "Dark Jade Heather",
     "Mongoose Heather",
+    "Night Shade Heather",
     "Solitude Heather"
    ],
    "gender": "mens",
@@ -8147,6 +8260,7 @@
     "Black Heather",
     "Dark Jade Heather",
     "Mongoose Heather",
+    "Night Shade Heather",
     "Solitude Heather"
    ],
    "since": "2026-11-20",
@@ -8155,6 +8269,7 @@
   "X000010728": {
    "colours": [
     "Black Heather",
+    "Dark Jade Heather",
     "Mongoose Heather",
     "Solitude Heather"
    ],
@@ -8172,6 +8287,7 @@
    "price": 140,
    "seen": [
     "Black Heather",
+    "Dark Jade Heather",
     "Mongoose Heather",
     "Solitude Heather"
    ],
@@ -8181,11 +8297,13 @@
   "X000010729": {
    "colours": [
     "Black Heather",
+    "Night Shade Heather",
+    "Rune Heather",
     "Void Heather"
    ],
    "gender": "mens",
    "id": "X000010729",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Covert-1-2-Zip-Neck-Void-Heather.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Covert-1-2-Zip-Neck-Night-Shade-Heather.jpg",
    "is_new": false,
    "low": 160,
    "low_d": "2026-11-20",
@@ -8197,6 +8315,8 @@
    "price": 160,
    "seen": [
     "Black Heather",
+    "Night Shade Heather",
+    "Rune Heather",
     "Void Heather"
    ],
    "since": "2026-11-20",
@@ -8259,7 +8379,7 @@
    ],
    "gender": "mens",
    "id": "X000010732",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-Softshell-Pant-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Norvan-Softshell-Pant-Black.jpg",
    "is_new": true,
    "low": 240,
    "low_d": "2026-11-20",
@@ -8280,11 +8400,12 @@
    "colours": [
     "Arctic Silk / Solitude",
     "Black / Cloud",
+    "Blurple / Blk Sapphire",
     "Bracken / Larch"
    ],
    "gender": "mens",
    "id": "X000010733",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Cormac-Speed-Bird-Shirt-SS-Arctic-Silk-Solitude.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Cormac-Speed-Bird-Shirt-SS-Blurple-Blk-Sapphire.jpg",
    "is_new": true,
    "low": 80,
    "low_d": "2026-11-20",
@@ -8297,6 +8418,7 @@
    "seen": [
     "Arctic Silk / Solitude",
     "Black / Cloud",
+    "Blurple / Blk Sapphire",
     "Bracken / Larch"
    ],
    "since": "2026-11-20",
@@ -8307,6 +8429,7 @@
     "Alpine Rose Heather",
     "Arc Silk Hthr / Salt",
     "Black Heather",
+    "Mistline Heather",
     "Mongoose Heather",
     "Solitude Heather"
    ],
@@ -8326,6 +8449,7 @@
     "Alpine Rose Heather",
     "Arc Silk Hthr / Salt",
     "Black Heather",
+    "Mistline Heather",
     "Mongoose Heather",
     "Solitude Heather"
    ],
@@ -8365,11 +8489,12 @@
   "X000010737": {
    "colours": [
     "Black Heather",
+    "Mistline Heather",
     "Mongoose Heather"
    ],
    "gender": "womens",
    "id": "X000010737",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Covert-Pant-W-Mongoose-Heather.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Covert-Pant-W-Mistline-Heather.jpg",
    "is_new": true,
    "low": 180,
    "low_d": "2026-11-20",
@@ -8381,13 +8506,41 @@
    "price": 180,
    "seen": [
     "Black Heather",
+    "Mistline Heather",
     "Mongoose Heather"
    ],
    "since": "2026-11-20",
    "slug": "womens/covert-pant-0737"
   },
+  "X000010738": {
+   "colours": [
+    "Black",
+    "Blurple",
+    "Renegade"
+   ],
+   "gender": "womens",
+   "id": "X000010738",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-Cotton-Flow-State-Crew-Neck-Shirt-LS-W-Black.jpg",
+   "is_new": true,
+   "low": 90,
+   "low_d": "2026-11-30",
+   "low_max": 90,
+   "low_max_d": "2026-11-30",
+   "max": 90,
+   "min": 90,
+   "name": "Kragg Cotton Flow State Crew Neck Shirt LS Women's",
+   "price": 90,
+   "seen": [
+    "Black",
+    "Blurple",
+    "Renegade"
+   ],
+   "since": "2026-11-30",
+   "slug": "womens/kragg-cotton-flow-state-crew-neck-shirt-ls-0738"
+  },
   "X000010739": {
    "colours": [
+    "Aquaculture / Black",
     "Black / Violectric",
     "Bracken / Sea Salt",
     "Lt Renegade / Renegade"
@@ -8405,6 +8558,7 @@
    "name": "Kragg Cotton Since 1989 Crew Neck Shirt LS Women's",
    "price": 90,
    "seen": [
+    "Aquaculture / Black",
     "Black / Violectric",
     "Bracken / Sea Salt",
     "Lt Renegade / Renegade"
@@ -8520,13 +8674,14 @@
   },
   "X000010744": {
    "colours": [
+    "Aquaculture / White",
     "Black / Shincha",
     "Lt Renegade / Renegade",
     "White Light / Luminary"
    ],
    "gender": "womens",
    "id": "X000010744",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-Cotton-Dream-State-Crew-Neck-Shirt-SS-W-White-Light-Luminary.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-Cotton-Dream-State-Crew-Neck-Shirt-SS-W-Aquaculture-White.jpg",
    "is_new": true,
    "low": 80,
    "low_d": "2026-11-20",
@@ -8537,6 +8692,7 @@
    "name": "Kragg Cotton Dream State Crew Neck Shirt SS Women's",
    "price": 80,
    "seen": [
+    "Aquaculture / White",
     "Black / Shincha",
     "Lt Renegade / Renegade",
     "White Light / Luminary"
@@ -8798,6 +8954,28 @@
    "since": "2026-11-20",
    "slug": "womens/sidewinder-jacket-archive-0762"
   },
+  "X000010763": {
+   "colours": [
+    "Kasumi / Violectric"
+   ],
+   "gender": "womens",
+   "id": "X000010763",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Rho-Zip-Neck-Keyline-Grotto-Print-W-Kasumi-Violectric.jpg",
+   "is_new": false,
+   "low": 140,
+   "low_d": "2026-11-30",
+   "low_max": 140,
+   "low_max_d": "2026-11-30",
+   "max": 140,
+   "min": 140,
+   "name": "Rho Zip Neck - Keyline Grotto Print Women's",
+   "price": 140,
+   "seen": [
+    "Kasumi / Violectric"
+   ],
+   "since": "2026-11-30",
+   "slug": "womens/rho-zip-neck-keyline-grotto-print-0763"
+  },
   "X000010764": {
    "colours": [
     "Rune / Arctic Silk"
@@ -8869,11 +9047,12 @@
   "X000010804": {
    "colours": [
     "Black / Aquaculture AC",
+    "Blurple / Blk Sapphire",
     "Dark Jade / Black"
    ],
    "gender": "mens",
    "id": "X000010804",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Sidewinder-Jacket-Black-Aquaculture-AC.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Sidewinder-Jacket-Blurple-Blk-Sapphire.jpg",
    "is_new": true,
    "low": 850,
    "low_d": "2026-11-20",
@@ -8885,6 +9064,7 @@
    "price": 850,
    "seen": [
     "Black / Aquaculture AC",
+    "Blurple / Blk Sapphire",
     "Dark Jade / Black"
    ],
    "since": "2026-11-20",
@@ -8997,7 +9177,8 @@
   "X000010866": {
    "colours": [
     "Black",
-    "Mongoose"
+    "Mongoose",
+    "Stratus / Dk Stratus"
    ],
    "gender": "mens",
    "id": "X000010866",
@@ -9013,7 +9194,8 @@
    "price": 750,
    "seen": [
     "Black",
-    "Mongoose"
+    "Mongoose",
+    "Stratus / Dk Stratus"
    ],
    "since": "2026-11-20",
    "slug": "mens/beta-insulated-jacket-0866"
@@ -9023,6 +9205,7 @@
     "Black",
     "Black Sapphire",
     "Mongoose",
+    "Night Shade",
     "Sea Salt",
     "Vitality"
    ],
@@ -9042,6 +9225,7 @@
     "Black",
     "Black Sapphire",
     "Mongoose",
+    "Night Shade",
     "Sea Salt",
     "Vitality"
    ],
@@ -9054,6 +9238,7 @@
     "Black",
     "Blurple",
     "Lt Renegade",
+    "Mistline",
     "Mongoose",
     "Sea Salt / Arctic Silk"
    ],
@@ -9074,6 +9259,7 @@
     "Black",
     "Blurple",
     "Lt Renegade",
+    "Mistline",
     "Mongoose",
     "Sea Salt / Arctic Silk"
    ],
@@ -9513,6 +9699,7 @@
   "X000010936": {
    "colours": [
     "Black",
+    "Dark Jade",
     "Stratus",
     "Ultima"
    ],
@@ -9530,6 +9717,7 @@
    "price": 140,
    "seen": [
     "Black",
+    "Dark Jade",
     "Stratus",
     "Ultima"
    ],
@@ -9539,6 +9727,7 @@
   "X000010937": {
    "colours": [
     "Black",
+    "Dark Jade",
     "Stratus"
    ],
    "gender": "mens",
@@ -9555,6 +9744,7 @@
    "price": 120,
    "seen": [
     "Black",
+    "Dark Jade",
     "Stratus"
    ],
    "since": "2026-11-20",
@@ -9716,11 +9906,12 @@
    "colours": [
     "Black",
     "Cloud",
+    "Rune",
     "Vitality"
    ],
    "gender": "mens",
    "id": "X000010952",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Ralle-Insulated-Jacket-Cloud.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Ralle-Insulated-Jacket-Rune.jpg",
    "is_new": false,
    "low": 455,
    "low_d": "2026-11-30",
@@ -9733,6 +9924,7 @@
    "seen": [
     "Black",
     "Cloud",
+    "Rune",
     "Vitality"
    ],
    "since": "2026-11-20",
@@ -9796,7 +9988,7 @@
    ],
    "gender": "womens",
    "id": "X000010962",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Leutia-Pant-W-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Leutia-Pant-W-Black.jpg",
    "is_new": false,
    "low": 240,
    "low_d": "2026-11-20",
@@ -9903,6 +10095,7 @@
     "Aquaculture / Black Sapphire",
     "Black / Void",
     "Bracken / Sea Salt",
+    "Night Shade",
     "Renegade / Lt Renegade",
     "Shincha / Mantis",
     "Solitude / Void"
@@ -9923,6 +10116,7 @@
     "Aquaculture / Black Sapphire",
     "Black / Void",
     "Bracken / Sea Salt",
+    "Night Shade",
     "Renegade / Lt Renegade",
     "Shincha / Mantis",
     "Solitude / Void"
