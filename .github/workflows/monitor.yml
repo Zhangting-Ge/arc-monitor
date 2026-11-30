@@ -53,6 +53,10 @@ jobs:
           echo "mode=$MODE"
           python -m arcmon "$MODE"
 
+      - name: 临时诊断
+        continue-on-error: true
+        run: python tools/dump_listing.py "gamma mx"
+
       - name: 保存状态
         if: always()
         run: |
