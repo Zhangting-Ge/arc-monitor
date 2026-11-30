@@ -51,12 +51,15 @@ class Http:
             self._s.headers["User-Agent"] = UA
             self.engine = "requests"
 
-    def _pause(self):
-        wait = self._last + random.uniform(self.min_delay, self.max_delay) - time.monotonic()
+    def _pause(self, fast: bool = False):
+        lo, hi = (0.2, 0.5) if fast else (self.min_delay, self.max_delay)
+        wait = self._last + random.uniform(lo, hi) - time.monotonic()
         if wait > 0:
             time.sleep(wait)
 
-    def get(self, url: str, *, html: bool = False, referer: str | None = None) -> tuple[int, str]:
+    def get(self, url: str, *, html: bool = False, referer: str | None = None,
+            fast: bool = False) -> tuple[int, str]:
+        """fast=True：轻量的价格接口，请求间隔短一些。"""
         headers = {
             "Accept": ("text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
                        if html else "application/json, text/plain, */*"),
@@ -66,7 +69,7 @@ class Http:
             headers["Referer"] = referer
         err: Exception | None = None
         for attempt in range(3):
-            self._pause()
+            self._pause(fast)
             try:
                 r = self._s.get(url, headers=headers, timeout=20)
             except Exception as e:  # noqa: BLE001
@@ -228,6 +231,31 @@ class SiteClient:
             offset += pag.get("limit") or 100
             if offset > 3000:
                 raise FetchError("分页异常")
+
+    def prices(self, pid: str) -> dict | None:
+        """单个商品的实时价格 {price, min, max}。
+
+        列表接口给的价格经常滞后：只有部分颜色打折时，列表里还是全部原价（2026-11 Gamma MX Hoody
+        5 个颜色 8 折，列表一直显示 €400）。这个接口和详情页一致。商品不存在返回 None。
+        """
+        inp = {"json": {"country": self.country, "language": self.language, "modelSku": pid}}
+        url = (f"https://{self.host}/api/catalog.getProductPrices?input="
+               + quote(json.dumps(inp, separators=(",", ":"))))
+        status, text = self.http.get(url, referer=f"{self.base}/c/mens", fast=True)
+        try:
+            data = _parse_json(status, text, url)
+        except NotFound:
+            return None
+        try:
+            pr = data["result"]["data"]["json"]["productPrices"][pid]
+        except (KeyError, TypeError):
+            return None
+        regular, lo, hi = (_price(pr.get(k)) for k in ("regularPrice", "minDiscountPrice", "maxDiscountPrice"))
+        if regular is None:
+            return None
+        lo = regular if lo is None else lo
+        hi = lo if hi is None else hi
+        return {"price": regular, "min": lo, "max": max(hi, lo)}
 
     def catalog(self, categories: list[str]) -> dict[str, dict]:
         out: dict[str, dict] = {}

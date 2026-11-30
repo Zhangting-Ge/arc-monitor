@@ -19,6 +19,7 @@ log = logging.getLogger(__name__)
 FAIL_ALERT_AFTER = 3        # 连续失败几次才提醒（避免偶发网络抖动刷屏）
 ANOMALY_HOLD_RUNS = 2       # 商品数量剧变时先忽略几次，持续如此才接受为新基线
 DETAIL_TIME_BUDGET = 300    # 每次运行抓详情页最多花几秒（GitHub job 上限 10 分钟）
+PRICE_TIME_BUDGET = 150     # 每个站每次运行查实时价格最多花几秒
 DETAIL_MAX_CONSEC_ERR = 3   # 同一站点详情页连续出错几次就停止本次抓取
 LOW_PRICE_MEMORY_DAYS = 60  # 「新低价」的记忆期
 PROMO_SHARE = 0.3           # 多少比例的商品同时降价/涨价算「全场活动」开始/结束
@@ -146,6 +147,82 @@ def diff_catalog(site: str, prev: dict | None, cur: dict[str, dict], now: dateti
     return events, "", {"products": products, "removed": removed}
 
 
+# ======================= 实时价格校正 =======================
+def _triple(p: dict) -> list:
+    return [p.get("price"), p.get("min"), p.get("max")]
+
+
+def refresh_prices(cfg: Config, state: State, client: SiteClient, site: str, cur: dict[str, dict],
+                   prev: dict | None, now: datetime) -> set[str]:
+    """列表接口的价格不可靠：只有部分颜色打折时它不更新。用价格接口校正有人关心的商品。
+
+    - 每次运行查一批：列表价变了的、还没查过的优先，其余按固定顺序轮流，几次运行覆盖全部
+    - 没轮到的商品沿用上次查到的实时价（前提是列表价没变），价格就不会在两种数据之间来回跳
+    - 第一次建立基线时把范围内的商品全部查一遍
+    返回「第一次查到、且和列表价不同」的商品：这是换了数据来源，不是网站此刻在改价，不计入全场活动判断。
+    """
+    feeds = cfg.price_scope(site)
+    if not feeds or cfg.price_checks_per_run <= 0:
+        return set()
+    cache: dict = state.prices.setdefault(site, {})
+    scope = sorted(pid for pid, p in cur.items()
+                   if any(f.gender is None or p.get("gender") in (f.gender, "unisex") for f in feeds))
+    prio = [pid for pid in scope if pid not in cache or cache[pid].get("l") != _triple(cur[pid])]
+    prio_set = set(prio)
+    rest = [pid for pid in scope if pid not in prio_set]
+    n = len(scope) if prev is None else cfg.price_checks_per_run
+    plan = prio[:n]
+    room = n - len(plan)
+    if rest and 0 < room < len(rest):
+        slot = int(os.environ.get("GITHUB_RUN_NUMBER") or now.timestamp() // 600)
+        cursor = (slot * room) % len(rest)
+        rest = rest[cursor:] + rest[:cursor]
+    plan += rest[:max(0, room)]
+
+    deadline = time.monotonic() + PRICE_TIME_BUDGET
+    checked, first = set(), set()
+    consec = 0
+    for pid in plan:
+        if time.monotonic() > deadline:
+            log.warning("%s 实时价格本次只查了 %d/%d 个（超时）", site, len(checked), len(plan))
+            break
+        try:
+            r = client.prices(pid)
+        except BlockedError as e:
+            log.warning("%s 价格接口被拦：%s", site, e)
+            break
+        except Exception as e:  # noqa: BLE001
+            consec += 1
+            log.warning("%s 查 %s 价格出错：%r", site, pid, e)
+            if consec >= DETAIL_MAX_CONSEC_ERR:
+                break
+            continue
+        consec = 0
+        checked.add(pid)
+        lt = _triple(cur[pid])
+        rt = None if r is None else _triple(r)
+        old = cache.get(pid) or {}
+        if rt is not None and rt != lt and old.get("r") is None:
+            first.add(pid)
+        cache[pid] = {"l": lt, "r": rt}
+
+    fixed = 0
+    for pid in scope:
+        c = cache.get(pid)
+        if not c or c.get("r") is None:
+            continue
+        if pid not in checked and c.get("l") != _triple(cur[pid]):
+            continue                                     # 列表价变了、本次没轮到复查：先用列表价
+        if c["r"] != _triple(cur[pid]):
+            fixed += 1
+        cur[pid]["price"], cur[pid]["min"], cur[pid]["max"] = c["r"]
+    known = set(cur) | set((prev or {}).get("products") or {})
+    for pid in [k for k in cache if k not in known]:
+        del cache[pid]
+    log.info("%s 实时价格：查了 %d 个，%d 个和列表价不同", site, len(checked), fixed)
+    return first
+
+
 # ======================= 全场活动（折上折）=======================
 def _median(xs: list[float]) -> float:
     xs = sorted(xs)
@@ -153,7 +230,8 @@ def _median(xs: list[float]) -> float:
     return xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
 
 
-def detect_promo(site: str, old: dict, cur: dict, meta: dict, now: datetime) -> list[dict]:
+def detect_promo(site: str, old: dict, cur: dict, meta: dict, now: datetime,
+                 ignore: set | None = None) -> list[dict]:
     """同一时段大量商品同时降价 → 全场活动开始；活动价持续回升 → 结束。
 
     - 开始：改价可能分几轮生效，在 PROMO_WINDOW_HOURS 内累计降价商品，够三成就算开始
@@ -168,7 +246,9 @@ def detect_promo(site: str, old: dict, cur: dict, meta: dict, now: datetime) -> 
     t = now.isoformat(timespec="seconds")
     promos = meta.get("promo") or {}
     st = dict(promos.get(site) or {"active": False})
-    down = {k: round(cur[k]["min"] / old[k]["min"], 3) for k in common if cur[k]["min"] < old[k]["min"] * 0.97}
+    ignore = ignore or set()
+    down = {k: round(cur[k]["min"] / old[k]["min"], 3) for k in common
+            if cur[k]["min"] < old[k]["min"] * 0.97 and k not in ignore}
     events: list[dict] = []
 
     if st.get("active"):
@@ -444,6 +524,11 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
             catalogs[site] = None
             continue
         prev = state.get_catalog(site)
+        try:
+            first_priced = refresh_prices(cfg, state, clients[site], site, cur, prev, now)
+        except Exception:  # noqa: BLE001
+            log.exception("%s 实时价格校正出错，本次用列表价", site)
+            first_priced = set()
         evs, note, snap = diff_catalog(site, prev, cur, now)
         if note == "anomaly":
             anomaly[site] = anomaly.get(site, 0) + 1
@@ -463,7 +548,7 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
         if note == "baseline":
             baseline_sites.append(f"{label} {len(cur)} 款")
         elif not note:
-            evs += detect_promo(site, prev["products"], snap["products"], state.meta, now)
+            evs += detect_promo(site, prev["products"], snap["products"], state.meta, now, ignore=first_priced)
         events += evs
         new_ids |= {(site, e["slug"]) for e in evs if e["type"] in ("new_product", "back_in_catalog")}
 

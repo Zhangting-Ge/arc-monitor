@@ -94,6 +94,9 @@
 
 - GitHub 定时任务最短间隔 5 分钟，整点前后经常延迟十几分钟。
 - 网站本身也有缓存：列表接口缓存 15 分钟（max-age 900），详情页的 CDN 缓存最长约 1 小时。
+- 列表接口的价格会滞后：只有部分颜色打折时，列表里经常还是全部原价（2026-11 的 Gamma MX Hoody 就是这样）。
+  所以正价站这类「有人关心降价」的商品，价格改用 `catalog.getProductPrices` 校正：每次运行查 `price_checks_per_run` 个（默认 80），
+  轮流覆盖，男款大约 30 分钟查完一圈。第一次校正出来的折扣只推降价，不算「全场打折开始」。
 
 适合关注奥莱上新、等打折、等自己的尺码补货。热门款几秒钟就卖空的抢购场景，这个工具不够快。
 
@@ -106,7 +109,7 @@
 **对策**（按顺序尝试）：
 
 1. 降低频率：cron 改成每 20～30 分钟。
-2. 把 `max_detail_pages` 调小（比如 15），减少每次的请求数。
+2. 把 `max_detail_pages` 调小（比如 15）、`price_checks_per_run` 调小（比如 40），减少每次的请求数。
 3. 改到自己电脑或 VPS 上运行（家庭宽带 IP 一般不会被拦）：
 
 ```bash
@@ -138,14 +141,14 @@ python tests/test_monitor.py        # 离线模拟：用真实抓到的接口数
 
 - **60 天无活动**：公开仓库 60 天没有任何活动时，GitHub 会停用定时任务。本项目在状态变化时会自动提交，通常不会触发；如果被停用，到 Actions 页点 Enable workflow 重新启用即可。
 - **网站改版**：接口结构变了程序就会失效，这时会收到抓取失败提醒，需要更新代码。
-- **克制使用**：每次运行约 14 个列表请求，再加最多 `max_detail_pages` 个详情页请求，请求之间有随机停顿。请勿把频率调得很高。仅供个人使用，请遵守网站条款。
+- **克制使用**：每次运行约 14 个列表请求，再加最多 `max_detail_pages` 个详情页请求和 `price_checks_per_run` 个价格请求，请求之间有随机停顿。请勿把频率调得很高。仅供个人使用，请遵守网站条款。
 
 ## 文件结构
 
 | 路径 | 作用 |
 |---|---|
 | `config.yaml` | 站点、订阅人、全站动态、关注清单 |
-| `arcmon/fetch.py` | 抓取：列表接口 `/api/catalog.getProductListingPage`、详情 `/_next/data/.../shop/<slug>.json` |
+| `arcmon/fetch.py` | 抓取：列表接口 `/api/catalog.getProductListingPage`、实时价格 `/api/catalog.getProductPrices`、详情 `/_next/data/.../shop/<slug>.json` |
 | `arcmon/monitor.py` | 对比快照、处理关注规则、日报、连接测试 |
 | `arcmon/notify.py` | 推送文案、Bark 发送 |
 | `arcmon/config.py` | 读取配置、匹配规则 |

@@ -206,6 +206,11 @@ class Config:
     categories: list[str]
     max_detail_pages: int
     subscribers: list[Subscriber]
+    price_checks_per_run: int = 80
+
+    def price_scope(self, site: str) -> list[Feed]:
+        """哪些人关心这个站的价格变化（降价 / 全场打折）。"""
+        return [s.feed for s in self.subscribers if site in s.feed.price_drops or site in s.feed.promo]
 
     @property
     def admins(self) -> list[Subscriber]:
@@ -311,4 +316,5 @@ def load_config(path: str = "config.yaml") -> Config:
         categories=[str(c).strip("/") for c in _list(raw.get("categories"))] or DEFAULT_CATEGORIES,
         max_detail_pages=int(raw.get("max_detail_pages", 40)),
         subscribers=subs,
+        price_checks_per_run=max(0, int(raw.get("price_checks_per_run", 80))),
     )

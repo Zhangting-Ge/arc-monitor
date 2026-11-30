@@ -96,7 +96,33 @@ def size_note(avail: list[str] | None, sizes: list[str]) -> str:
     return f"{label}有货：{'、'.join(avail)}" if avail else f"{label}无货"
 
 
-def feed_line(ev: dict, avail: list[str] | None = None, sizes: list[str] | None = None) -> str:
+def colour_prices(detail: dict | None) -> str:
+    """详情页里各颜色价格不一样时，写出哪些颜色打折、哪些原价。都一样就返回空串。"""
+    if not detail:
+        return ""
+    by: dict[str, list] = {}
+    for v in detail["variants"]:
+        if v.get("price") is None:
+            continue
+        by.setdefault(v["colour"], []).append(v["price"])
+    if not by:
+        return ""
+    lows = {c: min(ps) for c, ps in by.items()}
+    if len(set(lows.values())) < 2:
+        return ""
+    regular = max((v.get("regular") or 0) for v in detail["variants"]) or max(lows.values())
+    groups: dict = defaultdict(list)
+    for c, lo in lows.items():
+        groups[lo].append(c)
+    parts = []
+    for lo in sorted(groups):
+        z = zhe(lo, regular)
+        parts.append(f"{z or '原价'}：{'、'.join(groups[lo])}")
+    return "；".join(parts)
+
+
+def feed_line(ev: dict, avail: list[str] | None = None, sizes: list[str] | None = None,
+              detail: dict | None = None) -> str:
     t = ev["type"]
     if t == "new_product":
         head = f"🆕 {ev['name']} {price_text(ev['min'], ev['max'], ev['price'])}"
@@ -114,7 +140,10 @@ def feed_line(ev: dict, avail: list[str] | None = None, sizes: list[str] | None 
     else:
         head = f"{t} {ev.get('name')}"
     extra = []
-    if t in ("new_product", "back_in_catalog") and ev.get("colours"):
+    cp = colour_prices(detail)
+    if cp:
+        extra.append(cp)
+    elif t in ("new_product", "back_in_catalog") and ev.get("colours"):
         extra.append(f"颜色：{'、'.join(ev['colours'])}")
     note = size_note(avail, sizes or [])
     if note:
@@ -148,7 +177,8 @@ def feed_pushes(events: list[dict], country: str, language: str, more_hint: str,
         label = SITES[site]["label"]
         title = f"{label}：" + " · ".join(
             f"{_FEED_NAME[t]} {n}" for t, n in sorted(counts.items(), key=lambda kv: _FEED_ORDER[kv[0]]))
-        lines = [feed_line(e, avail_of(e), sizes) for e in evs[:MAX_FEED_ITEMS]]
+        lines = [feed_line(e, avail_of(e), sizes, details.get((e["site"], e["slug"])))
+                 for e in evs[:MAX_FEED_ITEMS]]
         if len(evs) > MAX_FEED_ITEMS:
             lines.append(f"…还有 {len(evs) - MAX_FEED_ITEMS} 款{more_hint}")
         base = f"https://{SITES[site]['host']}/{country}/{language}"

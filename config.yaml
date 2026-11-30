@@ -14,6 +14,10 @@ categories: [mens, womens, accessories, packs, footwear]
 # 关注规则匹配到的商品超过这个数时会分批轮流检查，数字越大越及时，但请求越多、越容易被拦。
 max_detail_pages: 40
 
+# 列表接口的价格会滞后（部分颜色打折时常常还显示原价），所以有人关心降价的站点会用价格接口逐个校正。
+# 每次运行查这么多个，轮流覆盖；数字越大越及时，但请求越多。
+price_checks_per_run: 80
+
 subscribers:
   # ---------------- 第一个人（你自己） ----------------
   - name: 我

@@ -37,6 +37,8 @@ class FakeSite:
         self.blocked = set()
         self.requests = []
         self.banner = "Just landed"
+        self.colour_price = {}  # (host, slug, colour) -> 详情页里这个颜色的折后价
+        self.real_price = {}  # (host, id) -> {"regularPrice", "minDiscountPrice", "maxDiscountPrice"}；不设就和列表一致
 
     # ---- 模拟修改 ----
     def find(self, host, slug):
@@ -94,7 +96,9 @@ class FakeSite:
                     h = int(hashlib.md5(f"{slug}{c}{s}".encode()).hexdigest(), 16) % 3
                     p["variants"].append({"colourId": str(i), "sizeId": s,
                                           "stockStatus": ["InStock", "LowStock", "OutOfStock"][h],
-                                          "price": pr["regularPrice"], "discountPrice": pr["minDiscountPrice"]})
+                                          "price": pr["regularPrice"],
+                                          "discountPrice": self.colour_price.get((host, slug, c),
+                                                                                 pr["minDiscountPrice"])})
         cmap = {str(c["id"]): c["label"] for c in p["colourOptions"]}
         smap = {str(o["value"]): o["label"] for o in p["sizeOptions"]["options"]}
         for v in p["variants"]:
@@ -103,7 +107,7 @@ class FakeSite:
                 v["stockStatus"] = self.stock_override[k]
         return p
 
-    def get(self, url, *, html=False, referer=None):
+    def get(self, url, *, html=False, referer=None, fast=False):
         self.requests.append(url)
         u = urlparse(url)
         host = u.netloc
@@ -117,6 +121,18 @@ class FakeSite:
             body = {"result": {"data": {"json": {"productList": page, "pagination": {
                 "hasMore": off + lim < len(items), "limit": lim, "offset": off, "totalCount": len(items)}}}}}
             return 200, json.dumps(body)
+        if u.path == "/api/catalog.getProductPrices":
+            sku = json.loads(parse_qs(u.query)["input"][0])["json"]["modelSku"]
+            pr = self.real_price.get((host, sku))
+            if pr is None:
+                for k, items in self.plp.items():
+                    if k.startswith(host + "|"):
+                        pr = next((x["priceRange"] for x in items if x["id"] == sku), None)
+                        if pr:
+                            break
+            if pr is None:
+                return 404, json.dumps({"error": {"json": {"message": f"Product {sku} not found."}}})
+            return 200, json.dumps({"result": {"data": {"json": {"productPrices": {sku: pr}}}}})
         if "/_next/data/" in u.path:
             bid = u.path.split("/_next/data/")[1].split("/")[0]
             if bid != BUILD:
@@ -568,6 +584,69 @@ def test_colour_level_sale_and_new_colour_on_main():
     assert f"{mixed['marketingName']} 更多颜色打折" in body, body
     assert f"{plain['marketingName']} 新配色：Brand New Teal，现价" in body, body
     assert _pushes_after(cfg, sdir, site, t + timedelta(minutes=10)) == []      # 不重复推
+
+
+def _no_url_rules():
+    cfg, sdir = _setup()
+    for sub in cfg.subscribers:
+        sub.watch = [w for w in sub.watch if not w.slug]
+    return cfg, sdir
+
+
+def test_stale_listing_partial_colour_sale():
+    """2026-11-30 真实情况：Gamma MX Hoody 5 个颜色 8 折，列表接口一直显示全部 €400。
+    要靠价格接口发现降价，推送里写出哪些颜色打折；之后不重复推，列表价追上来也不再推。"""
+    M = "arcteryx.com"
+    cfg, sdir = _no_url_rules()
+    cfg, sdir, site, t = _baseline(cfg, sdir)
+    hoody = site.find(M, "mens/gamma-mx-hoody-8485")
+    cols = [c["label"] for c in hoody["colourOptions"]]
+    sale, full = cols[:-2], cols[-2:]
+    site.real_price[(M, hoody["id"])] = {"currency": "EUR", "regularPrice": 400,
+                                          "minDiscountPrice": 320, "maxDiscountPrice": 400}
+    for c in sale:
+        site.colour_price[(M, hoody["slug"], c)] = 320
+    sent = _pushes_after(cfg, sdir, site, t, n=8)                  # 轮一圈
+    body = "\n".join(p.body for w, p in sent if w == "我")
+    print("\n" + body)
+    assert "Gamma MX Hoody Men's €400→€320（8折，原价€400）" in body, body
+    assert "8折：" + "、".join(sale) in body and "原价：" + "、".join(full) in body, body
+    assert not any("折上折" in p.title for w, p in sent)
+    t += timedelta(minutes=80)
+    assert _pushes_after(cfg, sdir, site, t, n=8) == []             # 不重复
+    hoody["priceRange"].update(minDiscountPrice=320)                # 列表价追上来了
+    t += timedelta(minutes=80)
+    assert _pushes_after(cfg, sdir, site, t, n=4) == []
+
+
+def test_price_source_switch_is_not_a_promo():
+    """第一次用价格接口校正时，一大批商品「变便宜」是换数据来源造成的：推降价，但不能当成全场打折开始。
+    校正完之后网站真的全场降价，仍然要识别出来。"""
+    M = "arcteryx.com"
+    cfg, sdir = _no_url_rules()
+    cfg, sdir, site, t = _baseline(cfg, sdir)
+    st = State(sdir)
+    st.prices = {}                                                  # 模拟旧版本状态：还没有价格缓存
+    st.save()
+    os.remove(os.path.join(sdir, "prices.json"))
+    mens = list({x["id"]: x for k, items in site.plp.items() if k.startswith(M + "|") for x in items
+                 if "Women's" not in x["marketingName"]
+                 and x["priceRange"]["minDiscountPrice"] == x["priceRange"]["regularPrice"]}.values())
+    for x in mens:
+        r = x["priceRange"]["regularPrice"]
+        site.real_price[(M, x["id"])] = {"regularPrice": r, "minDiscountPrice": round(r * 0.8, 2),
+                                          "maxDiscountPrice": r}
+    sent = _pushes_after(cfg, sdir, site, t, n=8)
+    titles = [p.title for w, p in sent]
+    assert any("降价" in x for x in titles), titles
+    assert not any("折上折开始" in x for x in titles), titles      # 换数据来源不算全场打折
+    t += timedelta(minutes=80)
+    for x in mens:                                                  # 真正的全场 7 折
+        r = x["priceRange"]["regularPrice"]
+        site.real_price[(M, x["id"])] = {"regularPrice": r, "minDiscountPrice": round(r * 0.7, 2),
+                                          "maxDiscountPrice": round(r * 0.7, 2)}
+    sent = _pushes_after(cfg, sdir, site, t, n=8)
+    assert any("正价站折上折开始" in p.title for w, p in sent), [p.title for w, p in sent]
 
 
 def test_restock_flapping_pushed_once():

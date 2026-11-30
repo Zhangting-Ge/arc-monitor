@@ -21,6 +21,8 @@ class State:
         self.catalog: dict[str, dict | None] = {}
         self.watch: dict = self._load("watch.json") or {}
         self.meta: dict = self._load("meta.json") or {}
+        # 实时价格缓存：{site: {pid: {"l": 列表价 [原价, 最低, 最高], "r": 实时价 [原价, 最低, 最高]}}}
+        self.prices: dict = self._load("prices.json") or {}
 
     def _path(self, name: str) -> str:
         return os.path.join(self.dir, name)
@@ -57,6 +59,8 @@ class State:
             changed.append("watch.json")
         if self._write("meta.json", self.meta):
             changed.append("meta.json")
+        if self.prices and self._write("prices.json", self.prices):
+            changed.append("prices.json")
         return changed
 
     # ---------- 事件日志（给每日汇总用） ----------
