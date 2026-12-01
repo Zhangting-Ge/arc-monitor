@@ -680,6 +680,39 @@ def test_price_source_switch_is_not_a_promo():
     assert any("正价站折上折开始" in p.title for w, p in sent), [p.title for w, p in sent]
 
 
+def test_rediscount_after_black_friday():
+    """黑五 8 折结束回到原价后，过一阵又打折（哪怕没低过黑五价）要推，并注明 60 天内最低价；
+    原价只持续一小会儿就又降回来（CDN 价格来回跳）不推。"""
+    M = "arcteryx.com"
+    cfg, sdir = _no_url_rules()
+    cfg, sdir, site, t = _baseline(cfg, sdir)
+    x = next(x for x in site.plp[f"{M}|mens/"]
+             if x["priceRange"]["minDiscountPrice"] == x["priceRange"]["regularPrice"] == x["priceRange"]["maxDiscountPrice"]
+             and "Men's" in x["marketingName"])
+    reg = x["priceRange"]["regularPrice"]
+    name = x["marketingName"]
+
+    def price(lo):
+        x["priceRange"].update(minDiscountPrice=lo, maxDiscountPrice=lo)
+
+    def body_at(when, n=1):
+        return "\n".join(p.body for w, p in _pushes_after(cfg, sdir, site, when, n=n) if w == "我")
+
+    price(reg * 0.8)                                         # 黑五 8 折：新低，推
+    assert f"{name} {_eur(reg)}→{_eur(reg * 0.8)}（8折" in body_at(t)
+    price(reg)                                               # 黑五结束
+    assert body_at(t + timedelta(days=1)) == ""
+    price(reg * 0.8)                                         # 原价才 1 小时就又 8 折：价格抖动，不推
+    assert body_at(t + timedelta(days=1, hours=1)) == ""
+    price(reg)
+    assert body_at(t + timedelta(days=1, hours=2)) == ""
+    price(reg * 0.9)                                         # 原价两天后 9 折：没低过黑五价，也要推
+    b = body_at(t + timedelta(days=3))
+    print("\n" + b)
+    assert f"{name} {_eur(reg)}→{_eur(reg * 0.9)}（9折，原价{_eur(reg)}），重新打折（60天内最低{_eur(reg * 0.8)}）" in b, b
+    assert body_at(t + timedelta(days=3, hours=1), n=3) == ""   # 不重复
+
+
 def test_restock_flapping_pushed_once():
     """最后几件库存时状态来回跳（11/27 Cerium SV Vest 的情况）：3 小时内只推一次补货。"""
     cfg, sdir, site, t = _baseline()

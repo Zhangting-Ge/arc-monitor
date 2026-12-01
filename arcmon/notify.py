@@ -165,6 +165,9 @@ def feed_line(ev: dict, avail: list[str] | None = None, sizes: list[str] | None 
     elif t == "price_drop":
         z = zhe(ev["min"], ev["price"])
         head = f"📉 {ev['name']} {eur(ev['old_min'])}→{eur(ev['min'])}" + (f"（{z}，原价{eur(ev['price'])}）" if z else "")
+        if ev.get("again"):
+            head += "，重新打折" + (f"（60天内最低{eur(ev['prev_low'])}）"
+                                if ev.get("prev_low") is not None and ev["prev_low"] < ev["min"] - 0.005 else "")
     elif t == "colour_sale":
         head = (f"🏷️ {ev['name']} 更多颜色打折：最高价 {eur(ev['old_max'])}→{eur(ev['max'])}，"
                 f"现价 {price_text(ev['min'], ev['max'], ev['price'])}")

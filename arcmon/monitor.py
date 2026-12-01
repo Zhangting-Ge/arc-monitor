@@ -21,6 +21,7 @@ ANOMALY_HOLD_RUNS = 2       # 商品数量剧变时先忽略几次，持续如�
 DETAIL_TIME_BUDGET = 300    # 每次运行抓详情页最多花几秒（GitHub job 上限 10 分钟）
 PRICE_TIME_BUDGET = 150     # 每个站每次运行查实时价格最多花几秒
 DETAIL_MAX_CONSEC_ERR = 3   # 同一站点详情页连续出错几次就停止本次抓取
+REDISCOUNT_AFTER_HOURS = 24  # 原价卖了至少这么久之后再打折，即使没低过近期最低价也推（黑五后的再次打折）
 LOW_PRICE_MEMORY_DAYS = 60  # 「新低价」的记忆期
 PROMO_SHARE = 0.3           # 多少比例的商品同时降价/涨价算「全场活动」开始/结束
 PROMO_MIN_COUNT = 10
@@ -54,11 +55,17 @@ def _ev(now: datetime, type_: str, site: str, p: dict, **extra) -> dict:
 
 
 # ======================= 全站目录对比 =======================
-def _fresh(p: dict, today: str) -> dict:
+def _at_full_price(p: dict) -> bool:
+    return p.get("min") is not None and p.get("price") is not None and p["min"] >= p["price"] - 0.005
+
+
+def _fresh(p: dict, today: str, now: datetime) -> dict:
     p["since"] = today
     p["seen"] = list(p["colours"])
     p["low"], p["low_d"] = p.get("min"), today
     p["low_max"], p["low_max_d"] = p.get("max"), today
+    if _at_full_price(p):
+        p["up_since"] = now.isoformat(timespec="seconds")
     return p
 
 
@@ -71,7 +78,7 @@ def diff_catalog(site: str, prev: dict | None, cur: dict[str, dict], now: dateti
     """
     today = now.astimezone(BERLIN).date().isoformat()
     if prev is None:
-        return [], "baseline", {"products": {k: _fresh(p, today) for k, p in cur.items()}, "removed": {}}
+        return [], "baseline", {"products": {k: _fresh(p, today, now) for k, p in cur.items()}, "removed": {}}
 
     old: dict = prev.get("products") or {}
     confirmed_old = {k for k, v in old.items() if not v.get("miss")}
@@ -92,7 +99,7 @@ def diff_catalog(site: str, prev: dict | None, cur: dict[str, dict], now: dateti
         if o is None:
             if pid in removed:
                 back = removed.pop(pid)
-                _fresh(n, today)
+                _fresh(n, today, now)
                 n["since"] = back.get("since", today)
                 n["seen"] = sorted(set(back.get("seen") or []) | set(n["colours"]))
                 gone_h = None
@@ -101,7 +108,7 @@ def diff_catalog(site: str, prev: dict | None, cur: dict[str, dict], now: dateti
                 events.append(_ev(now, "back_in_catalog", site, n, gone_since=back.get("removed"),
                                   brief=gone_h is not None and gone_h < BRIEF_GONE_HOURS))
             else:
-                _fresh(n, today)
+                _fresh(n, today, now)
                 events.append(_ev(now, "new_product", site, n))
             products[pid] = n
             continue
@@ -121,6 +128,18 @@ def diff_catalog(site: str, prev: dict | None, cur: dict[str, dict], now: dateti
                 events.append(_ev(now, "price_drop", site, n, old_min=o["min"]))
                 min_dropped = True
             n["low"], n["low_d"] = n["min"], today
+        # 重新打折：原价卖了一天以上又打折。没低过近 60 天最低价（比如黑五价）也推，并注明之前的最低价。
+        # 原价持续不到一天就又降回来的（CDN 价格来回跳）不推。
+        if _at_full_price(n):
+            n["up_since"] = o.get("up_since") or now.isoformat(timespec="seconds")
+        else:
+            n.pop("up_since", None)
+            up = o.get("up_since")
+            if (not min_dropped and up and n.get("min") is not None and o.get("min") is not None
+                    and n["min"] < o["min"] - 0.005
+                    and now - datetime.fromisoformat(up) >= timedelta(hours=REDISCOUNT_AFTER_HOURS)):
+                events.append(_ev(now, "price_drop", site, n, old_min=o["min"], again=True, prev_low=low))
+                min_dropped = True
         # 更多颜色打折：最低价没变、最高价创近期新低，说明原价的颜色也开始打折了
         low_max, low_max_d = o.get("low_max", o.get("max")), o.get("low_max_d", today)
         if low_max_d < low_cutoff:
