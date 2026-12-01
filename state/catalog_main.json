@@ -7489,7 +7489,7 @@
    "low_max": 160,
    "low_max_d": "2026-11-27",
    "max": 160,
-   "min": 128,
+   "min": 160,
    "name": "Mantis 26 Backpack",
    "price": 160,
    "seen": [
@@ -7697,8 +7697,8 @@
    "low_d": "2026-11-26",
    "low_max": 360,
    "low_max_d": "2026-11-27",
-   "max": 360,
-   "min": 360,
+   "max": 450,
+   "min": 450,
    "name": "Thorium Jacket Men's",
    "price": 450,
    "seen": [
@@ -7823,8 +7823,8 @@
    "low_d": "2026-11-20",
    "low_max": 49,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Kragg SL Cotton Jug Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -8337,7 +8337,7 @@
    "low_max": 100,
    "low_max_d": "2026-11-27",
    "max": 100,
-   "min": 70,
+   "min": 100,
    "name": "Norvan Downword Logo Shirt LS Men's",
    "price": 100,
    "seen": [
@@ -9218,7 +9218,7 @@
    "low_max": 400,
    "low_max_d": "2026-11-27",
    "max": 400,
-   "min": 320,
+   "min": 400,
    "name": "Beta Jacket Men's",
    "price": 400,
    "seen": [
@@ -9459,8 +9459,8 @@
    "low_d": "2026-11-20",
    "low_max": 245,
    "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
+   "max": 350,
+   "min": 350,
    "name": "Solano Jacket Men's",
    "price": 350,
    "seen": [
@@ -9641,8 +9641,8 @@
    "low_d": "2026-11-20",
    "low_max": 560,
    "low_max_d": "2026-11-27",
-   "max": 560,
-   "min": 560,
+   "max": 700,
+   "min": 700,
    "name": "Alpha Jacket Men's",
    "price": 700,
    "seen": [
@@ -9763,8 +9763,8 @@
    "low_d": "2026-11-20",
    "low_max": 168,
    "low_max_d": "2026-11-27",
-   "max": 168,
-   "min": 168,
+   "max": 240,
+   "min": 240,
    "name": "Serratus Pant Men's",
    "price": 240,
    "seen": [
@@ -9814,8 +9814,8 @@
    "low_d": "2026-11-20",
    "low_max": 245,
    "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
+   "max": 350,
+   "min": 350,
    "name": "Serratus Hoody Men's",
    "price": 350,
    "seen": [
@@ -9918,7 +9918,7 @@
    "low_max": 650,
    "low_max_d": "2026-11-27",
    "max": 650,
-   "min": 455,
+   "min": 650,
    "name": "Ralle Insulated Jacket Men's",
    "price": 650,
    "seen": [
@@ -9943,8 +9943,8 @@
    "low_d": "2026-11-20",
    "low_max": 560,
    "low_max_d": "2026-11-27",
-   "max": 560,
-   "min": 560,
+   "max": 800,
+   "min": 800,
    "name": "Ralle Parka Men's",
    "price": 800,
    "seen": [
