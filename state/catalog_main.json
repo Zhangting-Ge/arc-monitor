@@ -535,8 +535,8 @@
    "low_d": "2026-11-20",
    "low_max": 280,
    "low_max_d": "2026-11-27",
-   "max": 280,
-   "min": 280,
+   "max": 350,
+   "min": 350,
    "name": "Cerium SV Vest Men's",
    "price": 350,
    "seen": [
@@ -874,7 +874,7 @@
    "low_max": 400,
    "low_max_d": "2026-11-27",
    "max": 400,
-   "min": 320,
+   "min": 400,
    "name": "Gamma MX Hoody Men's",
    "price": 400,
    "seen": [
@@ -1012,8 +1012,8 @@
    "low_d": "2026-11-20",
    "low_max": 490,
    "low_max_d": "2026-11-27",
-   "max": 490,
-   "min": 490,
+   "max": 700,
+   "min": 700,
    "name": "Sabre Bib Pant Men's",
    "price": 700,
    "seen": [
@@ -1045,7 +1045,7 @@
    "low_max": 50,
    "low_max_d": "2026-11-27",
    "max": 50,
-   "min": 40,
+   "min": 50,
    "name": "Mantis 2 Waist Pack",
    "price": 50,
    "seen": [
@@ -1132,7 +1132,7 @@
    "low_max": 200,
    "low_max_d": "2026-11-27",
    "max": 200,
-   "min": 140,
+   "min": 200,
    "name": "Delta Jacket Men's",
    "price": 200,
    "seen": [
@@ -1168,7 +1168,7 @@
    "low_max": 40,
    "low_max_d": "2026-11-27",
    "max": 40,
-   "min": 32,
+   "min": 40,
    "name": "Mantis 1 Waist Pack",
    "price": 40,
    "seen": [
@@ -1200,8 +1200,8 @@
    "low_d": "2026-11-20",
    "low_max": 182,
    "low_max_d": "2026-11-27",
-   "max": 182,
-   "min": 182,
+   "max": 260,
+   "min": 260,
    "name": "Incendo Hybrid Hoody Men's",
    "price": 260,
    "seen": [
@@ -1454,7 +1454,7 @@
    "low_max": 50,
    "low_max_d": "2026-11-27",
    "max": 50,
-   "min": 35,
+   "min": 50,
    "name": "Bird Word Cap",
    "price": 50,
    "seen": [
@@ -1839,7 +1839,7 @@
    "low_max": 180,
    "low_max_d": "2026-11-27",
    "max": 180,
-   "min": 126,
+   "min": 180,
    "name": "Kragg Cotton Pant Men's",
    "price": 180,
    "seen": [
@@ -1870,7 +1870,7 @@
    "low_max": 60,
    "low_max_d": "2026-11-27",
    "max": 60,
-   "min": 42,
+   "min": 60,
    "name": "Kragg SL Cotton Shirt SS Men's",
    "price": 60,
    "seen": [
@@ -1899,7 +1899,7 @@
    "low_max": 70,
    "low_max_d": "2026-11-27",
    "max": 70,
-   "min": 49,
+   "min": 70,
    "name": "Kragg SL Cotton Bird Word Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -1924,8 +1924,8 @@
    "low_d": "2026-11-20",
    "low_max": 49,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Kragg SL Cotton Shirt LS Men's",
    "price": 70,
    "seen": [
@@ -1951,7 +1951,7 @@
    "low_max": 80,
    "low_max_d": "2026-11-27",
    "max": 80,
-   "min": 56,
+   "min": 80,
    "name": "Kragg SL Cotton Bird Tile Shirt LS Men's",
    "price": 80,
    "seen": [
@@ -1975,8 +1975,8 @@
    "low_d": "2026-11-20",
    "low_max": 49,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Kragg SL Cotton Blurred Bird Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -2035,7 +2035,7 @@
    "low_max": 280,
    "low_max_d": "2026-11-27",
    "max": 280,
-   "min": 224,
+   "min": 280,
    "name": "Atom Hoody Men's",
    "price": 280,
    "seen": [
@@ -2126,7 +2126,7 @@
    "low_max": 260,
    "low_max_d": "2026-11-27",
    "max": 260,
-   "min": 208,
+   "min": 260,
    "name": "Atom SL Hoody Men's",
    "price": 260,
    "seen": [
@@ -2375,7 +2375,7 @@
    "low_max": 80,
    "low_max_d": "2026-11-27",
    "max": 80,
-   "min": 56,
+   "min": 80,
    "name": "Kragg Cotton Shirt LS Men's",
    "price": 80,
    "seen": [
@@ -2450,8 +2450,8 @@
    "low_d": "2026-11-20",
    "low_max": 84,
    "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
+   "max": 120,
+   "min": 120,
    "name": "Emblem Fleece Crew Neck Pullover Men's",
    "price": 120,
    "seen": [
@@ -2478,8 +2478,8 @@
    "low_d": "2026-11-20",
    "low_max": 98,
    "low_max_d": "2026-11-27",
-   "max": 98,
-   "min": 98,
+   "max": 140,
+   "min": 140,
    "name": "Emblem Fleece Hoody Men's",
    "price": 140,
    "seen": [
@@ -2502,8 +2502,8 @@
    "low_d": "2026-11-20",
    "low_max": 112,
    "low_max_d": "2026-11-27",
-   "max": 112,
-   "min": 112,
+   "max": 160,
+   "min": 160,
    "name": "Konseal SL Pullover Hoody Men's",
    "price": 160,
    "seen": [
@@ -2603,8 +2603,8 @@
    "low_d": "2026-11-20",
    "low_max": 150,
    "low_max_d": "2026-11-27",
-   "max": 150,
-   "min": 150,
+   "max": 250,
+   "min": 250,
    "name": "Norvan 4 Nivalis GTX Shoe Men's",
    "price": 250,
    "seen": [
@@ -3124,7 +3124,7 @@
    "low_max": 300,
    "low_max_d": "2026-11-27",
    "max": 300,
-   "min": 240,
+   "min": 300,
    "name": "Gamma Hoody Men's",
    "price": 300,
    "seen": [
@@ -3253,8 +3253,8 @@
    "low_d": "2026-11-20",
    "low_max": 56,
    "low_max_d": "2026-11-27",
-   "max": 56,
-   "min": 56,
+   "max": 80,
+   "min": 80,
    "name": "Kragg Cotton Lithographica Shirt SS Men's",
    "price": 80,
    "seen": [
@@ -3282,7 +3282,7 @@
    "low_max": 112,
    "low_max_d": "2026-11-27",
    "max": 160,
-   "min": 112,
+   "min": 160,
    "name": "Emblem Fleece Full Zip Hoody Men's",
    "price": 160,
    "seen": [
