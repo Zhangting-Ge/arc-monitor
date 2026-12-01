@@ -4006,8 +4006,8 @@
    "low_d": "2026-11-20",
    "low_max": 42,
    "low_max_d": "2026-11-27",
-   "max": 42,
-   "min": 42,
+   "max": 60,
+   "min": 60,
    "name": "Grotto Toque",
    "price": 60,
    "seen": [
@@ -4096,7 +4096,7 @@
    "low_max": 70,
    "low_max_d": "2026-11-27",
    "max": 70,
-   "min": 49,
+   "min": 70,
    "name": "Chunky Ribbed Toque",
    "price": 70,
    "seen": [
@@ -4909,7 +4909,7 @@
    "low_max": 200,
    "low_max_d": "2026-11-27",
    "max": 200,
-   "min": 160,
+   "min": 200,
    "name": "Ossa 1/2 Zip Hoody Men's",
    "price": 200,
    "seen": [
@@ -4940,7 +4940,7 @@
    "low_max": 200,
    "low_max_d": "2026-11-27",
    "max": 200,
-   "min": 140,
+   "min": 200,
    "name": "Squamish Hoody Men's",
    "price": 200,
    "seen": [
@@ -4992,7 +4992,7 @@
    "low_max": 240,
    "low_max_d": "2026-11-27",
    "max": 240,
-   "min": 192,
+   "min": 240,
    "name": "Atom SL Jacket Men's",
    "price": 240,
    "seen": [
@@ -5040,7 +5040,7 @@
    "low_max": 240,
    "low_max_d": "2026-11-27",
    "max": 240,
-   "min": 168,
+   "min": 240,
    "name": "Ossa Stowhood Jacket Men's",
    "price": 240,
    "seen": [
@@ -5222,7 +5222,7 @@
    "low_max": 200,
    "low_max_d": "2026-11-27",
    "max": 200,
-   "min": 140,
+   "min": 200,
    "name": "Konseal Pant Men's",
    "price": 200,
    "seen": [
@@ -5338,7 +5338,7 @@
    "low_max": 90,
    "low_max_d": "2026-11-27",
    "max": 90,
-   "min": 63,
+   "min": 90,
    "name": "Norvan Downword Logo Shirt SS Men's",
    "price": 90,
    "seen": [
@@ -5459,8 +5459,8 @@
    "low_d": "2026-11-20",
    "low_max": 154,
    "low_max_d": "2026-11-27",
-   "max": 154,
-   "min": 154,
+   "max": 220,
+   "min": 220,
    "name": "Norvan Windshell Hoody Men's",
    "price": 220,
    "seen": [
@@ -5490,7 +5490,7 @@
    "low_max": 80,
    "low_max_d": "2026-11-27",
    "max": 80,
-   "min": 64,
+   "min": 80,
    "name": "Heliad 15 Backpack",
    "price": 80,
    "seen": [
@@ -5527,7 +5527,7 @@
    "low_max": 50,
    "low_max_d": "2026-11-27",
    "max": 50,
-   "min": 40,
+   "min": 50,
    "name": "Heliad Crossbody Bag",
    "price": 50,
    "seen": [
@@ -5560,8 +5560,8 @@
    "low_d": "2026-11-20",
    "low_max": 144,
    "low_max_d": "2026-11-27",
-   "max": 144,
-   "min": 144,
+   "max": 180,
+   "min": 180,
    "name": "Covert Cardigan Men's",
    "price": 180,
    "seen": [
@@ -5658,8 +5658,8 @@
    "low_d": "2026-11-20",
    "low_max": 80,
    "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
+   "max": 100,
+   "min": 100,
    "name": "Granville Crossbody Bag",
    "price": 100,
    "seen": [
@@ -5727,8 +5727,8 @@
    "low_d": "2026-11-20",
    "low_max": 84,
    "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
+   "max": 120,
+   "min": 120,
    "name": "Emblem Fleece Jogger Men's",
    "price": 120,
    "seen": [
@@ -5756,8 +5756,8 @@
    "low_d": "2026-11-20",
    "low_max": 120,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 200,
+   "min": 200,
    "name": "Norvan LD 4 GTX Shoe Men's",
    "price": 200,
    "seen": [
@@ -5792,8 +5792,8 @@
    "low_d": "2026-11-20",
    "low_max": 102,
    "low_max_d": "2026-11-27",
-   "max": 102,
-   "min": 102,
+   "max": 170,
+   "min": 170,
    "name": "Norvan LD 4 Shoe Men's",
    "price": 170,
    "seen": [
@@ -6330,7 +6330,7 @@
    "low_max": 200,
    "low_max_d": "2026-11-27",
    "max": 200,
-   "min": 140,
+   "min": 200,
    "name": "Gamma Pant Men's",
    "price": 200,
    "seen": [
@@ -6537,8 +6537,8 @@
    "low_d": "2026-11-20",
    "low_max": 320,
    "low_max_d": "2026-11-27",
-   "max": 320,
-   "min": 320,
+   "max": 400,
+   "min": 400,
    "name": "Beta Jacket Men's",
    "price": 400,
    "seen": [
@@ -6766,8 +6766,8 @@
    "low_d": "2026-11-20",
    "low_max": 154,
    "low_max_d": "2026-11-27",
-   "max": 154,
-   "min": 154,
+   "max": 220,
+   "min": 220,
    "name": "Delta Hoody Men's",
    "price": 220,
    "seen": [
@@ -6820,8 +6820,8 @@
    "low_d": "2026-11-20",
    "low_max": 480,
    "low_max_d": "2026-11-27",
-   "max": 480,
-   "min": 480,
+   "max": 600,
+   "min": 600,
    "name": "Cerium SV Hoody Men's",
    "price": 600,
    "seen": [
@@ -7150,8 +7150,8 @@
    "low_d": "2026-11-20",
    "low_max": 208,
    "low_max_d": "2026-11-27",
-   "max": 208,
-   "min": 208,
+   "max": 260,
+   "min": 260,
    "name": "Gamma Lightweight Hoody Men's",
    "price": 260,
    "seen": [
@@ -7199,7 +7199,7 @@
    "low_max": 240,
    "low_max_d": "2026-11-27",
    "max": 240,
-   "min": 192,
+   "min": 240,
    "name": "Gamma Lightweight Jacket Men's",
    "price": 240,
    "seen": [
