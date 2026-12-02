@@ -520,32 +520,6 @@
    "slug": "mens/gamma-mx-pant-8253",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000008428": {
-   "colours": [
-    "Black",
-    "Dark Jade"
-   ],
-   "gender": "mens",
-   "id": "X000008428",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Cerium-SV-Vest-Black.jpg",
-   "is_new": false,
-   "low": 280,
-   "low_d": "2026-11-20",
-   "low_max": 280,
-   "low_max_d": "2026-11-27",
-   "max": 350,
-   "min": 350,
-   "miss": 2,
-   "name": "Cerium SV Vest Men's",
-   "price": 350,
-   "seen": [
-    "Black",
-    "Dark Jade"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/cerium-sv-vest-8428",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000008436": {
    "colours": [
     "Aquaculture / Stratus",
@@ -1151,30 +1125,6 @@
    "slug": "mantis-1-waist-pack-9234",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009286": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "mens",
-   "id": "X000009286",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Incendo-Hybrid-Hoody-Black.jpg",
-   "is_new": false,
-   "low": 182,
-   "low_d": "2026-11-20",
-   "low_max": 182,
-   "low_max_d": "2026-11-27",
-   "max": 260,
-   "min": 260,
-   "miss": 2,
-   "name": "Incendo Hybrid Hoody Men's",
-   "price": 260,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/incendo-hybrid-hoody",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000009316": {
    "colours": [
     "Black",
@@ -1533,30 +1483,6 @@
    "since": "2026-11-20",
    "slug": "womens/soria-racerback-tank-9493",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009495": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000009495",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Lana-Merino-Wool-Crew-Shirt-SS-W-Black.jpg",
-   "is_new": false,
-   "low": 63,
-   "low_d": "2026-11-20",
-   "low_max": 63,
-   "low_max_d": "2026-11-27",
-   "max": 90,
-   "min": 90,
-   "miss": 2,
-   "name": "Lana Merino Wool Crew Shirt SS Women's",
-   "price": 90,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/lana-merino-wool-crew-shirt-ss-9495",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009497": {
    "colours": [
@@ -2108,30 +2034,6 @@
    "slug": "alpha-sl-30-backpack-9660",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009674": {
-   "colours": [
-    "Solitude"
-   ],
-   "gender": "womens",
-   "id": "X000009674",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Beta-SL-Jacket-W-Solitude.jpg",
-   "is_new": false,
-   "low": 400,
-   "low_d": "2026-11-20",
-   "low_max": 400,
-   "low_max_d": "2026-11-27",
-   "max": 500,
-   "min": 500,
-   "miss": 2,
-   "name": "Beta SL Jacket Women's",
-   "price": 500,
-   "seen": [
-    "Solitude"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/beta-sl-jacket-9674",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000009714": {
    "colours": [
     "24K Black",
@@ -2210,30 +2112,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/vertex-speed-low-shoe-9716",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009807": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "mens",
-   "id": "X000009807",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Konseal-SL-Pullover-Hoody-Black.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-20",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 160,
-   "min": 160,
-   "miss": 2,
-   "name": "Konseal SL Pullover Hoody Men's",
-   "price": 160,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/konseal-sl-pullover-hoody-9807",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009825": {
@@ -2611,30 +2489,6 @@
    "slug": "womens/beta-ar-jacket-9863",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009865": {
-   "colours": [
-    "Alpine Blue / Black"
-   ],
-   "gender": "womens",
-   "id": "X000009865",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Alpha-SV-Jacket-W-Alpine-Blue-Black.jpg",
-   "is_new": false,
-   "low": 900,
-   "low_d": "2026-11-20",
-   "low_max": 900,
-   "low_max_d": "2026-11-27",
-   "max": 900,
-   "min": 900,
-   "miss": 2,
-   "name": "Alpha SV Jacket Women's",
-   "price": 900,
-   "seen": [
-    "Alpine Blue / Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/alpha-sv-jacket-9865",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000009886": {
    "colours": [
     "Black",
@@ -2913,72 +2767,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/therme-down-jacket-9915",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009929": {
-   "colours": [
-    "Black",
-    "Dark Jade",
-    "Dk Stratus",
-    "Rune",
-    "Sea Salt",
-    "Ultima"
-   ],
-   "gender": "mens",
-   "id": "X000009929",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Full-Zip-Hoody-Black.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-20",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 160,
-   "min": 160,
-   "miss": 2,
-   "name": "Emblem Fleece Full Zip Hoody Men's",
-   "price": 160,
-   "seen": [
-    "Black",
-    "Dark Jade",
-    "Dk Stratus",
-    "Rune",
-    "Sea Salt",
-    "Ultima"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/emblem-fleece-full-zip-hoody-9929",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009931": {
-   "colours": [
-    "Blaze / Copper Sky",
-    "Blk Sapphire / Vitality",
-    "Mars / Dynasty",
-    "Rune / Arctic Silk",
-    "Void / Black"
-   ],
-   "gender": "unisex",
-   "id": "X000009931",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Color-Block-Toque-Blk-Sapphire-Vitality.jpg",
-   "is_new": false,
-   "low": 38.5,
-   "low_d": "2026-11-20",
-   "low_max": 38.5,
-   "low_max_d": "2026-11-27",
-   "max": 55,
-   "min": 55,
-   "miss": 2,
-   "name": "Colour Block Toque",
-   "price": 55,
-   "seen": [
-    "Blaze / Copper Sky",
-    "Blk Sapphire / Vitality",
-    "Mars / Dynasty",
-    "Rune / Arctic Silk",
-    "Void / Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "color-block-toque-9931",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009932": {
@@ -3525,30 +3313,6 @@
    "slug": "womens/kopec-mid-gtx-boot-0031",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010034": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000010034",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-SL-Pant-W-Black.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-20",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 160,
-   "min": 160,
-   "miss": 2,
-   "name": "Gamma SL Pant Women's",
-   "price": 160,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/gamma-sl-pant-0034",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000010037": {
    "colours": [
     "Black",
@@ -3601,30 +3365,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/gamma-jogger-0040",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010067": {
-   "colours": [
-    "Cosmic Bloom"
-   ],
-   "gender": "unisex",
-   "id": "X000010067",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Grotto-Toque-Cosmic-Bloom.jpg",
-   "is_new": false,
-   "low": 42,
-   "low_d": "2026-11-20",
-   "low_max": 42,
-   "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
-   "miss": 2,
-   "name": "Grotto Toque",
-   "price": 60,
-   "seen": [
-    "Cosmic Bloom"
-   ],
-   "since": "2026-11-20",
-   "slug": "grotto-toque-0067",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010078": {
@@ -3720,34 +3460,6 @@
    "since": "2026-11-20",
    "slug": "chunky-ribbed-toque-0085",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010088": {
-   "colours": [
-    "Black",
-    "Kasumi",
-    "Mongoose"
-   ],
-   "gender": "womens",
-   "id": "X000010088",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Sonii-MX-Jacket-W-Black.jpg",
-   "is_new": false,
-   "low": 280,
-   "low_d": "2026-11-20",
-   "low_max": 280,
-   "low_max_d": "2026-11-27",
-   "max": 400,
-   "min": 400,
-   "miss": 2,
-   "name": "Sonii MX Jacket Women's",
-   "price": 400,
-   "seen": [
-    "Black",
-    "Kasumi",
-    "Mongoose"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/sonii-mx-jacket-0088",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010089": {
    "colours": [
@@ -3985,62 +3697,6 @@
    "slug": "womens/olia-pant-0220",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010221": {
-   "colours": [
-    "Black",
-    "Pineberry",
-    "Sea Salt"
-   ],
-   "gender": "womens",
-   "id": "X000010221",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Emblem-Fleece-Short-6-W-Black.jpg",
-   "is_new": false,
-   "low": 80,
-   "low_d": "2026-11-20",
-   "low_max": 80,
-   "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
-   "miss": 2,
-   "name": "Emblem Fleece Short 6\" Women's",
-   "price": 80,
-   "seen": [
-    "Black",
-    "Pineberry",
-    "Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-short-6-0221",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010222": {
-   "colours": [
-    "Black",
-    "Mongoose",
-    "Sea Salt"
-   ],
-   "gender": "womens",
-   "id": "X000010222",
-   "img": "https://images.arcteryx.com/S27/1350x1710/Emblem-Fleece-Jogger-W-Black.jpg",
-   "is_new": false,
-   "low": 84,
-   "low_d": "2026-11-20",
-   "low_max": 84,
-   "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
-   "miss": 2,
-   "name": "Emblem Fleece Jogger Women's",
-   "price": 120,
-   "seen": [
-    "Black",
-    "Mongoose",
-    "Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-jogger-0222",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000010230": {
    "colours": [
     "Black"
@@ -4240,36 +3896,6 @@
    "since": "2026-11-20",
    "slug": "womens/sunna-speed-bird-crew-shirt-ss-0248",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010260": {
-   "colours": [
-    "Black",
-    "Lt Renegade",
-    "Mongoose",
-    "Sea Salt"
-   ],
-   "gender": "womens",
-   "id": "X000010260",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Crew-W-Black.jpg",
-   "is_new": false,
-   "low": 84,
-   "low_d": "2026-11-20",
-   "low_max": 84,
-   "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
-   "miss": 2,
-   "name": "Emblem Fleece Crew Women's",
-   "price": 120,
-   "seen": [
-    "Black",
-    "Lt Renegade",
-    "Mongoose",
-    "Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-crew-0260",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010263": {
    "colours": [
@@ -4985,32 +4611,6 @@
    "slug": "index-40-bouldering-bag-0352",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010354": {
-   "colours": [
-    "Black/Graphite",
-    "Cloud / Void"
-   ],
-   "gender": "mens",
-   "id": "X000010354",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-Windshell-Hoody-Cloud-Void.jpg",
-   "is_new": false,
-   "low": 154,
-   "low_d": "2026-11-20",
-   "low_max": 154,
-   "low_max_d": "2026-11-27",
-   "max": 220,
-   "min": 220,
-   "miss": 2,
-   "name": "Norvan Windshell Hoody Men's",
-   "price": 220,
-   "seen": [
-    "Black/Graphite",
-    "Cloud / Void"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/norvan-windshell-hoody-0354",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000010358": {
    "colours": [
     "Aquaculture",
@@ -5082,38 +4682,6 @@
    ],
    "since": "2026-11-20",
    "slug": "heliad-crossbody-bag-0359",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010361": {
-   "colours": [
-    "Black Heather II",
-    "Cloud Heather / Void",
-    "Dk Stratus Hthr / Blk Sapphire",
-    "Habitat Heather",
-    "Moondrop Heather"
-   ],
-   "gender": "mens",
-   "id": "X000010361",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Covert-Cardigan-Black-Heather-II.jpg",
-   "is_new": false,
-   "low": 144,
-   "low_d": "2026-11-20",
-   "low_max": 144,
-   "low_max_d": "2026-11-27",
-   "max": 180,
-   "min": 180,
-   "miss": 2,
-   "name": "Covert Cardigan Men's",
-   "price": 180,
-   "seen": [
-    "Black Heather II",
-    "Cloud Heather / Void",
-    "Dk Stratus Hthr / Blk Sapphire",
-    "Habitat Heather",
-    "Moondrop Heather"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/covert-cardigan-0361",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010364": {
@@ -5191,30 +4759,6 @@
    "slug": "womens/ar-385a-harness-0386",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010387": {
-   "colours": [
-    "Dk Forage"
-   ],
-   "gender": "unisex",
-   "id": "X000010387",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Granville-Crossbody-Bag-Dk-Forage.jpg",
-   "is_new": false,
-   "low": 80,
-   "low_d": "2026-11-20",
-   "low_max": 80,
-   "low_max_d": "2026-11-27",
-   "max": 100,
-   "min": 100,
-   "miss": 2,
-   "name": "Granville Crossbody Bag",
-   "price": 100,
-   "seen": [
-    "Dk Forage"
-   ],
-   "since": "2026-11-20",
-   "slug": "granville-crossbody-bag-0387",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000010388": {
    "colours": [
     "Forage / Mantis"
@@ -5261,32 +4805,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/beta-pant-0391",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010393": {
-   "colours": [
-    "Black",
-    "Dark Jade"
-   ],
-   "gender": "mens",
-   "id": "X000010393",
-   "img": "https://images.arcteryx.com/S27/1350x1710/Emblem-Fleece-Jogger-Black.jpg",
-   "is_new": false,
-   "low": 84,
-   "low_d": "2026-11-20",
-   "low_max": 84,
-   "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
-   "miss": 2,
-   "name": "Emblem Fleece Jogger Men's",
-   "price": 120,
-   "seen": [
-    "Black",
-    "Dark Jade"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/emblem-fleece-jogger-0393",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010449": {
@@ -5959,30 +5477,6 @@
    "slug": "mens/postour-boot-0507",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010512": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000010512",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Beta-Insulated-Jacket-W-Black.jpg",
-   "is_new": false,
-   "low": 525,
-   "low_d": "2026-11-20",
-   "low_max": 525,
-   "low_max_d": "2026-11-27",
-   "max": 750,
-   "min": 750,
-   "miss": 2,
-   "name": "Beta Insulated Jacket Women's",
-   "price": 750,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/beta-insulated-jacket-0512",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000010521": {
    "colours": [
     "Aquaculture",
@@ -6202,30 +5696,6 @@
    "since": "2026-11-20",
    "slug": "womens/cerium-sv-hoody-0558",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010559": {
-   "colours": [
-    "Atmos Heather"
-   ],
-   "gender": "womens",
-   "id": "X000010559",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Covert-Cardigan-W-Atmos-Heather.jpg",
-   "is_new": false,
-   "low": 144,
-   "low_d": "2026-11-20",
-   "low_max": 144,
-   "low_max_d": "2026-11-27",
-   "max": 180,
-   "min": 180,
-   "miss": 2,
-   "name": "Covert Cardigan Women's",
-   "price": 180,
-   "seen": [
-    "Atmos Heather"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/covert-cardigan-0559",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010560": {
    "colours": [
@@ -6464,34 +5934,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/clarkia-wide-leg-pant-0602",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010606": {
-   "colours": [
-    "Dk Stratus",
-    "Headwaters",
-    "Void"
-   ],
-   "gender": "mens",
-   "id": "X000010606",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-Lightweight-Hoody-Void.jpg",
-   "is_new": false,
-   "low": 208,
-   "low_d": "2026-11-20",
-   "low_max": 208,
-   "low_max_d": "2026-11-27",
-   "max": 260,
-   "min": 260,
-   "miss": 2,
-   "name": "Gamma Lightweight Hoody Men's",
-   "price": 260,
-   "seen": [
-    "Dk Stratus",
-    "Headwaters",
-    "Void"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/gamma-lightweight-hoody-0606",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010609": {
@@ -8777,32 +8219,6 @@
    "slug": "mens/gamma-lightweight-hoody-0895",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010896": {
-   "colours": [
-    "Black",
-    "Void"
-   ],
-   "gender": "mens",
-   "id": "X000010896",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Solano-Jacket-Void.jpg",
-   "is_new": false,
-   "low": 245,
-   "low_d": "2026-11-20",
-   "low_max": 245,
-   "low_max_d": "2026-11-27",
-   "max": 350,
-   "min": 350,
-   "miss": 2,
-   "name": "Solano Jacket Men's",
-   "price": 350,
-   "seen": [
-    "Black",
-    "Void"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/solano-jacket-0896",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000010920": {
    "colours": [
     "Arctic Silk / Sea Salt",
@@ -9200,32 +8616,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/ralle-insulated-jacket-0952",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010953": {
-   "colours": [
-    "Black",
-    "Mongoose"
-   ],
-   "gender": "mens",
-   "id": "X000010953",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Ralle-Parka-Mongoose.jpg",
-   "is_new": false,
-   "low": 560,
-   "low_d": "2026-11-20",
-   "low_max": 560,
-   "low_max_d": "2026-11-27",
-   "max": 800,
-   "min": 800,
-   "miss": 2,
-   "name": "Ralle Parka Men's",
-   "price": 800,
-   "seen": [
-    "Black",
-    "Mongoose"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/ralle-parka-0953",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010954": {
@@ -9883,6 +9273,33 @@
    "slug": "womens/essent-high-rise-utility-legging-26",
    "up_since": "2026-12-02T00:22:33+00:00"
   },
+  "X000008428": {
+   "colours": [
+    "Black",
+    "Dark Jade"
+   ],
+   "gender": "mens",
+   "id": "X000008428",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Cerium-SV-Vest-Black.jpg",
+   "is_new": false,
+   "low": 280,
+   "low_d": "2026-11-20",
+   "low_max": 280,
+   "low_max_d": "2026-11-27",
+   "max": 350,
+   "min": 350,
+   "name": "Cerium SV Vest Men's",
+   "price": 350,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Dark Jade"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/cerium-sv-vest-8428",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
   "X000008469": {
    "colours": [
     "Black / White",
@@ -9935,6 +9352,31 @@
    "slug": "mens/sabre-bib-pant-8924",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
+  "X000009286": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "mens",
+   "id": "X000009286",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Incendo-Hybrid-Hoody-Black.jpg",
+   "is_new": false,
+   "low": 182,
+   "low_d": "2026-11-20",
+   "low_max": 182,
+   "low_max_d": "2026-11-27",
+   "max": 260,
+   "min": 260,
+   "name": "Incendo Hybrid Hoody Men's",
+   "price": 260,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/incendo-hybrid-hoody",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
   "X000009466": {
    "colours": [
     "Alpine Blue",
@@ -9962,6 +9404,31 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/coelle-jacket-9466",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000009495": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000009495",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Lana-Merino-Wool-Crew-Shirt-SS-W-Black.jpg",
+   "is_new": false,
+   "low": 63,
+   "low_d": "2026-11-20",
+   "low_max": 63,
+   "low_max_d": "2026-11-27",
+   "max": 90,
+   "min": 90,
+   "name": "Lana Merino Wool Crew Shirt SS Women's",
+   "price": 90,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/lana-merino-wool-crew-shirt-ss-9495",
    "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009502": {
@@ -10171,6 +9638,31 @@
    "slug": "mens/kragg-sl-cotton-blurred-bird-shirt-ss-9538",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
+  "X000009674": {
+   "colours": [
+    "Solitude"
+   ],
+   "gender": "womens",
+   "id": "X000009674",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Beta-SL-Jacket-W-Solitude.jpg",
+   "is_new": false,
+   "low": 400,
+   "low_d": "2026-11-20",
+   "low_max": 400,
+   "low_max_d": "2026-11-27",
+   "max": 500,
+   "min": 500,
+   "name": "Beta SL Jacket Women's",
+   "price": 500,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Solitude"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/beta-sl-jacket-9674",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
   "X000009787": {
    "colours": [
     "Black",
@@ -10233,6 +9725,31 @@
    "slug": "mens/emblem-fleece-hoody-9788",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
+  "X000009807": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "mens",
+   "id": "X000009807",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Konseal-SL-Pullover-Hoody-Black.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-20",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 160,
+   "min": 160,
+   "name": "Konseal SL Pullover Hoody Men's",
+   "price": 160,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/konseal-sl-pullover-hoody-9807",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
   "X000009835": {
    "colours": [
     "Black/Arctic Silk",
@@ -10258,6 +9775,31 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/norvan-4-nivalis-shoe-9835",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009865": {
+   "colours": [
+    "Alpine Blue / Black"
+   ],
+   "gender": "womens",
+   "id": "X000009865",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Alpha-SV-Jacket-W-Alpine-Blue-Black.jpg",
+   "is_new": false,
+   "low": 900,
+   "low_d": "2026-11-20",
+   "low_max": 900,
+   "low_max_d": "2026-11-27",
+   "max": 900,
+   "min": 900,
+   "name": "Alpha SV Jacket Women's",
+   "price": 900,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Alpine Blue / Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/alpha-sv-jacket-9865",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009866": {
@@ -10339,6 +9881,74 @@
    "slug": "mens/kragg-cotton-lithographica-shirt-ss-9926",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
+  "X000009929": {
+   "colours": [
+    "Black",
+    "Dark Jade",
+    "Dk Stratus",
+    "Rune",
+    "Sea Salt",
+    "Ultima"
+   ],
+   "gender": "mens",
+   "id": "X000009929",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Full-Zip-Hoody-Black.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-20",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 160,
+   "min": 160,
+   "name": "Emblem Fleece Full Zip Hoody Men's",
+   "price": 160,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Dark Jade",
+    "Dk Stratus",
+    "Rune",
+    "Sea Salt",
+    "Ultima"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/emblem-fleece-full-zip-hoody-9929",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009931": {
+   "colours": [
+    "Blaze / Copper Sky",
+    "Blk Sapphire / Vitality",
+    "Mars / Dynasty",
+    "Rune / Arctic Silk",
+    "Void / Black"
+   ],
+   "gender": "unisex",
+   "id": "X000009931",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Color-Block-Toque-Blk-Sapphire-Vitality.jpg",
+   "is_new": false,
+   "low": 38.5,
+   "low_d": "2026-11-20",
+   "low_max": 38.5,
+   "low_max_d": "2026-11-27",
+   "max": 55,
+   "min": 55,
+   "name": "Colour Block Toque",
+   "price": 55,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Blaze / Copper Sky",
+    "Blk Sapphire / Vitality",
+    "Mars / Dynasty",
+    "Rune / Arctic Silk",
+    "Void / Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "color-block-toque-9931",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
   "X000009967": {
    "colours": [
     "Black/Arctic Silk",
@@ -10418,6 +10028,56 @@
    "slug": "womens/gamma-pant-0033",
    "up_since": "2026-12-02T00:22:33+00:00"
   },
+  "X000010034": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000010034",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-SL-Pant-W-Black.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-20",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 160,
+   "min": 160,
+   "name": "Gamma SL Pant Women's",
+   "price": 160,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/gamma-sl-pant-0034",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010067": {
+   "colours": [
+    "Cosmic Bloom"
+   ],
+   "gender": "unisex",
+   "id": "X000010067",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Grotto-Toque-Cosmic-Bloom.jpg",
+   "is_new": false,
+   "low": 42,
+   "low_d": "2026-11-20",
+   "low_max": 42,
+   "low_max_d": "2026-11-27",
+   "max": 60,
+   "min": 60,
+   "name": "Grotto Toque",
+   "price": 60,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Cosmic Bloom"
+   ],
+   "since": "2026-11-20",
+   "slug": "grotto-toque-0067",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
   "X000010087": {
    "colours": [
     "Arctic Silk",
@@ -10443,6 +10103,93 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/rula-t-shirt-ss-0087",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010088": {
+   "colours": [
+    "Black",
+    "Kasumi",
+    "Mongoose"
+   ],
+   "gender": "womens",
+   "id": "X000010088",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Sonii-MX-Jacket-W-Black.jpg",
+   "is_new": false,
+   "low": 280,
+   "low_d": "2026-11-20",
+   "low_max": 280,
+   "low_max_d": "2026-11-27",
+   "max": 400,
+   "min": 400,
+   "name": "Sonii MX Jacket Women's",
+   "price": 400,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Kasumi",
+    "Mongoose"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/sonii-mx-jacket-0088",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010221": {
+   "colours": [
+    "Black",
+    "Pineberry",
+    "Sea Salt"
+   ],
+   "gender": "womens",
+   "id": "X000010221",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Emblem-Fleece-Short-6-W-Black.jpg",
+   "is_new": false,
+   "low": 80,
+   "low_d": "2026-11-20",
+   "low_max": 80,
+   "low_max_d": "2026-11-27",
+   "max": 80,
+   "min": 80,
+   "name": "Emblem Fleece Short 6\" Women's",
+   "price": 80,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Pineberry",
+    "Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/emblem-fleece-short-6-0221",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010222": {
+   "colours": [
+    "Black",
+    "Mongoose",
+    "Sea Salt"
+   ],
+   "gender": "womens",
+   "id": "X000010222",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Emblem-Fleece-Jogger-W-Black.jpg",
+   "is_new": false,
+   "low": 84,
+   "low_d": "2026-11-20",
+   "low_max": 84,
+   "low_max_d": "2026-11-27",
+   "max": 120,
+   "min": 120,
+   "name": "Emblem Fleece Jogger Women's",
+   "price": 120,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Mongoose",
+    "Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/emblem-fleece-jogger-0222",
    "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010223": {
@@ -10562,6 +10309,149 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/sunna-tank-0252"
+  },
+  "X000010260": {
+   "colours": [
+    "Black",
+    "Lt Renegade",
+    "Mongoose",
+    "Sea Salt"
+   ],
+   "gender": "womens",
+   "id": "X000010260",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Crew-W-Black.jpg",
+   "is_new": false,
+   "low": 84,
+   "low_d": "2026-11-20",
+   "low_max": 84,
+   "low_max_d": "2026-11-27",
+   "max": 120,
+   "min": 120,
+   "name": "Emblem Fleece Crew Women's",
+   "price": 120,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Lt Renegade",
+    "Mongoose",
+    "Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/emblem-fleece-crew-0260",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010354": {
+   "colours": [
+    "Black/Graphite",
+    "Cloud / Void"
+   ],
+   "gender": "mens",
+   "id": "X000010354",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-Windshell-Hoody-Cloud-Void.jpg",
+   "is_new": false,
+   "low": 154,
+   "low_d": "2026-11-20",
+   "low_max": 154,
+   "low_max_d": "2026-11-27",
+   "max": 220,
+   "min": 220,
+   "name": "Norvan Windshell Hoody Men's",
+   "price": 220,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black/Graphite",
+    "Cloud / Void"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/norvan-windshell-hoody-0354",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010361": {
+   "colours": [
+    "Black Heather II",
+    "Cloud Heather / Void",
+    "Dk Stratus Hthr / Blk Sapphire",
+    "Habitat Heather",
+    "Moondrop Heather"
+   ],
+   "gender": "mens",
+   "id": "X000010361",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Covert-Cardigan-Black-Heather-II.jpg",
+   "is_new": false,
+   "low": 144,
+   "low_d": "2026-11-20",
+   "low_max": 144,
+   "low_max_d": "2026-11-27",
+   "max": 180,
+   "min": 180,
+   "name": "Covert Cardigan Men's",
+   "price": 180,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black Heather II",
+    "Cloud Heather / Void",
+    "Dk Stratus Hthr / Blk Sapphire",
+    "Habitat Heather",
+    "Moondrop Heather"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/covert-cardigan-0361",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010387": {
+   "colours": [
+    "Dk Forage"
+   ],
+   "gender": "unisex",
+   "id": "X000010387",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Granville-Crossbody-Bag-Dk-Forage.jpg",
+   "is_new": false,
+   "low": 80,
+   "low_d": "2026-11-20",
+   "low_max": 80,
+   "low_max_d": "2026-11-27",
+   "max": 100,
+   "min": 100,
+   "name": "Granville Crossbody Bag",
+   "price": 100,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Dk Forage"
+   ],
+   "since": "2026-11-20",
+   "slug": "granville-crossbody-bag-0387",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010393": {
+   "colours": [
+    "Black",
+    "Dark Jade"
+   ],
+   "gender": "mens",
+   "id": "X000010393",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Emblem-Fleece-Jogger-Black.jpg",
+   "is_new": false,
+   "low": 84,
+   "low_d": "2026-11-20",
+   "low_max": 84,
+   "low_max_d": "2026-11-27",
+   "max": 120,
+   "min": 120,
+   "name": "Emblem Fleece Jogger Men's",
+   "price": 120,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Dark Jade"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/emblem-fleece-jogger-0393",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010397": {
    "colours": [
@@ -10742,6 +10632,31 @@
    "slug": "mens/beta-jacket-0511",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
+  "X000010512": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000010512",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Beta-Insulated-Jacket-W-Black.jpg",
+   "is_new": false,
+   "low": 525,
+   "low_d": "2026-11-20",
+   "low_max": 525,
+   "low_max_d": "2026-11-27",
+   "max": 750,
+   "min": 750,
+   "name": "Beta Insulated Jacket Women's",
+   "price": 750,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/beta-insulated-jacket-0512",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
   "X000010516": {
    "colours": [
     "Headwaters",
@@ -10854,6 +10769,60 @@
    "slug": "mens/cerium-sv-hoody-0555",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
+  "X000010559": {
+   "colours": [
+    "Atmos Heather"
+   ],
+   "gender": "womens",
+   "id": "X000010559",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Covert-Cardigan-W-Atmos-Heather.jpg",
+   "is_new": false,
+   "low": 144,
+   "low_d": "2026-11-20",
+   "low_max": 144,
+   "low_max_d": "2026-11-27",
+   "max": 180,
+   "min": 180,
+   "name": "Covert Cardigan Women's",
+   "price": 180,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Atmos Heather"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/covert-cardigan-0559",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010606": {
+   "colours": [
+    "Dk Stratus",
+    "Headwaters",
+    "Void"
+   ],
+   "gender": "mens",
+   "id": "X000010606",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-Lightweight-Hoody-Void.jpg",
+   "is_new": false,
+   "low": 208,
+   "low_d": "2026-11-20",
+   "low_max": 208,
+   "low_max_d": "2026-11-27",
+   "max": 260,
+   "min": 260,
+   "name": "Gamma Lightweight Hoody Men's",
+   "price": 260,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Dk Stratus",
+    "Headwaters",
+    "Void"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/gamma-lightweight-hoody-0606",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
   "X000010608": {
    "colours": [
     "Pineberry"
@@ -10941,6 +10910,33 @@
    "slug": "womens/emblem-fleece-hoody-0740",
    "up_since": "2026-12-02T00:22:33+00:00"
   },
+  "X000010896": {
+   "colours": [
+    "Black",
+    "Void"
+   ],
+   "gender": "mens",
+   "id": "X000010896",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Solano-Jacket-Void.jpg",
+   "is_new": false,
+   "low": 245,
+   "low_d": "2026-11-20",
+   "low_max": 245,
+   "low_max_d": "2026-11-27",
+   "max": 350,
+   "min": 350,
+   "name": "Solano Jacket Men's",
+   "price": 350,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Void"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/solano-jacket-0896",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
   "X000010932": {
    "colours": [
     "Graphite/Black",
@@ -11022,6 +11018,33 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/serratus-hoody-0941",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010953": {
+   "colours": [
+    "Black",
+    "Mongoose"
+   ],
+   "gender": "mens",
+   "id": "X000010953",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Ralle-Parka-Mongoose.jpg",
+   "is_new": false,
+   "low": 560,
+   "low_d": "2026-11-20",
+   "low_max": 560,
+   "low_max_d": "2026-11-27",
+   "max": 800,
+   "min": 800,
+   "name": "Ralle Parka Men's",
+   "price": 800,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T18:42:35+00:00",
+   "seen": [
+    "Black",
+    "Mongoose"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/ralle-parka-0953",
    "up_since": "2026-12-02T00:02:32+00:00"
   }
  }
