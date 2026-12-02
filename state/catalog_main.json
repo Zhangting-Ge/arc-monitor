@@ -22,7 +22,8 @@
     "Canvas"
    ],
    "since": "2026-11-20",
-   "slug": "conveyor-belt-38"
+   "slug": "conveyor-belt-38",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000006539": {
    "colours": [
@@ -46,7 +47,8 @@
     "Blurple"
    ],
    "since": "2026-11-20",
-   "slug": "gothic-glove"
+   "slug": "gothic-glove",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000006583": {
    "colours": [
@@ -70,7 +72,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "rho-glove"
+   "slug": "rho-glove",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000006747": {
    "colours": [
@@ -94,7 +97,8 @@
     "Blurple"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-7-vest-6747"
+   "slug": "mens/norvan-7-vest-6747",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000006756": {
    "colours": [
@@ -130,7 +134,8 @@
     "Ultima / Aquaculture"
    ],
    "since": "2026-11-20",
-   "slug": "bird-head-toque"
+   "slug": "bird-head-toque",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000006803": {
    "colours": [
@@ -154,7 +159,8 @@
     "Blurple"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-7-vest-6803"
+   "slug": "womens/norvan-7-vest-6803",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000006816": {
    "colours": [
@@ -176,7 +182,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ionia-merino-wool-shirt-ss"
+   "slug": "mens/ionia-merino-wool-shirt-ss",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007228": {
    "colours": [
@@ -200,7 +207,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "rho-neck-gaiter-long"
+   "slug": "rho-neck-gaiter-long",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007254": {
    "colours": [
@@ -224,7 +232,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "rho-balaclava"
+   "slug": "rho-balaclava",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007284": {
    "colours": [
@@ -248,7 +257,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "rho-toque"
+   "slug": "rho-toque",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007318": {
    "colours": [
@@ -272,7 +282,8 @@
     "Cloud"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kyanite-pant"
+   "slug": "mens/kyanite-pant",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007397": {
    "colours": [
@@ -296,7 +307,8 @@
     "Lt Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "rho-headband"
+   "slug": "rho-headband",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007423": {
    "colours": [
@@ -324,7 +336,8 @@
     "Shincha"
    ],
    "since": "2026-11-20",
-   "slug": "mallow-toque"
+   "slug": "mallow-toque",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007428": {
    "colours": [
@@ -348,7 +361,8 @@
     "Sea Salt / Kasumi"
    ],
    "since": "2026-11-20",
-   "slug": "grotto-headband"
+   "slug": "grotto-headband",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007449": {
    "colours": [
@@ -372,7 +386,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "carrier-45-gear-tote-7449"
+   "slug": "carrier-45-gear-tote-7449",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007469": {
    "colours": [
@@ -396,7 +411,8 @@
     "Dark Jade / Mantis"
    ],
    "since": "2026-11-20",
-   "slug": "carrier-40-duffle-7469"
+   "slug": "carrier-40-duffle-7469",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007590": {
    "colours": [
@@ -424,7 +440,8 @@
     "Renegade / Lt Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "word-head-toque"
+   "slug": "word-head-toque",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007772": {
    "colours": [
@@ -446,7 +463,8 @@
     "Multi"
    ],
    "since": "2026-11-20",
-   "slug": "stuff-sack---recut-7772"
+   "slug": "stuff-sack---recut-7772",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000007856": {
    "colours": [
@@ -492,7 +510,8 @@
     "Void"
    ],
    "since": "2026-11-20",
-   "slug": "mens/hallam-merino-wool-crew-neck"
+   "slug": "mens/hallam-merino-wool-crew-neck",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008253": {
    "colours": [
@@ -520,7 +539,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-mx-pant-8253"
+   "slug": "mens/gamma-mx-pant-8253",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008428": {
    "colours": [
@@ -544,7 +564,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cerium-sv-vest-8428"
+   "slug": "mens/cerium-sv-vest-8428",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008436": {
    "colours": [
@@ -574,7 +595,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/proton-hoody-8436"
+   "slug": "mens/proton-hoody-8436",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008443": {
    "colours": [
@@ -600,7 +622,8 @@
     "Sea Salt / Dk Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-pullover-hoody-8443"
+   "slug": "mens/konseal-pullover-hoody-8443",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008444": {
    "colours": [
@@ -624,7 +647,8 @@
     "Blurple"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kyanite-pullover-hoody-8444"
+   "slug": "mens/kyanite-pullover-hoody-8444",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008446": {
    "colours": [
@@ -652,7 +676,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kyanite-hoody-8446"
+   "slug": "mens/kyanite-hoody-8446",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008447": {
    "colours": [
@@ -682,7 +707,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kyanite-jacket-8447"
+   "slug": "mens/kyanite-jacket-8447",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008448": {
    "colours": [
@@ -708,7 +734,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cronin-cotton-overshirt-8448"
+   "slug": "mens/cronin-cotton-overshirt-8448",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008454": {
    "colours": [
@@ -734,7 +761,8 @@
     "Bracken / Dk Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-crew-neck-pullover-8454"
+   "slug": "mens/konseal-crew-neck-pullover-8454",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008464": {
    "colours": [
@@ -766,7 +794,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-cotton-logo-shirt-ss-8464"
+   "slug": "mens/kragg-cotton-logo-shirt-ss-8464",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008468": {
    "colours": [
@@ -798,7 +827,8 @@
     "White Light / White"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-cotton-little-bird-crew-neck-shirt-ss-8468"
+   "slug": "womens/kragg-cotton-little-bird-crew-neck-shirt-ss-8468",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008469": {
    "colours": [
@@ -822,7 +852,8 @@
     "White Light / White"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-cotton-bird-crew-neck-shirt-ls-8469"
+   "slug": "womens/kragg-cotton-bird-crew-neck-shirt-ls-8469",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008474": {
    "colours": [
@@ -852,7 +883,8 @@
     "Ultima / Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/satoro-merino-wool-crew-neck-ls-8474"
+   "slug": "womens/satoro-merino-wool-crew-neck-ls-8474",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008485": {
    "colours": [
@@ -888,7 +920,8 @@
     "Spotlight"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-mx-hoody-8485"
+   "slug": "mens/gamma-mx-hoody-8485",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008486": {
    "colours": [
@@ -914,7 +947,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-mx-jacket-8486"
+   "slug": "mens/gamma-mx-jacket-8486",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008516": {
    "colours": [
@@ -944,7 +978,8 @@
     "Lt Renegade / Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kyanite-jacket-8516"
+   "slug": "womens/kyanite-jacket-8516",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008532": {
    "colours": [
@@ -968,7 +1003,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/cerium-sv-vest-8532"
+   "slug": "womens/cerium-sv-vest-8532",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008535": {
    "colours": [
@@ -998,7 +1034,8 @@
     "Lt Renegade / Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kyanite-hoody-8535"
+   "slug": "womens/kyanite-hoody-8535",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008924": {
    "colours": [
@@ -1020,7 +1057,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sabre-bib-pant-8924"
+   "slug": "mens/sabre-bib-pant-8924",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008973": {
    "colours": [
@@ -1062,7 +1100,8 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "mantis-2-waist-pack-8973"
+   "slug": "mantis-2-waist-pack-8973",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009044": {
    "colours": [
@@ -1086,7 +1125,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/satoro-merino-wool-hoody-9044"
+   "slug": "womens/satoro-merino-wool-hoody-9044",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009095": {
    "colours": [
@@ -1114,7 +1154,8 @@
     "Shincha"
    ],
    "since": "2026-11-20",
-   "slug": "womens/proton-hoody-9095"
+   "slug": "womens/proton-hoody-9095",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009165": {
    "colours": [
@@ -1142,7 +1183,8 @@
     "Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/delta-jacket-9165"
+   "slug": "mens/delta-jacket-9165",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009234": {
    "colours": [
@@ -1186,7 +1228,8 @@
     "Stone Red / Reef"
    ],
    "since": "2026-11-20",
-   "slug": "mantis-1-waist-pack-9234"
+   "slug": "mantis-1-waist-pack-9234",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009286": {
    "colours": [
@@ -1208,7 +1251,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/incendo-hybrid-hoody"
+   "slug": "mens/incendo-hybrid-hoody",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009316": {
    "colours": [
@@ -1234,7 +1278,8 @@
     "Cloud"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cronin-cotton-pant-9316"
+   "slug": "mens/cronin-cotton-pant-9316",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009318": {
    "colours": [
@@ -1264,7 +1309,8 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "womens/clarkia-cotton-wide-leg-pant-9318"
+   "slug": "womens/clarkia-cotton-wide-leg-pant-9318",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009321": {
    "colours": [
@@ -1288,7 +1334,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/satoro-merino-wool-bottom-9321"
+   "slug": "womens/satoro-merino-wool-bottom-9321",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009417": {
    "colours": [
@@ -1314,7 +1361,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-lt-crew-neck-9417"
+   "slug": "mens/rho-lt-crew-neck-9417",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009423": {
    "colours": [
@@ -1338,7 +1386,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-lt-hoody-9423"
+   "slug": "mens/rho-lt-hoody-9423",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009425": {
    "colours": [
@@ -1368,7 +1417,8 @@
     "Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-lt-zip-neck-9425"
+   "slug": "mens/rho-lt-zip-neck-9425",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009452": {
    "colours": [
@@ -1402,7 +1452,8 @@
     "Pineberry"
    ],
    "since": "2026-11-20",
-   "slug": "womens/atom-hoody-9452"
+   "slug": "womens/atom-hoody-9452",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009456": {
    "colours": [
@@ -1436,7 +1487,8 @@
     "Renegade / Rocket"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-mx-hoody-9456"
+   "slug": "womens/gamma-mx-hoody-9456",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009463": {
    "colours": [
@@ -1464,7 +1516,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "bird-word-cap-9463"
+   "slug": "bird-word-cap-9463",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009466": {
    "colours": [
@@ -1512,7 +1565,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-pant-9468"
+   "slug": "womens/beta-pant-9468",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009469": {
    "colours": [
@@ -1536,7 +1590,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-jacket-9469"
+   "slug": "womens/norvan-jacket-9469",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009491": {
    "colours": [
@@ -1562,7 +1617,8 @@
     "Mongoose / Black"
    ],
    "since": "2026-11-20",
-   "slug": "satoro-merino-headband-9491"
+   "slug": "satoro-merino-headband-9491",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009493": {
    "colours": [
@@ -1584,7 +1640,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/soria-racerback-tank-9493"
+   "slug": "womens/soria-racerback-tank-9493",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009495": {
    "colours": [
@@ -1628,7 +1685,8 @@
     "Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sima-shirt-ls-9497"
+   "slug": "womens/sima-shirt-ls-9497",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009498": {
    "colours": [
@@ -1650,7 +1708,8 @@
     "Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sima-shirt-ss-9498"
+   "slug": "womens/sima-shirt-ss-9498",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009502": {
    "colours": [
@@ -1702,7 +1761,8 @@
     "Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "womens/atom-vest-9507"
+   "slug": "womens/atom-vest-9507",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009508": {
    "colours": [
@@ -1724,7 +1784,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/proton-sl-hoody-9508"
+   "slug": "womens/proton-sl-hoody-9508",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009510": {
    "colours": [
@@ -1746,7 +1807,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/atom-sl-jacket-9510"
+   "slug": "womens/atom-sl-jacket-9510",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009511": {
    "colours": [
@@ -1772,7 +1834,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/atom-sl-hoody-9511"
+   "slug": "womens/atom-sl-hoody-9511",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009512": {
    "colours": [
@@ -1794,7 +1857,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/elec-insulated-jacket-9512"
+   "slug": "womens/elec-insulated-jacket-9512",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009513": {
    "colours": [
@@ -1850,7 +1914,8 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-cotton-pant-9530"
+   "slug": "mens/kragg-cotton-pant-9530",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009533": {
    "colours": [
@@ -1882,7 +1947,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-shirt-ss-9533"
+   "slug": "mens/kragg-sl-cotton-shirt-ss-9533",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009535": {
    "colours": [
@@ -1908,7 +1974,8 @@
     "Stratus / Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-bird-word-shirt-ss-9535"
+   "slug": "mens/kragg-sl-cotton-bird-word-shirt-ss-9535",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009536": {
    "colours": [
@@ -1934,7 +2001,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-shirt-ls-9536"
+   "slug": "mens/kragg-sl-cotton-shirt-ls-9536",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009537": {
    "colours": [
@@ -1960,7 +2028,8 @@
     "Dk Stratus / Euphoria"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-bird-tile-shirt-ls-9537"
+   "slug": "mens/kragg-sl-cotton-bird-tile-shirt-ls-9537",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009538": {
    "colours": [
@@ -1984,7 +2053,8 @@
     "White Light / Atmos"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-blurred-bird-shirt-ss-9538"
+   "slug": "mens/kragg-sl-cotton-blurred-bird-shirt-ss-9538",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009540": {
    "colours": [
@@ -2008,7 +2078,8 @@
     "Solitude / Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-liner-short-7-9540"
+   "slug": "mens/norvan-liner-short-7-9540",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009556": {
    "colours": [
@@ -2054,7 +2125,8 @@
     "Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/atom-hoody-9556"
+   "slug": "mens/atom-hoody-9556",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009557": {
    "colours": [
@@ -2080,7 +2152,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/proton-sl-hoody-9557"
+   "slug": "mens/proton-sl-hoody-9557",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009559": {
    "colours": [
@@ -2106,7 +2179,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/atom-vest-9559"
+   "slug": "mens/atom-vest-9559",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009560": {
    "colours": [
@@ -2138,7 +2212,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/atom-sl-hoody-9560"
+   "slug": "mens/atom-sl-hoody-9560",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009561": {
    "colours": [
@@ -2168,7 +2243,8 @@
     "Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/atom-jacket-9561"
+   "slug": "mens/atom-jacket-9561",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009571": {
    "colours": [
@@ -2194,7 +2270,8 @@
     "Solitude / Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-jacket-9571"
+   "slug": "mens/norvan-jacket-9571",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009613": {
    "colours": [
@@ -2216,7 +2293,8 @@
     "Black/Atmos"
    ],
    "since": "2026-11-20",
-   "slug": "mens/vertex-speed-shoe-9613"
+   "slug": "mens/vertex-speed-shoe-9613",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009619": {
    "colours": [
@@ -2238,7 +2316,8 @@
     "Black/Atmos"
    ],
    "since": "2026-11-20",
-   "slug": "womens/vertex-speed-shoe-9619"
+   "slug": "womens/vertex-speed-shoe-9619",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009640": {
    "colours": [
@@ -2262,7 +2341,8 @@
     "Black Sapphire"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kyanite-lightweight-jacket-9640"
+   "slug": "mens/kyanite-lightweight-jacket-9640",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009641": {
    "colours": [
@@ -2286,7 +2366,8 @@
     "Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kyanite-lightweight-hoody-9641"
+   "slug": "mens/kyanite-lightweight-hoody-9641",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009645": {
    "colours": [
@@ -2310,7 +2391,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kyanite-lt-hoody-9645"
+   "slug": "womens/kyanite-lt-hoody-9645",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009660": {
    "colours": [
@@ -2332,7 +2414,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "alpha-sl-30-backpack-9660"
+   "slug": "alpha-sl-30-backpack-9660",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009674": {
    "colours": [
@@ -2388,7 +2471,8 @@
     "White Light / Larch"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-cotton-shirt-ls-9714"
+   "slug": "mens/kragg-cotton-shirt-ls-9714",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009715": {
    "colours": [
@@ -2410,7 +2494,8 @@
     "Black/Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "mens/vertex-speed-low-shoe-9715"
+   "slug": "mens/vertex-speed-low-shoe-9715",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009716": {
    "colours": [
@@ -2432,7 +2517,8 @@
     "Black/Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "womens/vertex-speed-low-shoe-9716"
+   "slug": "womens/vertex-speed-low-shoe-9716",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009787": {
    "colours": [
@@ -2462,7 +2548,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/emblem-fleece-crew-neck-pullover-9787"
+   "slug": "mens/emblem-fleece-crew-neck-pullover-9787",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009788": {
    "colours": [
@@ -2488,7 +2575,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/emblem-fleece-hoody-9788"
+   "slug": "mens/emblem-fleece-hoody-9788",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009807": {
    "colours": [
@@ -2510,7 +2598,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-sl-pullover-hoody-9807"
+   "slug": "mens/konseal-sl-pullover-hoody-9807",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009825": {
    "colours": [
@@ -2532,7 +2621,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mantis-26-backpack-9825"
+   "slug": "mantis-26-backpack-9825",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009833": {
    "colours": [
@@ -2558,7 +2648,8 @@
     "Void/Cloud"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-gtx-shoe-9833"
+   "slug": "mens/konseal-gtx-shoe-9833",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009834": {
    "colours": [
@@ -2588,7 +2679,8 @@
     "Ultima/Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-shoe-9834"
+   "slug": "mens/konseal-shoe-9834",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009835": {
    "colours": [
@@ -2612,7 +2704,8 @@
     "Black/Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-4-nivalis-shoe-9835"
+   "slug": "mens/norvan-4-nivalis-shoe-9835",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009852": {
    "colours": [
@@ -2638,7 +2731,8 @@
     "Kasumi"
    ],
    "since": "2026-11-20",
-   "slug": "womens/atom-sv-jacket-9852"
+   "slug": "womens/atom-sv-jacket-9852",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009853": {
    "colours": [
@@ -2666,7 +2760,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/atom-sv-hoody-9853"
+   "slug": "womens/atom-sv-hoody-9853",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009855": {
    "colours": [
@@ -2692,7 +2787,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/atom-jacket-9855"
+   "slug": "womens/atom-jacket-9855",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009856": {
    "colours": [
@@ -2718,7 +2814,8 @@
     "Mistline"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rush-jacket-9856"
+   "slug": "womens/rush-jacket-9856",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009857": {
    "colours": [
@@ -2742,7 +2839,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rush-bib-pant-9857"
+   "slug": "womens/rush-bib-pant-9857",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009858": {
    "colours": [
@@ -2764,7 +2862,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/liatris-down-parka-9858"
+   "slug": "womens/liatris-down-parka-9858",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009859": {
    "colours": [
@@ -2790,7 +2889,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/liatris-down-jacket-9859"
+   "slug": "womens/liatris-down-jacket-9859",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009860": {
    "colours": [
@@ -2816,7 +2916,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/incendia-pant-9860"
+   "slug": "womens/incendia-pant-9860",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009861": {
    "colours": [
@@ -2838,7 +2939,8 @@
     "Mongoose / Brack / Lum"
    ],
    "since": "2026-11-20",
-   "slug": "womens/incendia-one-piece-9861"
+   "slug": "womens/incendia-one-piece-9861",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009862": {
    "colours": [
@@ -2866,7 +2968,8 @@
     "Solitude / Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "womens/incendia-jacket-9862"
+   "slug": "womens/incendia-jacket-9862",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009863": {
    "colours": [
@@ -2900,7 +3003,8 @@
     "Renegade / Lt Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-ar-jacket-9863"
+   "slug": "womens/beta-ar-jacket-9863",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009865": {
    "colours": [
@@ -2922,7 +3026,8 @@
     "Alpine Blue / Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/alpha-sv-jacket-9865"
+   "slug": "womens/alpha-sv-jacket-9865",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009866": {
    "colours": [
@@ -2968,7 +3073,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/fissile-sv-down-jacket-9886"
+   "slug": "mens/fissile-sv-down-jacket-9886",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009891": {
    "colours": [
@@ -2992,7 +3098,8 @@
     "Dynasty"
    ],
    "since": "2026-11-20",
-   "slug": "mens/nuclei-sv-parka-9891"
+   "slug": "mens/nuclei-sv-parka-9891",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009899": {
    "colours": [
@@ -3020,7 +3127,8 @@
     "Larch"
    ],
    "since": "2026-11-20",
-   "slug": "mens/alpha-sv-jacket-9899"
+   "slug": "mens/alpha-sv-jacket-9899",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009901": {
    "colours": [
@@ -3048,7 +3156,8 @@
     "Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "mens/atom-sv-jacket-9901"
+   "slug": "mens/atom-sv-jacket-9901",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009902": {
    "colours": [
@@ -3078,7 +3187,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/atom-sv-hoody-9902"
+   "slug": "mens/atom-sv-hoody-9902",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009903": {
    "colours": [
@@ -3106,7 +3216,8 @@
     "Vitality / Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rush-jacket-9903"
+   "slug": "mens/rush-jacket-9903",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009905": {
    "colours": [
@@ -3134,7 +3245,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-hoody-9905"
+   "slug": "mens/gamma-hoody-9905",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009906": {
    "colours": [
@@ -3158,7 +3270,8 @@
     "Solitude / Void"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-ar-jacket-9906"
+   "slug": "mens/beta-ar-jacket-9906",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009913": {
    "colours": [
@@ -3184,7 +3297,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sabre-insulated-jacket-9913"
+   "slug": "mens/sabre-insulated-jacket-9913",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009914": {
    "colours": [
@@ -3210,7 +3324,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/therme-down-parka-9914"
+   "slug": "mens/therme-down-parka-9914",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009915": {
    "colours": [
@@ -3238,7 +3353,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/therme-down-jacket-9915"
+   "slug": "mens/therme-down-jacket-9915",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009926": {
    "colours": [
@@ -3262,7 +3378,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-cotton-lithographica-shirt-ss-9926"
+   "slug": "mens/kragg-cotton-lithographica-shirt-ss-9926",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009929": {
    "colours": [
@@ -3294,7 +3411,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/emblem-fleece-full-zip-hoody-9929"
+   "slug": "mens/emblem-fleece-full-zip-hoody-9929",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009931": {
    "colours": [
@@ -3324,7 +3442,8 @@
     "Void / Black"
    ],
    "since": "2026-11-20",
-   "slug": "color-block-toque-9931"
+   "slug": "color-block-toque-9931",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009932": {
    "colours": [
@@ -3350,7 +3469,8 @@
     "Ultima / Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "grotto-rib-toque-9932"
+   "slug": "grotto-rib-toque-9932",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009934": {
    "colours": [
@@ -3376,7 +3496,8 @@
     "Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "venta-glove-9934"
+   "slug": "venta-glove-9934",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009935": {
    "colours": [
@@ -3402,7 +3523,8 @@
     "Dk Stratus / Black"
    ],
    "since": "2026-11-20",
-   "slug": "venta-gtx-glove-9935"
+   "slug": "venta-gtx-glove-9935",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009936": {
    "colours": [
@@ -3428,7 +3550,8 @@
     "Mongoose / Black"
    ],
    "since": "2026-11-20",
-   "slug": "satoro-merino-toque-9936"
+   "slug": "satoro-merino-toque-9936",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009937": {
    "colours": [
@@ -3454,7 +3577,8 @@
     "Mongoose / Black"
    ],
    "since": "2026-11-20",
-   "slug": "satoro-merino-neck-gaiter-9937"
+   "slug": "satoro-merino-neck-gaiter-9937",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009938": {
    "colours": [
@@ -3476,7 +3600,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "venta-mitten-9938"
+   "slug": "venta-mitten-9938",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009939": {
    "colours": [
@@ -3498,7 +3623,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "fission-sv-glove-9939"
+   "slug": "fission-sv-glove-9939",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009940": {
    "colours": [
@@ -3520,7 +3646,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "fission-sv-mitten-9940"
+   "slug": "fission-sv-mitten-9940",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009948": {
    "colours": [
@@ -3546,7 +3673,8 @@
     "Kasumi"
    ],
    "since": "2026-11-20",
-   "slug": "womens/andessa-down-jacket-9948"
+   "slug": "womens/andessa-down-jacket-9948",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009949": {
    "colours": [
@@ -3574,7 +3702,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/patera-parka-9949"
+   "slug": "womens/patera-parka-9949",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009967": {
    "colours": [
@@ -3624,7 +3753,8 @@
     "Mid Bracken/Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/konseal-shoe-9970"
+   "slug": "womens/konseal-shoe-9970",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009972": {
    "colours": [
@@ -3650,7 +3780,8 @@
     "SL Velocity/Moondrop Grey"
    ],
    "since": "2026-11-20",
-   "slug": "womens/konseal-gtx-shoe-9972"
+   "slug": "womens/konseal-gtx-shoe-9972",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009977": {
    "colours": [
@@ -3674,7 +3805,8 @@
     "Euphoria"
    ],
    "since": "2026-11-20",
-   "slug": "micon-litric-16-avalanche-airbag-9977"
+   "slug": "micon-litric-16-avalanche-airbag-9977",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009982": {
    "colours": [
@@ -3696,7 +3828,8 @@
     "Black / Mantis"
    ],
    "since": "2026-11-20",
-   "slug": "lithos-sl-harness-9982"
+   "slug": "lithos-sl-harness-9982",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009987": {
    "colours": [
@@ -3720,7 +3853,8 @@
     "Euphoria"
    ],
    "since": "2026-11-20",
-   "slug": "micon-litric-32-avalanche-airbag-9987"
+   "slug": "micon-litric-32-avalanche-airbag-9987",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009988": {
    "colours": [
@@ -3744,7 +3878,8 @@
     "Euphoria"
    ],
    "since": "2026-11-20",
-   "slug": "micon-litric-42-avalanche-airbag-9988"
+   "slug": "micon-litric-42-avalanche-airbag-9988",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009990": {
    "colours": [
@@ -3768,7 +3903,8 @@
     "Lt Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/alpha-sv-jacket-9990"
+   "slug": "womens/alpha-sv-jacket-9990",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010020": {
    "colours": [
@@ -3818,7 +3954,8 @@
     "Stratus/Passport Grey"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kopec-gtx-shoe-0023"
+   "slug": "mens/kopec-gtx-shoe-0023",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010028": {
    "colours": [
@@ -3844,7 +3981,8 @@
     "Void TT/Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kopec-gtx-shoe-0028"
+   "slug": "womens/kopec-gtx-shoe-0028",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010029": {
    "colours": [
@@ -3870,7 +4008,8 @@
     "Graphite/Moondrop DK"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kopec-mid-gtx-boot-0029"
+   "slug": "mens/kopec-mid-gtx-boot-0029",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010031": {
    "colours": [
@@ -3894,7 +4033,8 @@
     "Black / Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kopec-mid-gtx-boot-0031"
+   "slug": "womens/kopec-mid-gtx-boot-0031",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010033": {
    "colours": [
@@ -3968,7 +4108,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-lt-bottom-0037"
+   "slug": "mens/rho-lt-bottom-0037",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010040": {
    "colours": [
@@ -3992,7 +4133,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-jogger-0040"
+   "slug": "mens/gamma-jogger-0040",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010067": {
    "colours": [
@@ -4014,7 +4156,8 @@
     "Cosmic Bloom"
    ],
    "since": "2026-11-20",
-   "slug": "grotto-toque-0067"
+   "slug": "grotto-toque-0067",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010078": {
    "colours": [
@@ -4046,7 +4189,8 @@
     "Sea Salt/Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-shoe-0078"
+   "slug": "mens/kragg-shoe-0078",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010081": {
    "colours": [
@@ -4078,7 +4222,8 @@
     "SL Larch/SL Forage"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-shoe-0081"
+   "slug": "womens/kragg-shoe-0081",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010085": {
    "colours": [
@@ -4106,7 +4251,8 @@
     "Ultima / Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "chunky-ribbed-toque-0085"
+   "slug": "chunky-ribbed-toque-0085",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010087": {
    "colours": [
@@ -4182,7 +4328,8 @@
     "Rune / Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/emaris-relaxed-jacket-0089"
+   "slug": "womens/emaris-relaxed-jacket-0089",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010094": {
    "colours": [
@@ -4208,7 +4355,8 @@
     "Rune"
    ],
    "since": "2026-11-20",
-   "slug": "womens/altira-cropped-jacket-0094"
+   "slug": "womens/altira-cropped-jacket-0094",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010101": {
    "colours": [
@@ -4230,7 +4378,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "alpha-sl-harness-0101"
+   "slug": "alpha-sl-harness-0101",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010153": {
    "colours": [
@@ -4260,7 +4409,8 @@
     "SL Larch/SL Larch"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sylan-2-shoe-0153"
+   "slug": "womens/sylan-2-shoe-0153",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010155": {
    "colours": [
@@ -4290,7 +4440,8 @@
     "SL Forage/SL Forage"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sylan-2-shoe-0155"
+   "slug": "mens/sylan-2-shoe-0155",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010178": {
    "colours": [
@@ -4312,7 +4463,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "rope-glove-0178"
+   "slug": "rope-glove-0178",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010184": {
    "colours": [
@@ -4336,7 +4488,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "sinsolo-bandana-0184"
+   "slug": "sinsolo-bandana-0184",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010185": {
    "colours": [
@@ -4362,7 +4515,8 @@
     "Sea Salt / Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "silex-cap-0185"
+   "slug": "silex-cap-0185",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010220": {
    "colours": [
@@ -4384,7 +4538,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/olia-pant-0220"
+   "slug": "womens/olia-pant-0220",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010221": {
    "colours": [
@@ -4410,7 +4565,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-short-6-0221"
+   "slug": "womens/emblem-fleece-short-6-0221",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010222": {
    "colours": [
@@ -4496,7 +4652,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-sl-cotton-bloom-crew-shirt-ls-0224"
+   "slug": "womens/kragg-sl-cotton-bloom-crew-shirt-ls-0224",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010226": {
    "colours": [
@@ -4546,7 +4703,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/silene-short-6-0230"
+   "slug": "womens/silene-short-6-0230",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010232": {
    "colours": [
@@ -4568,7 +4726,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/silene-pant-0232"
+   "slug": "womens/silene-pant-0232",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010234": {
    "colours": [
@@ -4592,7 +4751,8 @@
     "Blurple / Kasumi"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-crew-shirt-ss-0234"
+   "slug": "womens/norvan-crew-shirt-ss-0234",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010238": {
    "colours": [
@@ -4614,7 +4774,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-tank-0238"
+   "slug": "womens/norvan-tank-0238",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010240": {
    "colours": [
@@ -4640,7 +4801,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/clarkia-sl-cotton-overshirt-0240"
+   "slug": "womens/clarkia-sl-cotton-overshirt-0240",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010245": {
    "colours": [
@@ -4668,7 +4830,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sunna-crew-shirt-ls-0245"
+   "slug": "womens/sunna-crew-shirt-ls-0245",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010247": {
    "colours": [
@@ -4692,7 +4855,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sunna-crew-shirt-ss-0247"
+   "slug": "womens/sunna-crew-shirt-ss-0247",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010248": {
    "colours": [
@@ -4716,7 +4880,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sunna-speed-bird-crew-shirt-ss-0248"
+   "slug": "womens/sunna-speed-bird-crew-shirt-ss-0248",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010260": {
    "colours": [
@@ -4766,7 +4931,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/naya-cropped-stowhood-jacket-0263"
+   "slug": "womens/naya-cropped-stowhood-jacket-0263",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010266": {
    "colours": [
@@ -4788,7 +4954,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sonii-utility-vest-0266"
+   "slug": "womens/sonii-utility-vest-0266",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010268": {
    "colours": [
@@ -4822,7 +4989,8 @@
     "Shincha"
    ],
    "since": "2026-11-20",
-   "slug": "womens/squamish-hoody-0268"
+   "slug": "womens/squamish-hoody-0268",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010269": {
    "colours": [
@@ -4848,7 +5016,8 @@
     "Lt Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/squamish-jacket-0269"
+   "slug": "womens/squamish-jacket-0269",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010270": {
    "colours": [
@@ -4870,7 +5039,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sinsola-hoody-0270"
+   "slug": "womens/sinsola-hoody-0270",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010271": {
    "colours": [
@@ -4892,7 +5062,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sinsola-jacket-0271"
+   "slug": "womens/sinsola-jacket-0271",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010275": {
    "colours": [
@@ -4918,7 +5089,8 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ossa-1-2-zip-hoody-0275"
+   "slug": "mens/ossa-1-2-zip-hoody-0275",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010276": {
    "colours": [
@@ -4954,7 +5126,8 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "mens/squamish-hoody-0276"
+   "slug": "mens/squamish-hoody-0276",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010280": {
    "colours": [
@@ -4976,7 +5149,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-sv-pant-0280"
+   "slug": "mens/beta-sv-pant-0280",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010282": {
    "colours": [
@@ -5000,7 +5174,8 @@
     "Cloud"
    ],
    "since": "2026-11-20",
-   "slug": "mens/atom-sl-jacket-0282"
+   "slug": "mens/atom-sl-jacket-0282",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010284": {
    "colours": [
@@ -5022,7 +5197,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/squamish-jacket-0284"
+   "slug": "mens/squamish-jacket-0284",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010285": {
    "colours": [
@@ -5050,7 +5226,8 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ossa-stowhood-jacket-0285"
+   "slug": "mens/ossa-stowhood-jacket-0285",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010287": {
    "colours": [
@@ -5072,7 +5249,8 @@
     "Arctic Silk / Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/alpha-sl-jacket-0287"
+   "slug": "mens/alpha-sl-jacket-0287",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010291": {
    "colours": [
@@ -5102,7 +5280,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cormac-crew-neck-shirt-ls-0291"
+   "slug": "mens/cormac-crew-neck-shirt-ls-0291",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010292": {
    "colours": [
@@ -5132,7 +5311,8 @@
     "Nucleus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cormac-crew-neck-shirt-ss-0292"
+   "slug": "mens/cormac-crew-neck-shirt-ss-0292",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010293": {
    "colours": [
@@ -5158,7 +5338,8 @@
     "Rune / Blaze"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cormac-logo-shirt-ss-0293"
+   "slug": "mens/cormac-logo-shirt-ss-0293",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010294": {
    "colours": [
@@ -5184,7 +5365,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cormac-hoody-0294"
+   "slug": "mens/cormac-hoody-0294",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010298": {
    "colours": [
@@ -5206,7 +5388,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-short-9-0298"
+   "slug": "mens/konseal-short-9-0298",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010299": {
    "colours": [
@@ -5230,7 +5413,8 @@
     "Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-pant-0299"
+   "slug": "mens/konseal-pant-0299",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010323": {
    "colours": [
@@ -5252,7 +5436,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/alpha-sl-pant-0323"
+   "slug": "womens/alpha-sl-pant-0323",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010325": {
    "colours": [
@@ -5274,7 +5459,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-sv-pant-0325"
+   "slug": "womens/beta-sv-pant-0325",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010327": {
    "colours": [
@@ -5298,7 +5484,8 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "womens/naya-cropped-jacket-0327"
+   "slug": "womens/naya-cropped-jacket-0327",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010328": {
    "colours": [
@@ -5320,7 +5507,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/alpha-sl-anorak-0328"
+   "slug": "womens/alpha-sl-anorak-0328",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010340": {
    "colours": [
@@ -5348,7 +5536,8 @@
     "Solitude / Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-downword-logo-shirt-ss-0340"
+   "slug": "mens/norvan-downword-logo-shirt-ss-0340",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010348": {
    "colours": [
@@ -5372,7 +5561,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "alpha-fl-20-backpack-0348"
+   "slug": "alpha-fl-20-backpack-0348",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010349": {
    "colours": [
@@ -5394,7 +5584,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "alpha-fl-30-backpack-0349"
+   "slug": "alpha-fl-30-backpack-0349",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010350": {
    "colours": [
@@ -5420,7 +5611,8 @@
     "Night Shade"
    ],
    "since": "2026-11-20",
-   "slug": "index-10-gear-organizer-0350"
+   "slug": "index-10-gear-organizer-0350",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010352": {
    "colours": [
@@ -5444,7 +5636,8 @@
     "Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "index-40-bouldering-bag-0352"
+   "slug": "index-40-bouldering-bag-0352",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010354": {
    "colours": [
@@ -5468,7 +5661,8 @@
     "Cloud / Void"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-windshell-hoody-0354"
+   "slug": "mens/norvan-windshell-hoody-0354",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010358": {
    "colours": [
@@ -5504,7 +5698,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "heliad-15-backpack-0358"
+   "slug": "heliad-15-backpack-0358",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010359": {
    "colours": [
@@ -5542,7 +5737,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "heliad-crossbody-bag-0359"
+   "slug": "heliad-crossbody-bag-0359",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010361": {
    "colours": [
@@ -5572,7 +5768,8 @@
     "Moondrop Heather"
    ],
    "since": "2026-11-20",
-   "slug": "mens/covert-cardigan-0361"
+   "slug": "mens/covert-cardigan-0361",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010364": {
    "colours": [
@@ -5598,7 +5795,8 @@
     "Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "ion-sl-chalkbag-0364"
+   "slug": "ion-sl-chalkbag-0364",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010378": {
    "colours": [
@@ -5622,7 +5820,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-jacket-0378"
+   "slug": "womens/gamma-jacket-0378",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010386": {
    "colours": [
@@ -5644,7 +5843,8 @@
     "Forage / Mantis"
    ],
    "since": "2026-11-20",
-   "slug": "womens/ar-385a-harness-0386"
+   "slug": "womens/ar-385a-harness-0386",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010387": {
    "colours": [
@@ -5666,7 +5866,8 @@
     "Dk Forage"
    ],
    "since": "2026-11-20",
-   "slug": "granville-crossbody-bag-0387"
+   "slug": "granville-crossbody-bag-0387",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010388": {
    "colours": [
@@ -5688,7 +5889,8 @@
     "Forage / Mantis"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ar-395a-harness-0388"
+   "slug": "mens/ar-395a-harness-0388",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010391": {
    "colours": [
@@ -5712,7 +5914,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-pant-0391"
+   "slug": "mens/beta-pant-0391",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010393": {
    "colours": [
@@ -5736,7 +5939,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/emblem-fleece-jogger-0393"
+   "slug": "mens/emblem-fleece-jogger-0393",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010397": {
    "colours": [
@@ -5770,7 +5974,8 @@
     "SL Forage/SL Forage"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-ld-4-gtx-shoe-0397"
+   "slug": "mens/norvan-ld-4-gtx-shoe-0397",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010398": {
    "colours": [
@@ -5808,7 +6013,8 @@
     "Solaris/Dynasty"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-ld-4-shoe-0398"
+   "slug": "mens/norvan-ld-4-shoe-0398",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010399": {
    "colours": [
@@ -5902,7 +6108,8 @@
     "Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sentinel-pant-0449"
+   "slug": "womens/sentinel-pant-0449",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010450": {
    "colours": [
@@ -5930,7 +6137,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sabre-pant-0450"
+   "slug": "mens/sabre-pant-0450",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010451": {
    "colours": [
@@ -5956,7 +6164,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sabre-bib-pant-0451"
+   "slug": "mens/sabre-bib-pant-0451",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010453": {
    "colours": [
@@ -5980,7 +6189,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/strato-pant-0453"
+   "slug": "mens/strato-pant-0453",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010454": {
    "colours": [
@@ -6008,7 +6218,8 @@
     "Shincha / Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sentinel-jacket-0454"
+   "slug": "womens/sentinel-jacket-0454",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010455": {
    "colours": [
@@ -6034,7 +6245,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sentinel-insulated-jacket-0455"
+   "slug": "womens/sentinel-insulated-jacket-0455",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010461": {
    "colours": [
@@ -6060,7 +6272,8 @@
     "White / Black"
    ],
    "since": "2026-11-20",
-   "slug": "merino-wool-grotto-mid-sock-0461"
+   "slug": "merino-wool-grotto-mid-sock-0461",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010462": {
    "colours": [
@@ -6084,7 +6297,8 @@
     "White"
    ],
    "since": "2026-11-20",
-   "slug": "merino-wool-low-cut-sock-0462"
+   "slug": "merino-wool-low-cut-sock-0462",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010463": {
    "colours": [
@@ -6110,7 +6324,8 @@
     "White/Pearl Gray"
    ],
    "since": "2026-11-20",
-   "slug": "merino-wool-mid-bird-sock-0463"
+   "slug": "merino-wool-mid-bird-sock-0463",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010464": {
    "colours": [
@@ -6138,7 +6353,8 @@
     "White"
    ],
    "since": "2026-11-20",
-   "slug": "merino-wool-mid-sock-0464"
+   "slug": "merino-wool-mid-sock-0464",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010465": {
    "colours": [
@@ -6162,7 +6378,8 @@
     "White"
    ],
    "since": "2026-11-20",
-   "slug": "synthetic-low-cut-sock-0465"
+   "slug": "synthetic-low-cut-sock-0465",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010467": {
    "colours": [
@@ -6186,7 +6403,8 @@
     "White"
    ],
    "since": "2026-11-20",
-   "slug": "synthetic-mid-sock-0467"
+   "slug": "synthetic-mid-sock-0467",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010468": {
    "colours": [
@@ -6210,7 +6428,8 @@
     "White"
    ],
    "since": "2026-11-20",
-   "slug": "synthetic-ultralightweight-mid-sock-0468"
+   "slug": "synthetic-ultralightweight-mid-sock-0468",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010474": {
    "colours": [
@@ -6236,7 +6455,8 @@
     "Passport/Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-mid-shoe-0474"
+   "slug": "mens/kragg-mid-shoe-0474",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010475": {
    "colours": [
@@ -6258,7 +6478,8 @@
     "Chili"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sidewinder-jacket-archive-0475"
+   "slug": "mens/sidewinder-jacket-archive-0475",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010476": {
    "colours": [
@@ -6284,7 +6505,8 @@
     "Mongoose / Brack / Lum"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sidewinder-jacket-0476"
+   "slug": "womens/sidewinder-jacket-0476",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010479": {
    "colours": [
@@ -6310,7 +6532,8 @@
     "Sea Salt/Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-mid-shoe-0479"
+   "slug": "womens/kragg-mid-shoe-0479",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010481": {
    "colours": [
@@ -6342,7 +6565,8 @@
     "Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-pant-0481"
+   "slug": "mens/gamma-pant-0481",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010498": {
    "colours": [
@@ -6368,7 +6592,8 @@
     "Sea Salt / Rune"
    ],
    "since": "2026-11-20",
-   "slug": "womens/omineca-short-jacket-0498"
+   "slug": "womens/omineca-short-jacket-0498",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010499": {
    "colours": [
@@ -6394,7 +6619,8 @@
     "SL Velocity/Passport Grey"
    ],
    "since": "2026-11-20",
-   "slug": "womens/postour-boot-0499"
+   "slug": "womens/postour-boot-0499",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010502": {
    "colours": [
@@ -6420,7 +6646,8 @@
     "Ultima/Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/konseal-trek-boot-0502"
+   "slug": "womens/konseal-trek-boot-0502",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010503": {
    "colours": [
@@ -6444,7 +6671,8 @@
     "Rune/Rune"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-aura-shoe-0503"
+   "slug": "womens/kragg-aura-shoe-0503",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010504": {
    "colours": [
@@ -6472,7 +6700,8 @@
     "SL Ultima/Cloud"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-trek-boot-0504"
+   "slug": "mens/konseal-trek-boot-0504",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010505": {
    "colours": [
@@ -6496,7 +6725,8 @@
     "Sea Salt/Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-aura-shoe-0505"
+   "slug": "mens/kragg-aura-shoe-0505",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010507": {
    "colours": [
@@ -6522,7 +6752,8 @@
     "Tatsu/Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/postour-boot-0507"
+   "slug": "mens/postour-boot-0507",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010511": {
    "colours": [
@@ -6546,7 +6777,8 @@
     "Spotlight"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-jacket-0511"
+   "slug": "mens/beta-jacket-0511",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010512": {
    "colours": [
@@ -6626,7 +6858,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cerium-hoody-0521"
+   "slug": "mens/cerium-hoody-0521",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010531": {
    "colours": [
@@ -6652,7 +6885,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cerium-vest-0531"
+   "slug": "mens/cerium-vest-0531",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010539": {
    "colours": [
@@ -6700,7 +6934,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/thorium-jacket-0546"
+   "slug": "womens/thorium-jacket-0546",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010547": {
    "colours": [
@@ -6724,7 +6959,8 @@
     "Kasumi"
    ],
    "since": "2026-11-20",
-   "slug": "womens/thorium-vest-0547"
+   "slug": "womens/thorium-vest-0547",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010550": {
    "colours": [
@@ -6750,7 +6986,8 @@
     "Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/delta-1-2-zip-neck-0550"
+   "slug": "mens/delta-1-2-zip-neck-0550",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010551": {
    "colours": [
@@ -6776,7 +7013,8 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "mens/delta-hoody-0551"
+   "slug": "mens/delta-hoody-0551",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010554": {
    "colours": [
@@ -6804,7 +7042,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/cerium-hoody-0554"
+   "slug": "womens/cerium-hoody-0554",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010555": {
    "colours": [
@@ -6830,7 +7069,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cerium-sv-hoody-0555"
+   "slug": "mens/cerium-sv-hoody-0555",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010556": {
    "colours": [
@@ -6856,7 +7096,8 @@
     "Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "womens/cerium-vest-0556"
+   "slug": "womens/cerium-vest-0556",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010558": {
    "colours": [
@@ -6880,7 +7121,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/cerium-sv-hoody-0558"
+   "slug": "womens/cerium-sv-hoody-0558",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010559": {
    "colours": [
@@ -6926,7 +7168,8 @@
     "Forage / Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "womens/delta-jacket-0560"
+   "slug": "womens/delta-jacket-0560",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010561": {
    "colours": [
@@ -6956,7 +7199,8 @@
     "Lt Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-hoody-0561"
+   "slug": "womens/gamma-hoody-0561",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010564": {
    "colours": [
@@ -6982,7 +7226,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/strato-jacket-0564"
+   "slug": "mens/strato-jacket-0564",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010565": {
    "colours": [
@@ -7006,7 +7251,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-sl-skirt-0565"
+   "slug": "womens/beta-sl-skirt-0565",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010577": {
    "colours": [
@@ -7030,7 +7276,8 @@
     "Blurple"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-softshell-jacket-0577"
+   "slug": "womens/norvan-softshell-jacket-0577",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010579": {
    "colours": [
@@ -7060,7 +7307,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cerium-jacket-0579"
+   "slug": "mens/cerium-jacket-0579",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010584": {
    "colours": [
@@ -7084,7 +7332,8 @@
     "Shincha"
    ],
    "since": "2026-11-20",
-   "slug": "womens/cerium-jacket-0584"
+   "slug": "womens/cerium-jacket-0584",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010588": {
    "colours": [
@@ -7110,7 +7359,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/proton-heavyweight-hoody-0588"
+   "slug": "womens/proton-heavyweight-hoody-0588",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010602": {
    "colours": [
@@ -7134,7 +7384,8 @@
     "Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "womens/clarkia-wide-leg-pant-0602"
+   "slug": "womens/clarkia-wide-leg-pant-0602",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010606": {
    "colours": [
@@ -7160,7 +7411,8 @@
     "Void"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-lightweight-hoody-0606"
+   "slug": "mens/gamma-lightweight-hoody-0606",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010608": {
    "colours": [
@@ -7208,7 +7460,8 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-lightweight-jacket-0609"
+   "slug": "mens/gamma-lightweight-jacket-0609",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010612": {
    "colours": [
@@ -7232,7 +7485,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-softshell-pant-0612"
+   "slug": "womens/norvan-softshell-pant-0612",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010613": {
    "colours": [
@@ -7256,7 +7510,8 @@
     "Blurple"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-short-3-0613"
+   "slug": "womens/norvan-short-3-0613",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010617": {
    "colours": [
@@ -7278,7 +7533,8 @@
     "Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sima-jacket-0617"
+   "slug": "womens/sima-jacket-0617",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010619": {
    "colours": [
@@ -7300,7 +7556,8 @@
     "Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sima-pullover-0619"
+   "slug": "womens/sima-pullover-0619",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010620": {
    "colours": [
@@ -7322,7 +7579,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/skyline-shirt-ls-0620"
+   "slug": "mens/skyline-shirt-ls-0620",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010621": {
    "colours": [
@@ -7344,7 +7602,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/skyline-shirt-ss-0621"
+   "slug": "mens/skyline-shirt-ss-0621",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010627": {
    "colours": [
@@ -7366,7 +7625,8 @@
     "Arctic Silk / Rune"
    ],
    "since": "2026-11-20",
-   "slug": "mutton-insulated-jacket-walk-gently-0627"
+   "slug": "mutton-insulated-jacket-walk-gently-0627",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010628": {
    "colours": [
@@ -7388,7 +7648,8 @@
     "Real Cedar"
    ],
    "since": "2026-11-20",
-   "slug": "real-cedar-shirt-ls-walk-gently-0628"
+   "slug": "real-cedar-shirt-ls-walk-gently-0628",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010633": {
    "colours": [
@@ -7416,7 +7677,8 @@
     "Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/delta-hybrid-hoody-0633"
+   "slug": "mens/delta-hybrid-hoody-0633",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010635": {
    "colours": [
@@ -7438,7 +7700,8 @@
     "Deer Hide"
    ],
    "since": "2026-11-20",
-   "slug": "dekoi-jacket-walk-gently-0635"
+   "slug": "dekoi-jacket-walk-gently-0635",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010636": {
    "colours": [
@@ -7470,7 +7733,8 @@
     "Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "mantis-16-backpack-0636"
+   "slug": "mantis-16-backpack-0636",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010643": {
    "colours": [
@@ -7500,7 +7764,8 @@
     "Stratus / Blk Sapphire"
    ],
    "since": "2026-11-20",
-   "slug": "mantis-26-backpack-0643"
+   "slug": "mantis-26-backpack-0643",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010656": {
    "colours": [
@@ -7526,7 +7791,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-insulated-jacket-0656"
+   "slug": "mens/konseal-insulated-jacket-0656",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010657": {
    "colours": [
@@ -7554,7 +7820,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/thorium-hoody-0657"
+   "slug": "mens/thorium-hoody-0657",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010667": {
    "colours": [
@@ -7580,7 +7847,8 @@
     "Vitality / Black Sapphire"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sperro-sv-jacket-0-0667"
+   "slug": "mens/sperro-sv-jacket-0-0667",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010668": {
    "colours": [
@@ -7604,7 +7872,8 @@
     "Renegade / Dk Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sperro-sv-jacket-0-0668"
+   "slug": "womens/sperro-sv-jacket-0-0668",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010682": {
    "colours": [
@@ -7630,7 +7899,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/clarkia-ar-pant-0682"
+   "slug": "womens/clarkia-ar-pant-0682",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010688": {
    "colours": [
@@ -7654,7 +7924,8 @@
     "Dynasty / Black"
    ],
    "since": "2026-11-20",
-   "slug": "alpha-lead-glove-0688"
+   "slug": "alpha-lead-glove-0688",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010691": {
    "colours": [
@@ -7682,7 +7953,8 @@
     "Mantis / Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sabre-jacket-0691"
+   "slug": "mens/sabre-jacket-0691",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010695": {
    "colours": [
@@ -7706,7 +7978,8 @@
     "Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "mens/thorium-jacket-0695"
+   "slug": "mens/thorium-jacket-0695",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010696": {
    "colours": [
@@ -7730,7 +8003,8 @@
     "Mongoose / Canvas"
    ],
    "since": "2026-11-20",
-   "slug": "sabre-glove-0696"
+   "slug": "sabre-glove-0696",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010697": {
    "colours": [
@@ -7756,7 +8030,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cronin-ar-pant-0697"
+   "slug": "mens/cronin-ar-pant-0697",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010698": {
    "colours": [
@@ -7780,7 +8055,8 @@
     "Mongoose / Canvas"
    ],
    "since": "2026-11-20",
-   "slug": "sabre-mitten-0698"
+   "slug": "sabre-mitten-0698",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010699": {
    "colours": [
@@ -7806,7 +8082,8 @@
     "Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cronin-ar-hoody-0699"
+   "slug": "mens/cronin-ar-hoody-0699",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010700": {
    "colours": [
@@ -7834,7 +8111,8 @@
     "Sea Salt / Vitality"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-jug-shirt-0700"
+   "slug": "mens/kragg-sl-cotton-jug-shirt-0700",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010702": {
    "colours": [
@@ -7862,7 +8140,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-cotton-emblem-crew-neck-shirt-0702"
+   "slug": "mens/kragg-cotton-emblem-crew-neck-shirt-0702",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010703": {
    "colours": [
@@ -7890,7 +8169,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-cotton-v6-shirt-0703"
+   "slug": "mens/kragg-cotton-v6-shirt-0703",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010704": {
    "colours": [
@@ -7914,7 +8194,8 @@
     "Mongoose / Nucleus"
    ],
    "since": "2026-11-20",
-   "slug": "aerios-18-backpack-0704"
+   "slug": "aerios-18-backpack-0704",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010705": {
    "colours": [
@@ -7936,7 +8217,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "aerios-35-backpack-0705"
+   "slug": "aerios-35-backpack-0705",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010707": {
    "colours": [
@@ -7962,7 +8244,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "axios-10-backpack-0707"
+   "slug": "axios-10-backpack-0707",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010708": {
    "colours": [
@@ -7984,7 +8267,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "axios-20-tote-0708"
+   "slug": "axios-20-tote-0708",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010709": {
    "colours": [
@@ -8010,7 +8294,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "axios-4-crossbody-0709"
+   "slug": "axios-4-crossbody-0709",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010710": {
    "colours": [
@@ -8036,7 +8321,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "carrier-35-weekender-0710"
+   "slug": "carrier-35-weekender-0710",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010716": {
    "colours": [
@@ -8060,7 +8346,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "ion-chalk-bucket-0716"
+   "slug": "ion-chalk-bucket-0716",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010718": {
    "colours": [
@@ -8088,7 +8375,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "konseal-15-backpack-0718"
+   "slug": "konseal-15-backpack-0718",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010719": {
    "colours": [
@@ -8112,7 +8400,8 @@
     "Dark Jade / Black"
    ],
    "since": "2026-11-20",
-   "slug": "micon-37-backpack-0719"
+   "slug": "micon-37-backpack-0719",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010720": {
    "colours": [
@@ -8136,7 +8425,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "quintic-16-backpack-0720"
+   "slug": "quintic-16-backpack-0720",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010721": {
    "colours": [
@@ -8160,7 +8450,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "auris-bucket-hat-0721"
+   "slug": "auris-bucket-hat-0721",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010722": {
    "colours": [
@@ -8184,7 +8475,8 @@
     "Void / Black"
    ],
    "since": "2026-11-30",
-   "slug": "rho-neck-gaiter-keyline-grotto-print-0722"
+   "slug": "rho-neck-gaiter-keyline-grotto-print-0722",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010723": {
    "colours": [
@@ -8208,7 +8500,8 @@
     "Void / Black"
    ],
    "since": "2026-11-30",
-   "slug": "rho-toque-keyline-grotto-print-0723"
+   "slug": "rho-toque-keyline-grotto-print-0723",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010726": {
    "colours": [
@@ -8234,7 +8527,8 @@
     "Solitude Heather"
    ],
    "since": "2026-11-20",
-   "slug": "mens/covert-pullover-hoody-0726"
+   "slug": "mens/covert-pullover-hoody-0726",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010727": {
    "colours": [
@@ -8264,7 +8558,8 @@
     "Solitude Heather"
    ],
    "since": "2026-11-20",
-   "slug": "mens/covert-cardigan-0727"
+   "slug": "mens/covert-cardigan-0727",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010728": {
    "colours": [
@@ -8292,7 +8587,8 @@
     "Solitude Heather"
    ],
    "since": "2026-11-20",
-   "slug": "mens/covert-vest-0728"
+   "slug": "mens/covert-vest-0728",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010729": {
    "colours": [
@@ -8320,7 +8616,8 @@
     "Void Heather"
    ],
    "since": "2026-11-20",
-   "slug": "mens/covert-1-2-zip-neck-0729"
+   "slug": "mens/covert-1-2-zip-neck-0729",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010730": {
    "colours": [
@@ -8346,7 +8643,8 @@
     "Solitude / Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-downword-logo-shirt-ls-0730"
+   "slug": "mens/norvan-downword-logo-shirt-ls-0730",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010731": {
    "colours": [
@@ -8370,7 +8668,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-softshell-jacket-0731"
+   "slug": "mens/norvan-softshell-jacket-0731",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010732": {
    "colours": [
@@ -8394,7 +8693,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-softshell-pant-0732"
+   "slug": "mens/norvan-softshell-pant-0732",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010733": {
    "colours": [
@@ -8422,7 +8722,8 @@
     "Bracken / Larch"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cormac-speed-bird-shirt-0733"
+   "slug": "mens/cormac-speed-bird-shirt-0733",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010735": {
    "colours": [
@@ -8454,7 +8755,8 @@
     "Solitude Heather"
    ],
    "since": "2026-11-20",
-   "slug": "womens/covert-cardigan-0735"
+   "slug": "womens/covert-cardigan-0735",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010736": {
    "colours": [
@@ -8484,7 +8786,8 @@
     "Rune Hthr / Mon / Lumin"
    ],
    "since": "2026-11-20",
-   "slug": "womens/covert-1-2-zip-neck-0736"
+   "slug": "womens/covert-1-2-zip-neck-0736",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010737": {
    "colours": [
@@ -8510,7 +8813,8 @@
     "Mongoose Heather"
    ],
    "since": "2026-11-20",
-   "slug": "womens/covert-pant-0737"
+   "slug": "womens/covert-pant-0737",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010738": {
    "colours": [
@@ -8536,7 +8840,8 @@
     "Renegade"
    ],
    "since": "2026-11-30",
-   "slug": "womens/kragg-cotton-flow-state-crew-neck-shirt-ls-0738"
+   "slug": "womens/kragg-cotton-flow-state-crew-neck-shirt-ls-0738",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010739": {
    "colours": [
@@ -8564,7 +8869,8 @@
     "Lt Renegade / Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-cotton-since-1989-crew-neck-shirt-ls-0739"
+   "slug": "womens/kragg-cotton-since-1989-crew-neck-shirt-ls-0739",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010740": {
    "colours": [
@@ -8618,7 +8924,8 @@
     "Lt Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-mx-jacket-0741"
+   "slug": "womens/gamma-mx-jacket-0741",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010742": {
    "colours": [
@@ -8642,7 +8949,8 @@
     "Bracken / Dk Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "womens/omineca-down-pant-0742"
+   "slug": "womens/omineca-down-pant-0742",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010743": {
    "colours": [
@@ -8670,7 +8978,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-cotton-flow-state-crew-neck-shirt-0743"
+   "slug": "womens/kragg-cotton-flow-state-crew-neck-shirt-0743",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010744": {
    "colours": [
@@ -8698,7 +9007,8 @@
     "White Light / Luminary"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-cotton-dream-state-crew-neck-shirt-0744"
+   "slug": "womens/kragg-cotton-dream-state-crew-neck-shirt-0744",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010746": {
    "colours": [
@@ -8724,7 +9034,8 @@
     "Lt Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/clarkia-ar-insulated-hoody-0746"
+   "slug": "womens/clarkia-ar-insulated-hoody-0746",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010747": {
    "colours": [
@@ -8750,7 +9061,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/altira-insulated-cropped-jacket-0747"
+   "slug": "womens/altira-insulated-cropped-jacket-0747",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010748": {
    "colours": [
@@ -8774,7 +9086,8 @@
     "Kasumi / Blurple"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-crew-shirt-ls-0748"
+   "slug": "womens/norvan-crew-shirt-ls-0748",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010749": {
    "colours": [
@@ -8802,7 +9115,8 @@
     "Mongoose / Brack / Lum"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-zip-neck-0749"
+   "slug": "womens/rho-zip-neck-0749",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010753": {
    "colours": [
@@ -8828,7 +9142,8 @@
     "LT Rene / Rene / Rocket"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-bottom-0753"
+   "slug": "womens/rho-bottom-0753",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010754": {
    "colours": [
@@ -8854,7 +9169,8 @@
     "Mongoose / Brack / Lum"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-hoody-0754"
+   "slug": "womens/rho-hoody-0754",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010757": {
    "colours": [
@@ -8880,7 +9196,8 @@
     "LT Rene / Rene / Rocket"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-crew-neck-ls-0757"
+   "slug": "womens/rho-crew-neck-ls-0757",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010758": {
    "colours": [
@@ -8904,7 +9221,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sentinel-insulated-pant-0758"
+   "slug": "womens/sentinel-insulated-pant-0758",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010760": {
    "colours": [
@@ -8930,7 +9248,8 @@
     "Shincha / Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sentinel-bib-pant-0760"
+   "slug": "womens/sentinel-bib-pant-0760",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010762": {
    "colours": [
@@ -8952,7 +9271,8 @@
     "Citrus"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sidewinder-jacket-archive-0762"
+   "slug": "womens/sidewinder-jacket-archive-0762",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010763": {
    "colours": [
@@ -8974,7 +9294,8 @@
     "Kasumi / Violectric"
    ],
    "since": "2026-11-30",
-   "slug": "womens/rho-zip-neck-keyline-grotto-print-0763"
+   "slug": "womens/rho-zip-neck-keyline-grotto-print-0763",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010764": {
    "colours": [
@@ -8996,7 +9317,8 @@
     "Rune / Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "adze-pant-walk-gently-0764"
+   "slug": "adze-pant-walk-gently-0764",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010772": {
    "colours": [
@@ -9020,7 +9342,8 @@
     "Tatsu / Blaze"
    ],
    "since": "2026-11-20",
-   "slug": "selisya-knit-toque-walk-gently-0772"
+   "slug": "selisya-knit-toque-walk-gently-0772",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010773": {
    "colours": [
@@ -9042,7 +9365,8 @@
     "Blaze"
    ],
    "since": "2026-11-20",
-   "slug": "ecm-kragg-tshirt-walk-gently-0773"
+   "slug": "ecm-kragg-tshirt-walk-gently-0773",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010804": {
    "colours": [
@@ -9068,7 +9392,8 @@
     "Dark Jade / Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sidewinder-jacket-0804"
+   "slug": "mens/sidewinder-jacket-0804",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010855": {
    "colours": [
@@ -9092,7 +9417,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/fissile-insulated-pant-0855"
+   "slug": "mens/fissile-insulated-pant-0855",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010860": {
    "colours": [
@@ -9118,7 +9444,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/satoro-merino-wool-bottom-0860"
+   "slug": "mens/satoro-merino-wool-bottom-0860",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010861": {
    "colours": [
@@ -9146,7 +9473,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/satoro-merino-wool-crew-neck-ls-0861"
+   "slug": "mens/satoro-merino-wool-crew-neck-ls-0861",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010862": {
    "colours": [
@@ -9172,7 +9500,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/satoro-merino-wool-zip-neck-0862"
+   "slug": "mens/satoro-merino-wool-zip-neck-0862",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010866": {
    "colours": [
@@ -9198,7 +9527,8 @@
     "Stratus / Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-insulated-jacket-0866"
+   "slug": "mens/beta-insulated-jacket-0866",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010868": {
    "colours": [
@@ -9230,7 +9560,8 @@
     "Vitality"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-jacket-0868"
+   "slug": "mens/beta-jacket-0868",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010869": {
    "colours": [
@@ -9264,7 +9595,8 @@
     "Sea Salt / Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-jacket-0869"
+   "slug": "womens/beta-jacket-0869",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010873": {
    "colours": [
@@ -9290,7 +9622,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rush-bib-pant-0873"
+   "slug": "mens/rush-bib-pant-0873",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010876": {
    "colours": [
@@ -9314,7 +9647,8 @@
     "Kasumi"
    ],
    "since": "2026-11-20",
-   "slug": "womens/andessa-insulated-pant-0876"
+   "slug": "womens/andessa-insulated-pant-0876",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010881": {
    "colours": [
@@ -9342,7 +9676,8 @@
     "Solitude"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-sl-jacket-0881"
+   "slug": "womens/beta-sl-jacket-0881",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010886": {
    "colours": [
@@ -9370,7 +9705,8 @@
     "Nucleus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-sl-jacket-0886"
+   "slug": "mens/beta-sl-jacket-0886",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010888": {
    "colours": [
@@ -9394,7 +9730,8 @@
     "Lt Renegade / Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rula-t-shirt-ls-0888"
+   "slug": "womens/rula-t-shirt-ls-0888",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010894": {
    "colours": [
@@ -9418,7 +9755,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/therme-insulated-jacket-0894"
+   "slug": "mens/therme-insulated-jacket-0894",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010895": {
    "colours": [
@@ -9444,7 +9782,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-lightweight-hoody-0895"
+   "slug": "mens/gamma-lightweight-hoody-0895",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010896": {
    "colours": [
@@ -9468,7 +9807,8 @@
     "Void"
    ],
    "since": "2026-11-20",
-   "slug": "mens/solano-jacket-0896"
+   "slug": "mens/solano-jacket-0896",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010920": {
    "colours": [
@@ -9496,7 +9836,8 @@
     "Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-sv-zip-neck-0920"
+   "slug": "womens/rho-sv-zip-neck-0920",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010921": {
    "colours": [
@@ -9520,7 +9861,8 @@
     "Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-sv-bottom-0921"
+   "slug": "womens/rho-sv-bottom-0921",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010922": {
    "colours": [
@@ -9546,7 +9888,8 @@
     "Renegade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-sv-crew-neck-ls-0922"
+   "slug": "womens/rho-sv-crew-neck-ls-0922",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010924": {
    "colours": [
@@ -9574,7 +9917,8 @@
     "Larch"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-lightweight-hoody-0924"
+   "slug": "womens/gamma-lightweight-hoody-0924",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010928": {
    "colours": [
@@ -9600,7 +9944,8 @@
     "Solitude"
    ],
    "since": "2026-11-20",
-   "slug": "womens/olera-zip-neck-0928"
+   "slug": "womens/olera-zip-neck-0928",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010931": {
    "colours": [
@@ -9626,7 +9971,8 @@
     "Sea Salt / Kasumi"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rula-t-shirt-ss-0931"
+   "slug": "womens/rula-t-shirt-ss-0931",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010932": {
    "colours": [
@@ -9650,7 +9996,8 @@
     "Larch / Dk Grey"
    ],
    "since": "2026-11-20",
-   "slug": "mens/alpha-jacket-0932"
+   "slug": "mens/alpha-jacket-0932",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010933": {
    "colours": [
@@ -9672,7 +10019,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/alpha-sv-bib-pant-0933"
+   "slug": "womens/alpha-sv-bib-pant-0933",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010934": {
    "colours": [
@@ -9694,7 +10042,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/alpha-sv-bib-pant-0934"
+   "slug": "mens/alpha-sv-bib-pant-0934",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010936": {
    "colours": [
@@ -9722,7 +10071,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-sv-zip-neck-0936"
+   "slug": "mens/rho-sv-zip-neck-0936",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010937": {
    "colours": [
@@ -9748,7 +10098,8 @@
     "Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-sv-bottom-0937"
+   "slug": "mens/rho-sv-bottom-0937",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010939": {
    "colours": [
@@ -9772,7 +10123,8 @@
     "Void"
    ],
    "since": "2026-11-20",
-   "slug": "mens/serratous-pant-0939"
+   "slug": "mens/serratous-pant-0939",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010940": {
    "colours": [
@@ -9798,7 +10150,8 @@
     "Rune"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-jacket-0940"
+   "slug": "mens/gamma-jacket-0940",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010941": {
    "colours": [
@@ -9824,7 +10177,8 @@
     "Void / Cloud"
    ],
    "since": "2026-11-20",
-   "slug": "mens/serratus-hoody-0941"
+   "slug": "mens/serratus-hoody-0941",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010942": {
    "colours": [
@@ -9850,7 +10204,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/macai-jacket-0942"
+   "slug": "mens/macai-jacket-0942",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010944": {
    "colours": [
@@ -9876,7 +10231,8 @@
     "Solitude"
    ],
    "since": "2026-11-20",
-   "slug": "womens/olera-crew-neck-pullover-0944"
+   "slug": "womens/olera-crew-neck-pullover-0944",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010950": {
    "colours": [
@@ -9900,7 +10256,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "mens/solano-hoody-0950"
+   "slug": "mens/solano-hoody-0950",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010952": {
    "colours": [
@@ -9928,7 +10285,8 @@
     "Vitality"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ralle-insulated-jacket-0952"
+   "slug": "mens/ralle-insulated-jacket-0952",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010953": {
    "colours": [
@@ -9952,7 +10310,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ralle-parka-0953"
+   "slug": "mens/ralle-parka-0953",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010954": {
    "colours": [
@@ -9978,7 +10337,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-mx-pant-0954"
+   "slug": "womens/gamma-mx-pant-0954",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010962": {
    "colours": [
@@ -10004,7 +10364,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/leutia-pant-0962"
+   "slug": "womens/leutia-pant-0962",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010963": {
    "colours": [
@@ -10030,7 +10391,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/nia-pant-0963"
+   "slug": "womens/nia-pant-0963",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010971": {
    "colours": [
@@ -10056,7 +10418,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cronin-insulated-overshirt-0971"
+   "slug": "mens/cronin-insulated-overshirt-0971",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010979": {
    "colours": [
@@ -10088,7 +10451,8 @@
     "Orca"
    ],
    "since": "2026-11-20",
-   "slug": "bird-word-toque-0979"
+   "slug": "bird-word-toque-0979",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010980": {
    "colours": [
@@ -10122,7 +10486,8 @@
     "Solitude / Void"
    ],
    "since": "2026-11-20",
-   "slug": "grotto-toque-0980"
+   "slug": "grotto-toque-0980",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010983": {
    "colours": [
@@ -10150,7 +10515,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "merino-wool-grotto-ski-sock-0983"
+   "slug": "merino-wool-grotto-ski-sock-0983",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010984": {
    "colours": [
@@ -10174,7 +10540,8 @@
     "Black / Canvas"
    ],
    "since": "2026-11-20",
-   "slug": "merino-wool-ski-sock-0984"
+   "slug": "merino-wool-ski-sock-0984",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011001": {
    "colours": [
@@ -10200,7 +10567,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/therme-jacket-1001"
+   "slug": "mens/therme-jacket-1001",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011003": {
    "colours": [
@@ -10226,7 +10594,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-sv-jacket-1003"
+   "slug": "mens/beta-sv-jacket-1003",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011013": {
    "colours": [
@@ -10252,7 +10621,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-sv-jacket-1013"
+   "slug": "womens/beta-sv-jacket-1013",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011036": {
    "colours": [
@@ -10274,7 +10644,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cerium-sl-hoody-1036"
+   "slug": "mens/cerium-sl-hoody-1036",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011062": {
    "colours": [
@@ -10306,7 +10677,8 @@
     "Rune / Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-ar-jacket-1062"
+   "slug": "mens/beta-ar-jacket-1062",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011102": {
    "colours": [
@@ -10328,7 +10700,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-tight-1102"
+   "slug": "mens/norvan-tight-1102",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011121": {
    "colours": [
@@ -10350,7 +10723,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sonii-sl-skort-4-1121"
+   "slug": "womens/sonii-sl-skort-4-1121",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011122": {
    "colours": [
@@ -10372,7 +10746,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sonii-sl-utility-short-10-1122"
+   "slug": "womens/sonii-sl-utility-short-10-1122",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011251": {
    "colours": [
@@ -10394,7 +10769,8 @@
     "MULTI/MULTI"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-trek-boot-walk-gently-1251"
+   "slug": "mens/konseal-trek-boot-walk-gently-1251",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011254": {
    "colours": [
@@ -10418,7 +10794,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-legging-1254"
+   "slug": "womens/norvan-legging-1254",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011261": {
    "colours": [
@@ -10440,7 +10817,8 @@
     "MULTI/MULTI"
    ],
    "since": "2026-11-20",
-   "slug": "womens/konseal-trek-boot-walk-gently-1261"
+   "slug": "womens/konseal-trek-boot-walk-gently-1261",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011263": {
    "colours": [
@@ -10466,7 +10844,8 @@
     "Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "verro-20-backpack-1263"
+   "slug": "verro-20-backpack-1263",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000011434": {
    "colours": [
@@ -10490,7 +10869,8 @@
     "Ultima"
    ],
    "since": "2026-11-20",
-   "slug": "quintic-28-backpack-1434"
+   "slug": "quintic-28-backpack-1434",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "XH00002050": {
    "colours": [
@@ -10512,7 +10892,8 @@
     "No Color"
    ],
    "since": "2026-11-20",
-   "slug": "nu-durable-water-repellent"
+   "slug": "nu-durable-water-repellent",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "XH00002051": {
    "colours": [
@@ -10534,7 +10915,8 @@
     "No Color"
    ],
    "since": "2026-11-20",
-   "slug": "nu-down-detergent"
+   "slug": "nu-down-detergent",
+   "up_since": "2026-12-02T00:02:32+00:00"
   },
   "XH00002055": {
    "colours": [
@@ -10556,7 +10938,8 @@
     "No Color"
    ],
    "since": "2026-11-20",
-   "slug": "nu-technical-detergent"
+   "slug": "nu-technical-detergent",
+   "up_since": "2026-12-02T00:02:32+00:00"
   }
  },
  "removed": {
