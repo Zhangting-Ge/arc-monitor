@@ -61,8 +61,8 @@
    "low_d": "2026-11-24",
    "low_max": 50.4,
    "low_max_d": "2026-11-27",
-   "max": 63,
-   "min": 63,
+   "max": 90,
+   "min": 90,
    "name": "Ionia Merino Wool Shirt SS Men's",
    "price": 90,
    "seen": [
@@ -70,7 +70,8 @@
     "Void"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ionia-merino-wool-shirt-ss"
+   "slug": "mens/ionia-merino-wool-shirt-ss",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000007309": {
    "colours": [
@@ -132,15 +133,16 @@
    "low_d": "2026-11-23",
    "low_max": 108,
    "low_max_d": "2026-11-27",
-   "max": 135,
-   "min": 135,
+   "max": 225,
+   "min": 225,
    "name": "Secant Comp Short Men's",
    "price": 225,
    "seen": [
     "Passport"
    ],
    "since": "2026-11-20",
-   "slug": "mens/secant-comp-short"
+   "slug": "mens/secant-comp-short",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000007423": {
    "colours": [
@@ -156,8 +158,8 @@
    "low_d": "2026-11-23",
    "low_max": 26.4,
    "low_max_d": "2026-11-27",
-   "max": 33,
-   "min": 33,
+   "max": 55,
+   "min": 55,
    "name": "Mallow Toque",
    "price": 55,
    "seen": [
@@ -166,7 +168,8 @@
     "Solitude"
    ],
    "since": "2026-11-20",
-   "slug": "mallow-toque"
+   "slug": "mallow-toque",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000007469": {
    "colours": [
@@ -180,15 +183,16 @@
    "low_d": "2026-11-24",
    "low_max": 145.6,
    "low_max_d": "2026-11-27",
-   "max": 182,
-   "min": 182,
+   "max": 260,
+   "min": 260,
    "name": "Carrier 40 Duffle",
    "price": 260,
    "seen": [
     "Canvas"
    ],
    "since": "2026-11-20",
-   "slug": "carrier-40-duffle-7469"
+   "slug": "carrier-40-duffle-7469",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000007474": {
    "colours": [
@@ -202,15 +206,16 @@
    "low_d": "2026-11-24",
    "low_max": 168,
    "low_max_d": "2026-11-27",
-   "max": 210,
-   "min": 210,
+   "max": 300,
+   "min": 300,
    "name": "Carrier 75 Duffle",
    "price": 300,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "carrier-75-duffle-7474"
+   "slug": "carrier-75-duffle-7474",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000007688": {
    "colours": [
@@ -295,15 +300,16 @@
    "low_d": "2026-11-24",
    "low_max": 24,
    "low_max_d": "2026-11-27",
-   "max": 30,
-   "min": 30,
+   "max": 60,
+   "min": 60,
    "name": "Performance Trucker Hat",
    "price": 60,
    "seen": [
     "24K Black"
    ],
    "since": "2026-11-20",
-   "slug": "performance-trucker-hat"
+   "slug": "performance-trucker-hat",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000007791": {
    "colours": [
@@ -318,8 +324,8 @@
    "low_d": "2026-11-24",
    "low_max": 56,
    "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
+   "max": 100,
+   "min": 100,
    "name": "Incendo Short 9\" Men's",
    "price": 100,
    "seen": [
@@ -327,7 +333,8 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "mens/incendo-short-9"
+   "slug": "mens/incendo-short-9",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000007856": {
    "colours": [
@@ -483,15 +490,16 @@
    "low_d": "2026-11-23",
    "low_max": 224,
    "low_max_d": "2026-11-27",
-   "max": 280,
-   "min": 280,
+   "max": 400,
+   "min": 400,
    "name": "Gamma MX Hoody Men's",
    "price": 400,
    "seen": [
     "Dk Stratus / Fluidity"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-mx-hoody-8485"
+   "slug": "mens/gamma-mx-hoody-8485",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000008486": {
    "colours": [
@@ -506,8 +514,8 @@
    "low_d": "2026-11-23",
    "low_max": 196,
    "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
+   "max": 350,
+   "min": 350,
    "name": "Gamma MX Jacket Men's",
    "price": 350,
    "seen": [
@@ -515,7 +523,8 @@
     "Spotlight"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-mx-jacket-8486"
+   "slug": "mens/gamma-mx-jacket-8486",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000008513": {
    "colours": [
@@ -529,15 +538,16 @@
    "low_d": "2026-11-24",
    "low_max": 96,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 200,
+   "min": 200,
    "name": "Beta Down Mitten",
    "price": 200,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "beta-down-mitten-8513"
+   "slug": "beta-down-mitten-8513",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000008535": {
    "colours": [
@@ -622,15 +632,16 @@
    "low_d": "2026-11-23",
    "low_max": 140,
    "low_max_d": "2026-11-27",
-   "max": 175,
-   "min": 175,
+   "max": 250,
+   "min": 250,
    "name": "Alpha FL 20 Backpack",
    "price": 250,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "alpha-fl-20-backpack-8984"
+   "slug": "alpha-fl-20-backpack-8984",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009019": {
    "colours": [
@@ -647,8 +658,8 @@
    "low_d": "2026-11-24",
    "low_max": 128.8,
    "low_max_d": "2026-11-27",
-   "max": 161,
-   "min": 161,
+   "max": 230,
+   "min": 230,
    "name": "Vertex Alpine Shoe Men's",
    "price": 230,
    "seen": [
@@ -658,7 +669,8 @@
     "Solitude/Dk Solitude"
    ],
    "since": "2026-11-20",
-   "slug": "mens/vertex-alpine-shoe"
+   "slug": "mens/vertex-alpine-shoe",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009028": {
    "colours": [
@@ -841,8 +853,8 @@
    "low_d": "2026-11-24",
    "low_max": 72,
    "low_max_d": "2026-11-27",
-   "max": 90,
-   "min": 90,
+   "max": 180,
+   "min": 180,
    "name": "Kragg Insulated Shoe Men's",
    "price": 180,
    "seen": [
@@ -851,7 +863,8 @@
     "Carob/Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-insulated-shoe-9205"
+   "slug": "mens/kragg-insulated-shoe-9205",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009210": {
    "colours": [
@@ -894,15 +907,16 @@
    "low_d": "2026-11-24",
    "low_max": 145.6,
    "low_max_d": "2026-11-27",
-   "max": 182,
-   "min": 182,
+   "max": 260,
+   "min": 260,
    "name": "Incendo Hybrid Hoody Men's",
    "price": 260,
    "seen": [
     "Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "mens/incendo-hybrid-hoody"
+   "slug": "mens/incendo-hybrid-hoody",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009299": {
    "colours": [
@@ -916,15 +930,16 @@
    "low_d": "2026-11-23",
    "low_max": 196,
    "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
+   "max": 350,
+   "min": 350,
    "name": "Carrier 100 Duffle",
    "price": 350,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "carrier-100-duffle-9299"
+   "slug": "carrier-100-duffle-9299",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009320": {
    "colours": [
@@ -938,15 +953,16 @@
    "low_d": "2026-11-23",
    "low_max": 48,
    "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
+   "max": 120,
+   "min": 120,
    "name": "Rho LT Bottom Print Men's",
    "price": 120,
    "seen": [
     "Carob Grottoflage"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-lt-bottom-print-9320"
+   "slug": "mens/rho-lt-bottom-print-9320",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009321": {
    "colours": [
@@ -1007,8 +1023,8 @@
    "low_d": "2026-11-24",
    "low_max": 28,
    "low_max_d": "2026-11-27",
-   "max": 35,
-   "min": 35,
+   "max": 50,
+   "min": 50,
    "name": "Gamma 5 Panel Cap",
    "price": 50,
    "seen": [
@@ -1016,7 +1032,8 @@
     "Phosphorescent"
    ],
    "since": "2026-11-20",
-   "slug": "gamma-5-panel-cap-9484"
+   "slug": "gamma-5-panel-cap-9484",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009486": {
    "colours": [
@@ -1030,15 +1047,16 @@
    "low_d": "2026-11-23",
    "low_max": 22.4,
    "low_max_d": "2026-11-27",
-   "max": 28,
-   "min": 28,
+   "max": 80,
+   "min": 80,
    "name": "Sinsolo Bucket Hat",
    "price": 80,
    "seen": [
     "Verve"
    ],
    "since": "2026-11-20",
-   "slug": "sinsolo-bucket-hat-9486"
+   "slug": "sinsolo-bucket-hat-9486",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009487": {
    "colours": [
@@ -1052,15 +1070,16 @@
    "low_d": "2026-11-24",
    "low_max": 22.4,
    "low_max_d": "2026-11-27",
-   "max": 28,
-   "min": 28,
+   "max": 80,
+   "min": 80,
    "name": "Sinsola Shade Hat",
    "price": 80,
    "seen": [
     "Ray"
    ],
    "since": "2026-11-20",
-   "slug": "sinsola-shade-hat-9487"
+   "slug": "sinsola-shade-hat-9487",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009488": {
    "colours": [
@@ -1075,8 +1094,8 @@
    "low_d": "2026-11-23",
    "low_max": 28,
    "low_max_d": "2026-11-27",
-   "max": 35,
-   "min": 35,
+   "max": 50,
+   "min": 50,
    "name": "Bird Word Trucker Hat",
    "price": 50,
    "seen": [
@@ -1084,7 +1103,8 @@
     "Tatsu / Forage"
    ],
    "since": "2026-11-20",
-   "slug": "bird-word-trucker-hat-9488"
+   "slug": "bird-word-trucker-hat-9488",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009489": {
    "colours": [
@@ -1101,8 +1121,8 @@
    "low_d": "2026-11-23",
    "low_max": 42,
    "low_max_d": "2026-11-27",
-   "max": 52.5,
-   "min": 52.5,
+   "max": 75,
+   "min": 75,
    "name": "Aerios 5 Panel Cap",
    "price": 75,
    "seen": [
@@ -1112,7 +1132,8 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "aerios-5-panel-cap-9489"
+   "slug": "aerios-5-panel-cap-9489",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009492": {
    "colours": [
@@ -1349,15 +1370,16 @@
    "low_d": "2026-11-24",
    "low_max": 89.6,
    "low_max_d": "2026-11-27",
-   "max": 112,
-   "min": 112,
+   "max": 160,
+   "min": 160,
    "name": "Gamma SL Pant Men's",
    "price": 160,
    "seen": [
     "Forage"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-sl-pant-9525"
+   "slug": "mens/gamma-sl-pant-9525",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009527": {
    "colours": [
@@ -1372,8 +1394,8 @@
    "low_d": "2026-11-24",
    "low_max": 134.4,
    "low_max_d": "2026-11-27",
-   "max": 168,
-   "min": 168,
+   "max": 240,
+   "min": 240,
    "name": "Serratus Pant Men's",
    "price": 240,
    "seen": [
@@ -1381,7 +1403,8 @@
     "Vitality / Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/serratus-pant-9527"
+   "slug": "mens/serratus-pant-9527",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009531": {
    "colours": [
@@ -1395,15 +1418,16 @@
    "low_d": "2026-11-24",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
+   "max": 120,
+   "min": 120,
    "name": "Gamma SL Short 9\" Men's",
    "price": 120,
    "seen": [
     "Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-sl-short-9-9531"
+   "slug": "mens/gamma-sl-short-9-9531",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009534": {
    "colours": [
@@ -1417,15 +1441,16 @@
    "low_d": "2026-11-23",
    "low_max": 156.8,
    "low_max_d": "2026-11-27",
-   "max": 196,
-   "min": 196,
+   "max": 280,
+   "min": 280,
    "name": "Rhoam Pant Men's",
    "price": 280,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rhoam-pant-9534"
+   "slug": "mens/rhoam-pant-9534",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009541": {
    "colours": [
@@ -1439,15 +1464,16 @@
    "low_d": "2026-11-23",
    "low_max": 100.8,
    "low_max_d": "2026-11-27",
-   "max": 126,
-   "min": 126,
+   "max": 180,
+   "min": 180,
    "name": "Rhoam Short Men's",
    "price": 180,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rhoam-short-9541"
+   "slug": "mens/rhoam-short-9541",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009562": {
    "colours": [
@@ -1486,8 +1512,8 @@
    "low_d": "2026-11-23",
    "low_max": 224,
    "low_max_d": "2026-11-27",
-   "max": 280,
-   "min": 280,
+   "max": 400,
+   "min": 400,
    "name": "Solano Hoody Men's",
    "price": 400,
    "seen": [
@@ -1496,7 +1522,8 @@
     "Robotica"
    ],
    "since": "2026-11-20",
-   "slug": "mens/solano-hoody-9568"
+   "slug": "mens/solano-hoody-9568",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009570": {
    "colours": [
@@ -1511,8 +1538,8 @@
    "low_d": "2026-11-24",
    "low_max": 196,
    "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
+   "max": 350,
+   "min": 350,
    "name": "Serratus Hoody Men's",
    "price": 350,
    "seen": [
@@ -1520,7 +1547,8 @@
     "Spotlight"
    ],
    "since": "2026-11-20",
-   "slug": "mens/serratus-hoody-9570"
+   "slug": "mens/serratus-hoody-9570",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009572": {
    "colours": [
@@ -1534,15 +1562,16 @@
    "low_d": "2026-11-23",
    "low_max": 252,
    "low_max_d": "2026-11-27",
-   "max": 315,
-   "min": 315,
+   "max": 450,
+   "min": 450,
    "name": "Rhoam Hybrid Jacket Men's",
    "price": 450,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rhoam-hybrid-jacket-9572"
+   "slug": "mens/rhoam-hybrid-jacket-9572",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009601": {
    "colours": [
@@ -1557,8 +1586,8 @@
    "low_d": "2026-11-23",
    "low_max": 64.4,
    "low_max_d": "2026-11-27",
-   "max": 80.5,
-   "min": 80.5,
+   "max": 230,
+   "min": 230,
    "name": "Sylan GTX Shoe Men's",
    "price": 230,
    "seen": [
@@ -1566,7 +1595,8 @@
     "Stratus/Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sylan-gtx-shoe-9601"
+   "slug": "mens/sylan-gtx-shoe-9601",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009602": {
    "colours": [
@@ -1581,8 +1611,8 @@
    "low_d": "2026-11-24",
    "low_max": 140,
    "low_max_d": "2026-11-27",
-   "max": 175,
-   "min": 175,
+   "max": 250,
+   "min": 250,
    "name": "Vertex Alpine GTX Shoe Men's",
    "price": 250,
    "seen": [
@@ -1590,7 +1620,8 @@
     "Rune/Esoteric"
    ],
    "since": "2026-11-20",
-   "slug": "mens/vertex-alpine-gtx-shoe-9602"
+   "slug": "mens/vertex-alpine-gtx-shoe-9602",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009603": {
    "colours": [
@@ -1658,8 +1689,8 @@
    "low_d": "2026-11-24",
    "low_max": 76,
    "low_max_d": "2026-11-27",
-   "max": 95,
-   "min": 95,
+   "max": 190,
+   "min": 190,
    "name": "Vertex Speed Shoe Men's",
    "price": 190,
    "seen": [
@@ -1668,7 +1699,8 @@
     "Moondrop DK/Solaris"
    ],
    "since": "2026-11-20",
-   "slug": "mens/vertex-speed-shoe-9613"
+   "slug": "mens/vertex-speed-shoe-9613",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009619": {
    "colours": [
@@ -1709,15 +1741,16 @@
    "low_d": "2026-11-23",
    "low_max": 196,
    "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
+   "max": 350,
+   "min": 350,
    "name": "Solano Jacket Men's",
    "price": 350,
    "seen": [
     "Robotica"
    ],
    "since": "2026-11-20",
-   "slug": "mens/solano-jacket-9650"
+   "slug": "mens/solano-jacket-9650",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009655": {
    "colours": [
@@ -1731,15 +1764,16 @@
    "low_d": "2026-11-23",
    "low_max": 100.8,
    "low_max_d": "2026-11-27",
-   "max": 126,
-   "min": 126,
+   "max": 180,
+   "min": 180,
    "name": "Skaha Harness",
    "price": 180,
    "seen": [
     "Lampyre / Boxcar"
    ],
    "since": "2026-11-20",
-   "slug": "skaha-harness-9655"
+   "slug": "skaha-harness-9655",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009656": {
    "colours": [
@@ -1753,15 +1787,16 @@
    "low_d": "2026-11-24",
    "low_max": 100.8,
    "low_max_d": "2026-11-27",
-   "max": 126,
-   "min": 126,
+   "max": 180,
+   "min": 180,
    "name": "Skaha Harness Men's",
    "price": 180,
    "seen": [
     "Lampyre / Boxcar"
    ],
    "since": "2026-11-20",
-   "slug": "mens/skaha-harness-9656"
+   "slug": "mens/skaha-harness-9656",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009715": {
    "colours": [
@@ -1777,8 +1812,8 @@
    "low_d": "2026-11-24",
    "low_max": 86.4,
    "low_max_d": "2026-11-27",
-   "max": 108,
-   "min": 108,
+   "max": 180,
+   "min": 180,
    "name": "Vertex Speed Low Shoe Men's",
    "price": 180,
    "seen": [
@@ -1787,7 +1822,8 @@
     "Stratus/Carotene"
    ],
    "since": "2026-11-20",
-   "slug": "mens/vertex-speed-low-shoe-9715"
+   "slug": "mens/vertex-speed-low-shoe-9715",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009716": {
    "colours": [
@@ -1830,15 +1866,16 @@
    "low_d": "2026-11-23",
    "low_max": 28,
    "low_max_d": "2026-11-27",
-   "max": 35,
-   "min": 35,
+   "max": 50,
+   "min": 50,
    "name": "Small Bird Cap",
    "price": 50,
    "seen": [
     "24K Black"
    ],
    "since": "2026-11-20",
-   "slug": "small-bird-cap-9782"
+   "slug": "small-bird-cap-9782",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009807": {
    "colours": [
@@ -1852,15 +1889,16 @@
    "low_d": "2026-11-24",
    "low_max": 89.6,
    "low_max_d": "2026-11-27",
-   "max": 112,
-   "min": 112,
+   "max": 160,
+   "min": 160,
    "name": "Konseal SL Pullover Hoody Men's",
    "price": 160,
    "seen": [
     "Sea Salt / Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-sl-pullover-hoody-9807"
+   "slug": "mens/konseal-sl-pullover-hoody-9807",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009825": {
    "colours": [
@@ -1874,15 +1912,16 @@
    "low_d": "2026-11-23",
    "low_max": 89.6,
    "low_max_d": "2026-11-27",
-   "max": 112,
-   "min": 112,
+   "max": 160,
+   "min": 160,
    "name": "Mantis 26 Backpack",
    "price": 160,
    "seen": [
     "Headwaters"
    ],
    "since": "2026-11-20",
-   "slug": "mantis-26-backpack-9825"
+   "slug": "mantis-26-backpack-9825",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009833": {
    "colours": [
@@ -1896,15 +1935,16 @@
    "low_d": "2026-11-24",
    "low_max": 123.2,
    "low_max_d": "2026-11-27",
-   "max": 154,
-   "min": 154,
+   "max": 220,
+   "min": 220,
    "name": "Konseal GTX Shoe Men's",
    "price": 220,
    "seen": [
     "Lt Rune/Rune"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-gtx-shoe-9833"
+   "slug": "mens/konseal-gtx-shoe-9833",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009834": {
    "colours": [
@@ -1918,15 +1958,16 @@
    "low_d": "2026-11-23",
    "low_max": 91.2,
    "low_max_d": "2026-11-27",
-   "max": 114,
-   "min": 114,
+   "max": 190,
+   "min": 190,
    "name": "Konseal Shoe Men's",
    "price": 190,
    "seen": [
     "Dk Stone Red/Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/konseal-shoe-9834"
+   "slug": "mens/konseal-shoe-9834",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009835": {
    "colours": [
@@ -1941,8 +1982,8 @@
    "low_d": "2026-11-23",
    "low_max": 100,
    "low_max_d": "2026-11-27",
-   "max": 125,
-   "min": 125,
+   "max": 250,
+   "min": 250,
    "name": "Norvan 4 Nivalis GTX Shoe Men's",
    "price": 250,
    "seen": [
@@ -1950,7 +1991,8 @@
     "Lt Forage/Lt Forage"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-4-nivalis-shoe-9835"
+   "slug": "mens/norvan-4-nivalis-shoe-9835",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009851": {
    "colours": [
@@ -2062,8 +2104,8 @@
    "low_d": "2026-11-23",
    "low_max": 392,
    "low_max_d": "2026-11-27",
-   "max": 490,
-   "min": 490,
+   "max": 700,
+   "min": 700,
    "name": "Alpha Jacket Men's",
    "price": 700,
    "seen": [
@@ -2072,7 +2114,8 @@
     "Mars / Dynasty"
    ],
    "since": "2026-11-20",
-   "slug": "mens/alpha-jacket-9898"
+   "slug": "mens/alpha-jacket-9898",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009899": {
    "colours": [
@@ -2086,15 +2129,16 @@
    "low_d": "2026-11-24",
    "low_max": 504,
    "low_max_d": "2026-11-27",
-   "max": 630,
-   "min": 630,
+   "max": 900,
+   "min": 900,
    "name": "Alpha SV Jacket Men's",
    "price": 900,
    "seen": [
     "Sea Salt / Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/alpha-sv-jacket-9899"
+   "slug": "mens/alpha-sv-jacket-9899",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009906": {
    "colours": [
@@ -2109,8 +2153,8 @@
    "low_d": "2026-11-23",
    "low_max": 364,
    "low_max_d": "2026-11-27",
-   "max": 455,
-   "min": 455,
+   "max": 650,
+   "min": 650,
    "name": "Beta AR Jacket Men's",
    "price": 650,
    "seen": [
@@ -2118,7 +2162,8 @@
     "Mantis / Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-ar-jacket-9906"
+   "slug": "mens/beta-ar-jacket-9906",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009923": {
    "colours": [
@@ -2132,15 +2177,16 @@
    "low_d": "2026-11-23",
    "low_max": 57.6,
    "low_max_d": "2026-11-27",
-   "max": 72,
-   "min": 72,
+   "max": 120,
+   "min": 120,
    "name": "Rho SV Bottom Men's",
    "price": 120,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-sv-bottom-9923"
+   "slug": "mens/rho-sv-bottom-9923",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009930": {
    "colours": [
@@ -2156,8 +2202,8 @@
    "low_d": "2026-11-24",
    "low_max": 36.4,
    "low_max_d": "2026-11-27",
-   "max": 45.5,
-   "min": 45.5,
+   "max": 65,
+   "min": 65,
    "name": "Ribbed Toque",
    "price": 65,
    "seen": [
@@ -2166,7 +2212,8 @@
     "Stone Red / Pineberry"
    ],
    "since": "2026-11-20",
-   "slug": "ribbed-toque-9930"
+   "slug": "ribbed-toque-9930",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009934": {
    "colours": [
@@ -2180,15 +2227,16 @@
    "low_d": "2026-11-24",
    "low_max": 44.8,
    "low_max_d": "2026-11-27",
-   "max": 56,
-   "min": 56,
+   "max": 80,
+   "min": 80,
    "name": "Venta Glove",
    "price": 80,
    "seen": [
     "Moondrop"
    ],
    "since": "2026-11-20",
-   "slug": "venta-glove-9934"
+   "slug": "venta-glove-9934",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009935": {
    "colours": [
@@ -2202,15 +2250,16 @@
    "low_d": "2026-11-24",
    "low_max": 72,
    "low_max_d": "2026-11-27",
-   "max": 90,
-   "min": 90,
+   "max": 150,
+   "min": 150,
    "name": "Venta GTX Glove",
    "price": 150,
    "seen": [
     "Forage / Canvas"
    ],
    "since": "2026-11-20",
-   "slug": "venta-gtx-glove-9935"
+   "slug": "venta-gtx-glove-9935",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009936": {
    "colours": [
@@ -2224,15 +2273,16 @@
    "low_d": "2026-11-23",
    "low_max": 28,
    "low_max_d": "2026-11-27",
-   "max": 35,
-   "min": 35,
+   "max": 50,
+   "min": 50,
    "name": "Satoro Merino Toque",
    "price": 50,
    "seen": [
     "Moondrop"
    ],
    "since": "2026-11-20",
-   "slug": "satoro-merino-toque-9936"
+   "slug": "satoro-merino-toque-9936",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000009949": {
    "colours": [
@@ -2369,15 +2419,16 @@
    "low_d": "2026-11-24",
    "low_max": 96,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 200,
+   "min": 200,
    "name": "Kopec Mid GTX Boot Men's",
    "price": 200,
    "seen": [
     "Canvas/Forage"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kopec-mid-gtx-boot-0029"
+   "slug": "mens/kopec-mid-gtx-boot-0029",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010031": {
    "colours": [
@@ -2442,8 +2493,8 @@
    "low_d": "2026-11-24",
    "low_max": 48,
    "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
+   "max": 100,
+   "min": 100,
    "name": "Rho LT Bottom Men's",
    "price": 100,
    "seen": [
@@ -2451,7 +2502,8 @@
     "Mars"
    ],
    "since": "2026-11-20",
-   "slug": "mens/rho-lt-bottom-0037"
+   "slug": "mens/rho-lt-bottom-0037",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010040": {
    "colours": [
@@ -2466,8 +2518,8 @@
    "low_d": "2026-11-23",
    "low_max": 112,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 200,
+   "min": 200,
    "name": "Gamma Jogger Men's",
    "price": 200,
    "seen": [
@@ -2475,7 +2527,8 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-jogger-0040"
+   "slug": "mens/gamma-jogger-0040",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010078": {
    "colours": [
@@ -2493,8 +2546,8 @@
    "low_d": "2026-11-23",
    "low_max": 78.4,
    "low_max_d": "2026-11-27",
-   "max": 98,
-   "min": 98,
+   "max": 140,
+   "min": 140,
    "name": "Kragg Shoe Men's",
    "price": 140,
    "seen": [
@@ -2505,7 +2558,8 @@
     "Void/Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-shoe-0078"
+   "slug": "mens/kragg-shoe-0078",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010081": {
    "colours": [
@@ -2581,8 +2635,8 @@
    "low_d": "2026-11-23",
    "low_max": 64,
    "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
+   "max": 160,
+   "min": 160,
    "name": "Kragg Shoe Men's",
    "price": 160,
    "seen": [
@@ -2591,7 +2645,8 @@
     "Nightscape/Nightscape"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-shoe-0110"
+   "slug": "mens/kragg-shoe-0110",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010111": {
    "colours": [
@@ -2666,8 +2721,8 @@
    "low_d": "2026-11-23",
    "low_max": 123.2,
    "low_max_d": "2026-11-27",
-   "max": 154,
-   "min": 154,
+   "max": 220,
+   "min": 220,
    "name": "Sylan 2 Shoe Men's",
    "price": 220,
    "seen": [
@@ -2677,7 +2732,8 @@
     "Mantis/Mantis"
    ],
    "since": "2026-11-20",
-   "slug": "mens/sylan-2-shoe-0155"
+   "slug": "mens/sylan-2-shoe-0155",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010156": {
    "colours": [
@@ -2691,15 +2747,16 @@
    "low_d": "2026-11-24",
    "low_max": 196,
    "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
+   "max": 350,
+   "min": 350,
    "name": "Cusec Shirt LS Men's",
    "price": 350,
    "seen": [
     "Celestia"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cusec-shirt-ls-0156"
+   "slug": "mens/cusec-shirt-ls-0156",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010174": {
    "colours": [
@@ -2736,15 +2793,16 @@
    "low_d": "2026-11-23",
    "low_max": 33.6,
    "low_max_d": "2026-11-27",
-   "max": 42,
-   "min": 42,
+   "max": 70,
+   "min": 70,
    "name": "Norvan Mesh 5 Panel Cap",
    "price": 70,
    "seen": [
     "Shincha"
    ],
    "since": "2026-11-20",
-   "slug": "norvan-mesh-5-panel-cap-0181"
+   "slug": "norvan-mesh-5-panel-cap-0181",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010185": {
    "colours": [
@@ -2761,8 +2819,8 @@
    "low_d": "2026-11-24",
    "low_max": 33.6,
    "low_max_d": "2026-11-27",
-   "max": 42,
-   "min": 42,
+   "max": 60,
+   "min": 60,
    "name": "Silex Cap",
    "price": 60,
    "seen": [
@@ -2772,7 +2830,8 @@
     "Reef"
    ],
    "since": "2026-11-20",
-   "slug": "silex-cap-0185"
+   "slug": "silex-cap-0185",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010217": {
    "colours": [
@@ -2786,15 +2845,16 @@
    "low_d": "2026-11-23",
    "low_max": 47.6,
    "low_max_d": "2026-11-27",
-   "max": 59.5,
-   "min": 59.5,
+   "max": 85,
+   "min": 85,
    "name": "Sinsola Short Brim Bucket Hat",
    "price": 85,
    "seen": [
     "Moondrop"
    ],
    "since": "2026-11-20",
-   "slug": "sinsola-short-brim-bucket-hat-0217"
+   "slug": "sinsola-short-brim-bucket-hat-0217",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010219": {
    "colours": [
@@ -3213,15 +3273,16 @@
    "low_d": "2026-11-23",
    "low_max": 336,
    "low_max_d": "2026-11-27",
-   "max": 420,
-   "min": 420,
+   "max": 600,
+   "min": 600,
    "name": "Therme Jacket Men's",
    "price": 600,
    "seen": [
     "Fluidity"
    ],
    "since": "2026-11-20",
-   "slug": "mens/therme-jacket-0274"
+   "slug": "mens/therme-jacket-0274",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010275": {
    "colours": [
@@ -3235,15 +3296,16 @@
    "low_d": "2026-11-23",
    "low_max": 112,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 200,
+   "min": 200,
    "name": "Ossa 1/2 Zip Hoody Men's",
    "price": 200,
    "seen": [
     "Alpine Blue"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ossa-1-2-zip-hoody-0275"
+   "slug": "mens/ossa-1-2-zip-hoody-0275",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010276": {
    "colours": [
@@ -3260,8 +3322,8 @@
    "low_d": "2026-11-23",
    "low_max": 112,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 200,
+   "min": 200,
    "name": "Squamish Hoody Men's",
    "price": 200,
    "seen": [
@@ -3271,7 +3333,8 @@
     "Mantis"
    ],
    "since": "2026-11-20",
-   "slug": "mens/squamish-hoody-0276"
+   "slug": "mens/squamish-hoody-0276",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010280": {
    "colours": [
@@ -3285,15 +3348,16 @@
    "low_d": "2026-11-23",
    "low_max": 280,
    "low_max_d": "2026-11-27",
-   "max": 350,
-   "min": 350,
+   "max": 500,
+   "min": 500,
    "name": "Beta SV Pant Men's",
    "price": 500,
    "seen": [
     "Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-sv-pant-0280"
+   "slug": "mens/beta-sv-pant-0280",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010284": {
    "colours": [
@@ -3308,8 +3372,8 @@
    "low_d": "2026-11-23",
    "low_max": 100.8,
    "low_max_d": "2026-11-27",
-   "max": 126,
-   "min": 126,
+   "max": 180,
+   "min": 180,
    "name": "Squamish Jacket Men's",
    "price": 180,
    "seen": [
@@ -3317,7 +3381,8 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "mens/squamish-jacket-0284"
+   "slug": "mens/squamish-jacket-0284",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010291": {
    "colours": [
@@ -3332,8 +3397,8 @@
    "low_d": "2026-11-24",
    "low_max": 44.8,
    "low_max_d": "2026-11-27",
-   "max": 56,
-   "min": 56,
+   "max": 80,
+   "min": 80,
    "name": "Cormac Crew Neck Shirt LS Men's",
    "price": 80,
    "seen": [
@@ -3341,7 +3406,8 @@
     "Mantis"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cormac-crew-neck-shirt-ls-0291"
+   "slug": "mens/cormac-crew-neck-shirt-ls-0291",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010292": {
    "colours": [
@@ -3357,8 +3423,8 @@
    "low_d": "2026-11-24",
    "low_max": 39.2,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Cormac Crew Neck Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -3367,7 +3433,8 @@
     "Void"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cormac-crew-neck-shirt-ss-0292"
+   "slug": "mens/cormac-crew-neck-shirt-ss-0292",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010293": {
    "colours": [
@@ -3382,8 +3449,8 @@
    "low_d": "2026-11-23",
    "low_max": 44.8,
    "low_max_d": "2026-11-27",
-   "max": 56,
-   "min": 56,
+   "max": 80,
+   "min": 80,
    "name": "Cormac Logo Shirt SS Men's",
    "price": 80,
    "seen": [
@@ -3391,7 +3458,8 @@
     "Mantis"
    ],
    "since": "2026-11-20",
-   "slug": "mens/cormac-logo-shirt-ss-0293"
+   "slug": "mens/cormac-logo-shirt-ss-0293",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010296": {
    "colours": [
@@ -3406,8 +3474,8 @@
    "low_d": "2026-11-24",
    "low_max": 39.2,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Kragg SL Cotton Cacodaemon Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -3415,7 +3483,8 @@
     "White Light / Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-cacodaemon-shirt-ss-0296"
+   "slug": "mens/kragg-sl-cotton-cacodaemon-shirt-ss-0296",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010297": {
    "colours": [
@@ -3429,15 +3498,16 @@
    "low_d": "2026-11-23",
    "low_max": 39.2,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Kragg SL Cotton Sky Pilot SS1 Shirt SS Men's",
    "price": 70,
    "seen": [
     "Mantis / Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-sky-pilot-ss1-shirt-ss-0297"
+   "slug": "mens/kragg-sl-cotton-sky-pilot-ss1-shirt-ss-0297",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010306": {
    "colours": [
@@ -3451,15 +3521,16 @@
    "low_d": "2026-11-23",
    "low_max": 100.8,
    "low_max_d": "2026-11-27",
-   "max": 126,
-   "min": 126,
+   "max": 180,
+   "min": 180,
    "name": "Ossa Overshirt Men's",
    "price": 180,
    "seen": [
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "mens/ossa-overshirt-0306"
+   "slug": "mens/ossa-overshirt-0306",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010316": {
    "colours": [
@@ -3473,15 +3544,16 @@
    "low_d": "2026-11-23",
    "low_max": 72,
    "low_max_d": "2026-11-27",
-   "max": 90,
-   "min": 90,
+   "max": 150,
+   "min": 150,
    "name": "Metron SS Tee Men's",
    "price": 150,
    "seen": [
     "Dark Cocoon"
    ],
    "since": "2026-11-20",
-   "slug": "mens/metron-ss-tee-0316"
+   "slug": "mens/metron-ss-tee-0316",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010323": {
    "colours": [
@@ -3519,8 +3591,8 @@
    "low_d": "2026-11-23",
    "low_max": 47.6,
    "low_max_d": "2026-11-27",
-   "max": 59.5,
-   "min": 59.5,
+   "max": 85,
+   "min": 85,
    "name": "Sinsolo Bucket Hat",
    "price": 85,
    "seen": [
@@ -3528,7 +3600,8 @@
     "Moondrop"
    ],
    "since": "2026-11-20",
-   "slug": "sinsolo-bucket-hat-0338"
+   "slug": "sinsolo-bucket-hat-0338",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010339": {
    "colours": [
@@ -3543,8 +3616,8 @@
    "low_d": "2026-11-23",
    "low_max": 47.6,
    "low_max_d": "2026-11-27",
-   "max": 59.5,
-   "min": 59.5,
+   "max": 85,
+   "min": 85,
    "name": "Sinsola Shade Hat",
    "price": 85,
    "seen": [
@@ -3552,7 +3625,8 @@
     "Pineberry"
    ],
    "since": "2026-11-20",
-   "slug": "sinsola-shade-hat-0339"
+   "slug": "sinsola-shade-hat-0339",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010340": {
    "colours": [
@@ -3566,15 +3640,16 @@
    "low_d": "2026-11-24",
    "low_max": 50.4,
    "low_max_d": "2026-11-27",
-   "max": 63,
-   "min": 63,
+   "max": 90,
+   "min": 90,
    "name": "Norvan Downword Logo Shirt SS Men's",
    "price": 90,
    "seen": [
     "Mantis / Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-downword-logo-shirt-ss-0340"
+   "slug": "mens/norvan-downword-logo-shirt-ss-0340",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010344": {
    "colours": [
@@ -3588,15 +3663,16 @@
    "low_d": "2026-11-24",
    "low_max": 44.8,
    "low_max_d": "2026-11-27",
-   "max": 56,
-   "min": 56,
+   "max": 80,
+   "min": 80,
    "name": "Norvan Downword Logo Tank Men's",
    "price": 80,
    "seen": [
     "Alpine Blue / Dk Strat"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-downword-logo-tank-0344"
+   "slug": "mens/norvan-downword-logo-tank-0344",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010360": {
    "colours": [
@@ -3610,15 +3686,16 @@
    "low_d": "2026-11-24",
    "low_max": 89.6,
    "low_max_d": "2026-11-27",
-   "max": 112,
-   "min": 112,
+   "max": 160,
+   "min": 160,
    "name": "Covert 1/2 Zip Neck Men's",
    "price": 160,
    "seen": [
     "Black Heather II"
    ],
    "since": "2026-11-20",
-   "slug": "mens/covert-1-2-zip-neck-0360"
+   "slug": "mens/covert-1-2-zip-neck-0360",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010367": {
    "colours": [
@@ -3656,8 +3733,8 @@
    "low_d": "2026-11-24",
    "low_max": 128.8,
    "low_max_d": "2026-11-27",
-   "max": 161,
-   "min": 161,
+   "max": 230,
+   "min": 230,
    "name": "Granville 25 Backpack",
    "price": 230,
    "seen": [
@@ -3665,7 +3742,8 @@
     "Dk Stratus"
    ],
    "since": "2026-11-20",
-   "slug": "granville-25-backpack-0385"
+   "slug": "granville-25-backpack-0385",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010392": {
    "colours": [
@@ -3704,15 +3782,16 @@
    "low_d": "2026-11-23",
    "low_max": 112,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 200,
+   "min": 200,
    "name": "Norvan LD 4 GTX Shoe Men's",
    "price": 200,
    "seen": [
     "Arctic Silk/Arctic Silk"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-ld-4-gtx-shoe-0397"
+   "slug": "mens/norvan-ld-4-gtx-shoe-0397",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010398": {
    "colours": [
@@ -3729,8 +3808,8 @@
    "low_d": "2026-11-23",
    "low_max": 81.6,
    "low_max_d": "2026-11-27",
-   "max": 102,
-   "min": 102,
+   "max": 170,
+   "min": 170,
    "name": "Norvan LD 4 Shoe Men's",
    "price": 170,
    "seen": [
@@ -3740,7 +3819,8 @@
     "Sour Cherry/Sequoia"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-ld-4-shoe-0398"
+   "slug": "mens/norvan-ld-4-shoe-0398",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010400": {
    "colours": [
@@ -3783,8 +3863,8 @@
    "low_d": "2026-11-23",
    "low_max": 72,
    "low_max_d": "2026-11-27",
-   "max": 90,
-   "min": 90,
+   "max": 180,
+   "min": 180,
    "name": "Kragg Multi Shoe Men's",
    "price": 180,
    "seen": [
@@ -3793,7 +3873,8 @@
     "Lt Jupiter/Bliss"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-multi-shoe-0404"
+   "slug": "mens/kragg-multi-shoe-0404",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010406": {
    "colours": [
@@ -3837,8 +3918,8 @@
    "low_d": "2026-11-23",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
+   "max": 120,
+   "min": 120,
    "name": "Kragg Cotton Short 9\" Men's",
    "price": 120,
    "seen": [
@@ -3846,7 +3927,8 @@
     "Forage"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-cotton-short-9-0411"
+   "slug": "mens/kragg-cotton-short-9-0411",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010457": {
    "colours": [
@@ -3860,15 +3942,16 @@
    "low_d": "2026-11-23",
    "low_max": 72.8,
    "low_max_d": "2026-11-27",
-   "max": 91,
-   "min": 91,
+   "max": 130,
+   "min": 130,
    "name": "Norvan Half Tight Men's",
    "price": 130,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-half-tight-0457"
+   "slug": "mens/norvan-half-tight-0457",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010503": {
    "colours": [
@@ -3908,8 +3991,8 @@
    "low_d": "2026-11-24",
    "low_max": 78.4,
    "low_max_d": "2026-11-27",
-   "max": 98,
-   "min": 98,
+   "max": 140,
+   "min": 140,
    "name": "Kragg Aura Shoe Men's",
    "price": 140,
    "seen": [
@@ -3917,7 +4000,8 @@
     "Lt Black Sapphire/Lt Black Sapphire"
    ],
    "since": "2026-11-20",
-   "slug": "mens/kragg-aura-shoe-0505"
+   "slug": "mens/kragg-aura-shoe-0505",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010511": {
    "colours": [
@@ -3931,15 +4015,16 @@
    "low_d": "2026-11-23",
    "low_max": 224,
    "low_max_d": "2026-11-27",
-   "max": 280,
-   "min": 280,
+   "max": 400,
+   "min": 400,
    "name": "Beta Jacket Men's",
    "price": 400,
    "seen": [
     "Dk Shincha"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-jacket-0511"
+   "slug": "mens/beta-jacket-0511",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010516": {
    "colours": [
@@ -4022,15 +4107,16 @@
    "low_d": "2026-11-24",
    "low_max": 105.6,
    "low_max_d": "2026-11-27",
-   "max": 132,
-   "min": 132,
+   "max": 220,
+   "min": 220,
    "name": "Delta Hoody Men's",
    "price": 220,
    "seen": [
     "Mantis / Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "mens/delta-hoody-0551"
+   "slug": "mens/delta-hoody-0551",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010552": {
    "colours": [
@@ -4045,8 +4131,8 @@
    "low_d": "2026-11-24",
    "low_max": 280,
    "low_max_d": "2026-11-27",
-   "max": 350,
-   "min": 350,
+   "max": 500,
+   "min": 500,
    "name": "Beta SL Jacket Men's",
    "price": 500,
    "seen": [
@@ -4054,7 +4140,8 @@
     "Vitality II"
    ],
    "since": "2026-11-20",
-   "slug": "mens/beta-sl-jacket-0552"
+   "slug": "mens/beta-sl-jacket-0552",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010606": {
    "colours": [
@@ -4068,15 +4155,16 @@
    "low_d": "2026-11-23",
    "low_max": 145.6,
    "low_max_d": "2026-11-27",
-   "max": 182,
-   "min": 182,
+   "max": 260,
+   "min": 260,
    "name": "Gamma Lightweight Hoody Men's",
    "price": 260,
    "seen": [
     "Fluidity"
    ],
    "since": "2026-11-20",
-   "slug": "mens/gamma-lightweight-hoody-0606"
+   "slug": "mens/gamma-lightweight-hoody-0606",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010613": {
    "colours": [
@@ -4114,8 +4202,8 @@
    "low_d": "2026-11-23",
    "low_max": 50.4,
    "low_max_d": "2026-11-27",
-   "max": 63,
-   "min": 63,
+   "max": 90,
+   "min": 90,
    "name": "Norvan Short 5\" Men's",
    "price": 90,
    "seen": [
@@ -4123,7 +4211,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "mens/norvan-short-5-0614"
+   "slug": "mens/norvan-short-5-0614",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010636": {
    "colours": [
@@ -4140,8 +4229,8 @@
    "low_d": "2026-11-23",
    "low_max": 72.8,
    "low_max_d": "2026-11-27",
-   "max": 91,
-   "min": 91,
+   "max": 130,
+   "min": 130,
    "name": "Mantis 16 Backpack",
    "price": 130,
    "seen": [
@@ -4151,7 +4240,8 @@
     "Stratus / Blk Sapphire"
    ],
    "since": "2026-11-20",
-   "slug": "mantis-16-backpack-0636"
+   "slug": "mantis-16-backpack-0636",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000010715": {
    "colours": [
@@ -4165,15 +4255,16 @@
    "low_d": "2026-11-23",
    "low_max": 112,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 200,
+   "min": 200,
    "name": "Granville 16 Backpack",
    "price": 200,
    "seen": [
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "granville-16-backpack-0715"
+   "slug": "granville-16-backpack-0715",
+   "up_since": "2026-12-02T16:42:37+00:00"
   },
   "X000011121": {
    "colours": [
@@ -4238,8 +4329,8 @@
    "low_d": "2026-11-23",
    "low_max": 28,
    "low_max_d": "2026-11-27",
-   "max": 35,
-   "min": 35,
+   "max": 50,
+   "min": 50,
    "name": "Bird Trucker Hat",
    "price": 50,
    "seen": [
@@ -4247,7 +4338,8 @@
     "Tatsu / Forage"
    ],
    "since": "2026-11-20",
-   "slug": "bird-trucker-hat-1285"
+   "slug": "bird-trucker-hat-1285",
+   "up_since": "2026-12-02T16:42:37+00:00"
   }
  },
  "removed": {}
