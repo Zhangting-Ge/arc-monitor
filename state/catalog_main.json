@@ -480,6 +480,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
+   "miss": 1,
    "name": "Essent High-Rise Utility Legging 26\" Women's",
    "price": 140,
    "seen": [
@@ -846,6 +847,7 @@
    "low_max_d": "2026-11-27",
    "max": 90,
    "min": 90,
+   "miss": 1,
    "name": "Kragg Cotton Bird Crew Neck Shirt LS Women's",
    "price": 90,
    "seen": [
@@ -894,9 +896,7 @@
     "Bracken / Mongoose",
     "Cloud",
     "Dark Jade",
-    "Night Shade",
-    "Sea Salt",
-    "Spotlight"
+    "Night Shade"
    ],
    "gender": "mens",
    "id": "X000008485",
@@ -1052,6 +1052,7 @@
    "low_max_d": "2026-11-27",
    "max": 700,
    "min": 700,
+   "miss": 1,
    "name": "Sabre Bib Pant Men's",
    "price": 700,
    "seen": [
@@ -1066,14 +1067,11 @@
     "24K Black",
     "Bracken",
     "Dark Jade",
-    "Headwaters",
     "Kasumi",
     "Night Shade",
     "Nucleus",
     "Renegade",
-    "Rune",
-    "Sea Salt",
-    "Stone Red"
+    "Sea Salt"
    ],
    "gender": "unisex",
    "id": "X000008973",
@@ -1161,7 +1159,6 @@
   "X000009165": {
    "colours": [
     "Black",
-    "Bracken / Mongoose",
     "Nucleus / Larch",
     "Stratus"
    ],
@@ -1191,20 +1188,15 @@
    "colours": [
     "24K Black",
     "Bracken",
-    "Fluidity / AlpnBlue",
-    "Headwaters",
     "Kasumi / Blurple",
-    "Lodestar",
     "Mantis",
     "Mistline",
-    "Nucleus / Mongoose",
     "Renegade / Rocket",
-    "Rune / Sea Salt",
-    "Stone Red / Reef"
+    "Rune / Sea Salt"
    ],
    "gender": "unisex",
    "id": "X000009234",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Mantis-1-Waist-Pack-Lodestar.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Mantis-1-Waist-Pack-24K-Black.jpg",
    "is_new": false,
    "low": 32,
    "low_d": "2026-11-30",
@@ -1286,9 +1278,7 @@
    "colours": [
     "Black",
     "Dk Stratus",
-    "Mongoose",
-    "Sea Salt",
-    "Stone Red"
+    "Mongoose"
    ],
    "gender": "womens",
    "id": "X000009318",
@@ -1428,8 +1418,7 @@
     "Black",
     "Bracken",
     "Larch",
-    "Mistline",
-    "Pineberry"
+    "Mistline"
    ],
    "gender": "womens",
    "id": "X000009452",
@@ -1494,7 +1483,6 @@
   "X000009463": {
    "colours": [
     "24K Black",
-    "Cosmic Bloom",
     "Lt Renegade",
     "Mongoose"
    ],
@@ -1536,6 +1524,7 @@
    "low_max_d": "2026-11-27",
    "max": 400,
    "min": 400,
+   "miss": 1,
    "name": "Coelle Jacket Women's",
    "price": 400,
    "seen": [
@@ -1603,7 +1592,7 @@
    ],
    "gender": "unisex",
    "id": "X000009491",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Satoro-Merino-Headband-Black-Arctic-Silk.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Satoro-Merino-Headband-Black-Arctic-Silk.jpg",
    "is_new": false,
    "low": 40,
    "low_d": "2026-11-20",
@@ -1730,6 +1719,7 @@
    "low_max_d": "2026-11-27",
    "max": 60,
    "min": 60,
+   "miss": 1,
    "name": "Kragg SL Cotton Emblem Crew Shirt SS Women's",
    "price": 60,
    "seen": [
@@ -1817,8 +1807,7 @@
   "X000009511": {
    "colours": [
     "Black",
-    "Kasumi",
-    "Sea Salt"
+    "Kasumi"
    ],
    "gender": "womens",
    "id": "X000009511",
@@ -1880,6 +1869,7 @@
    "low_max_d": "2026-11-27",
    "max": 180,
    "min": 180,
+   "miss": 1,
    "name": "Kragg Cotton Pant Women's",
    "price": 180,
    "seen": [
@@ -1894,10 +1884,8 @@
   "X000009530": {
    "colours": [
     "Black",
-    "Black Sapphire",
     "Cloud",
-    "Dark Jade",
-    "Habitat"
+    "Dark Jade"
    ],
    "gender": "mens",
    "id": "X000009530",
@@ -1941,6 +1929,7 @@
    "low_max_d": "2026-11-27",
    "max": 60,
    "min": 60,
+   "miss": 1,
    "name": "Kragg SL Cotton Shirt SS Men's",
    "price": 60,
    "seen": [
@@ -1971,6 +1960,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
+   "miss": 1,
    "name": "Kragg SL Cotton Bird Word Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -1998,6 +1988,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
+   "miss": 1,
    "name": "Kragg SL Cotton Shirt LS Men's",
    "price": 70,
    "seen": [
@@ -2025,6 +2016,7 @@
    "low_max_d": "2026-11-27",
    "max": 80,
    "min": 80,
+   "miss": 1,
    "name": "Kragg SL Cotton Bird Tile Shirt LS Men's",
    "price": 80,
    "seen": [
@@ -2051,6 +2043,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
+   "miss": 1,
    "name": "Kragg SL Cotton Blurred Bird Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -2091,15 +2084,10 @@
     "Aquaculture",
     "Black",
     "Black Sapphire",
-    "Cloud / Black",
-    "Fluidity / Blk Sapphire",
-    "Headwaters",
     "Larch",
     "Mongoose / Bracken",
     "Night Shade",
     "Solitude",
-    "Spotlight",
-    "Stone Red",
     "Stratus"
    ],
    "gender": "mens",
@@ -2192,9 +2180,7 @@
     "Arctic Silk",
     "Black",
     "Cloud",
-    "Dark Jade",
-    "Forage",
-    "Sea Salt"
+    "Dark Jade"
    ],
    "gender": "mens",
    "id": "X000009560",
@@ -2376,8 +2362,7 @@
   },
   "X000009645": {
    "colours": [
-    "Black",
-    "Sea Salt"
+    "Black"
    ],
    "gender": "womens",
    "id": "X000009645",
@@ -2452,7 +2437,6 @@
     "Blurple",
     "Dark Jade",
     "Ultima",
-    "White Light / Black",
     "White Light / Larch"
    ],
    "gender": "mens",
@@ -2544,6 +2528,7 @@
    "low_max_d": "2026-11-27",
    "max": 120,
    "min": 120,
+   "miss": 1,
    "name": "Emblem Fleece Crew Neck Pullover Men's",
    "price": 120,
    "seen": [
@@ -2573,6 +2558,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
+   "miss": 1,
    "name": "Emblem Fleece Hoody Men's",
    "price": 140,
    "seen": [
@@ -2703,6 +2689,7 @@
    "low_max_d": "2026-11-27",
    "max": 250,
    "min": 250,
+   "miss": 1,
    "name": "Norvan 4 Nivalis GTX Shoe Men's",
    "price": 250,
    "seen": [
@@ -2799,12 +2786,11 @@
   "X000009856": {
    "colours": [
     "Black / Violectric",
-    "Graphite / Black",
     "Mistline"
    ],
    "gender": "womens",
    "id": "X000009856",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rush-Jacket-W-Graphite-Black.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Rush-Jacket-W-Mistline.jpg",
    "is_new": false,
    "low": 800,
    "low_d": "2026-11-20",
@@ -2900,13 +2886,12 @@
   },
   "X000009860": {
    "colours": [
-    "Arctic Silk",
     "Black",
     "Mongoose"
    ],
    "gender": "womens",
    "id": "X000009860",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Incendia-Pant-W-Arctic-Silk.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Incendia-Pant-W-Black.jpg",
    "is_new": false,
    "low": 700,
    "low_d": "2026-11-20",
@@ -2952,12 +2937,11 @@
    "colours": [
     "Black / Graphite",
     "Mongoose",
-    "Shincha / Dk Shi / Blk",
-    "Solitude / Arctic Silk"
+    "Shincha / Dk Shi / Blk"
    ],
    "gender": "womens",
    "id": "X000009862",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Incendia-Jacket-W-Solitude-Arctic-Silk.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Incendia-Jacket-W-Black-Graphite.jpg",
    "is_new": false,
    "low": 900,
    "low_d": "2026-11-20",
@@ -2979,8 +2963,6 @@
   },
   "X000009863": {
    "colours": [
-    "Arctic Silk / Solitude",
-    "Arctic Silk / Solitude II",
     "Black",
     "Dk Shincha",
     "Kasumi / Moonstone",
@@ -3049,6 +3031,7 @@
    "low_max_d": "2026-11-27",
    "max": 700,
    "min": 700,
+   "miss": 1,
    "name": "Alpha Jacket Women's",
    "price": 700,
    "seen": [
@@ -3270,6 +3253,7 @@
    "low_max_d": "2026-11-27",
    "max": 650,
    "min": 650,
+   "miss": 1,
    "name": "Beta AR Jacket Men's",
    "price": 650,
    "seen": [
@@ -3378,6 +3362,7 @@
    "low_max_d": "2026-11-27",
    "max": 80,
    "min": 80,
+   "miss": 1,
    "name": "Kragg Cotton Lithographica Shirt SS Men's",
    "price": 80,
    "seen": [
@@ -3541,7 +3526,7 @@
    ],
    "gender": "unisex",
    "id": "X000009936",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Satoro-Merino-Toque-Black-Arctic-Silk.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Satoro-Merino-Toque-Black-Arctic-Silk.jpg",
    "is_new": false,
    "low": 50,
    "low_d": "2026-11-20",
@@ -3687,7 +3672,6 @@
    "colours": [
     "Black",
     "Dark Jade",
-    "Kasumi",
     "Mongoose"
    ],
    "gender": "womens",
@@ -3727,6 +3711,7 @@
    "low_max_d": "2026-11-27",
    "max": 250,
    "min": 250,
+   "miss": 1,
    "name": "Norvan 4 Nivalis GTX Shoe Women's",
    "price": 250,
    "seen": [
@@ -3928,6 +3913,7 @@
    "low_max_d": "2026-11-27",
    "max": 500,
    "min": 500,
+   "miss": 1,
    "name": "Beta SL Jacket Women's",
    "price": 500,
    "seen": [
@@ -4060,6 +4046,7 @@
    "low_max_d": "2026-11-27",
    "max": 200,
    "min": 200,
+   "miss": 1,
    "name": "Gamma Pant Women's",
    "price": 200,
    "seen": [
@@ -4240,12 +4227,11 @@
    "colours": [
     "Black Heather",
     "Sea Salt / Moonstone",
-    "Solitude Heather / Arc Silk",
     "Ultima / Renegade"
    ],
    "gender": "unisex",
    "id": "X000010085",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Chunky-Ribbed-Toque-Solitude-Heather-Arc-Silk.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Chunky-Ribbed-Toque-Black-Heather.jpg",
    "is_new": false,
    "low": 49,
    "low_d": "2026-11-30",
@@ -4280,6 +4266,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
+   "miss": 1,
    "name": "Rula T-Shirt SS Women's",
    "price": 70,
    "seen": [
@@ -4320,7 +4307,6 @@
   "X000010089": {
    "colours": [
     "Black",
-    "Blurple",
     "Rune / Sea Salt"
    ],
    "gender": "womens",
@@ -4627,6 +4613,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
+   "miss": 1,
    "name": "Kragg SL Cotton Heatmap Crew Shirt SS Women's",
    "price": 70,
    "seen": [
@@ -4658,6 +4645,7 @@
    "low_max_d": "2026-11-27",
    "max": 80,
    "min": 80,
+   "miss": 1,
    "name": "Kragg SL Cotton Bloom Crew Shirt LS Women's",
    "price": 80,
    "seen": [
@@ -4687,6 +4675,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
+   "miss": 1,
    "name": "Kragg SL Cotton Superbloom Crew Shirt SS Women's",
    "price": 70,
    "seen": [
@@ -4981,8 +4970,7 @@
     "Blurple",
     "Kasumi",
     "Lt Renegade",
-    "Mongoose",
-    "Shincha"
+    "Mongoose"
    ],
    "gender": "womens",
    "id": "X000010268",
@@ -5084,9 +5072,7 @@
   },
   "X000010275": {
    "colours": [
-    "Black",
-    "Sea Salt",
-    "Stone Red"
+    "Black"
    ],
    "gender": "mens",
    "id": "X000010275",
@@ -5115,10 +5101,7 @@
     "Black",
     "Blurple",
     "Bracken",
-    "Larch",
-    "Sea Salt",
-    "Spotlight",
-    "Stone Red"
+    "Larch"
    ],
    "gender": "mens",
    "id": "X000010276",
@@ -5171,8 +5154,7 @@
   },
   "X000010282": {
    "colours": [
-    "Black",
-    "Cloud"
+    "Black"
    ],
    "gender": "mens",
    "id": "X000010282",
@@ -5220,9 +5202,7 @@
   "X000010285": {
    "colours": [
     "Black",
-    "Dk Stratus",
-    "Sea Salt",
-    "Stone Red"
+    "Sea Salt"
    ],
    "gender": "mens",
    "id": "X000010285",
@@ -5410,12 +5390,11 @@
   },
   "X000010299": {
    "colours": [
-    "Black",
-    "Dk Stratus"
+    "Black"
    ],
    "gender": "mens",
    "id": "X000010299",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Konseal-Pant-Dk-Stratus.jpg",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Konseal-Pant-Black.jpg",
    "is_new": false,
    "low": 140,
    "low_d": "2026-11-30",
@@ -5481,8 +5460,7 @@
   },
   "X000010327": {
    "colours": [
-    "Black",
-    "Habitat"
+    "Black"
    ],
    "gender": "womens",
    "id": "X000010327",
@@ -5529,14 +5507,11 @@
   },
   "X000010340": {
    "colours": [
-    "Alpine Blue / Dk Strat",
-    "Black / Solitude",
-    "Blurple / Blk Sapphire",
-    "Solitude / Stratus"
+    "Blurple / Blk Sapphire"
    ],
    "gender": "mens",
    "id": "X000010340",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-Downword-Logo-Shirt-SS-Alpine-Blue-Dk-Strat.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-Downword-Logo-Shirt-SS-Blurple-Blk-Sapphire.jpg",
    "is_new": false,
    "low": 63,
    "low_d": "2026-11-30",
@@ -5688,7 +5663,6 @@
     "Dark Jade",
     "Kasumi",
     "Lt Renegade",
-    "Reef",
     "Sea Salt",
     "Ultima"
    ],
@@ -5725,8 +5699,6 @@
     "Dark Jade",
     "Larch",
     "Lt Renegade",
-    "Mallow",
-    "Reef",
     "Sea Salt",
     "Ultima"
    ],
@@ -5979,6 +5951,7 @@
    "low_max_d": "2026-11-27",
    "max": 200,
    "min": 200,
+   "miss": 1,
    "name": "Norvan LD 4 GTX Shoe Men's",
    "price": 200,
    "seen": [
@@ -6016,6 +5989,7 @@
    "low_max_d": "2026-11-27",
    "max": 170,
    "min": 170,
+   "miss": 1,
    "name": "Norvan LD 4 Shoe Men's",
    "price": 170,
    "seen": [
@@ -6052,6 +6026,7 @@
    "low_max_d": "2026-11-27",
    "max": 200,
    "min": 200,
+   "miss": 1,
    "name": "Norvan LD 4 GTX Shoe Women's",
    "price": 200,
    "seen": [
@@ -6087,6 +6062,7 @@
    "low_max_d": "2026-11-27",
    "max": 170,
    "min": 170,
+   "miss": 1,
    "name": "Norvan LD 4 Shoe Women's",
    "price": 170,
    "seen": [
@@ -6560,12 +6536,11 @@
     "Black Sapphire",
     "Cloud",
     "Mongoose",
-    "Rune",
-    "Tatsu"
+    "Rune"
    ],
    "gender": "mens",
    "id": "X000010481",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-Pant-Tatsu.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Gamma-Pant-Black.jpg",
    "is_new": false,
    "low": 140,
    "low_d": "2026-11-30",
@@ -6789,6 +6764,7 @@
    "low_max_d": "2026-11-27",
    "max": 400,
    "min": 400,
+   "miss": 1,
    "name": "Beta Jacket Men's",
    "price": 400,
    "seen": [
@@ -6838,6 +6814,7 @@
    "low_max_d": "2026-11-27",
    "max": 400,
    "min": 400,
+   "miss": 1,
    "name": "Beta Jacket Women's",
    "price": 400,
    "seen": [
@@ -6923,6 +6900,7 @@
    "low_max_d": "2026-11-27",
    "max": 750,
    "min": 750,
+   "miss": 1,
    "name": "Sentinel Jacket Women's",
    "price": 750,
    "seen": [
@@ -7027,6 +7005,7 @@
    "low_max_d": "2026-11-27",
    "max": 220,
    "min": 220,
+   "miss": 1,
    "name": "Delta Hoody Men's",
    "price": 220,
    "seen": [
@@ -7083,6 +7062,7 @@
    "low_max_d": "2026-11-27",
    "max": 600,
    "min": 600,
+   "miss": 1,
    "name": "Cerium SV Hoody Men's",
    "price": 600,
    "seen": [
@@ -7171,8 +7151,7 @@
   },
   "X000010560": {
    "colours": [
-    "Black",
-    "Forage / Habitat"
+    "Black"
    ],
    "gender": "womens",
    "id": "X000010560",
@@ -7387,8 +7366,7 @@
   },
   "X000010602": {
    "colours": [
-    "Black",
-    "Dk Stratus"
+    "Black"
    ],
    "gender": "womens",
    "id": "X000010602",
@@ -7451,6 +7429,7 @@
    "low_max_d": "2026-11-27",
    "max": 260,
    "min": 260,
+   "miss": 1,
    "name": "Gamma Lightweight Hoody Women's",
    "price": 260,
    "seen": [
@@ -7462,13 +7441,11 @@
   },
   "X000010609": {
    "colours": [
-    "Black",
-    "Dk Stratus",
-    "Habitat"
+    "Black"
    ],
    "gender": "mens",
    "id": "X000010609",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-Lightweight-Jacket-Dk-Stratus.jpg",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-Lightweight-Jacket-Black.jpg",
    "is_new": false,
    "low": 192,
    "low_d": "2026-11-30",
@@ -7764,7 +7741,6 @@
    "colours": [
     "Black",
     "Dark Jade / Mongoose",
-    "Nucleus",
     "Renegade",
     "Stratus / Blk Sapphire"
    ],
@@ -7902,12 +7878,11 @@
   "X000010682": {
    "colours": [
     "Black",
-    "Bracken",
     "Sea Salt"
    ],
    "gender": "womens",
    "id": "X000010682",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Clarkia-AR-Pant-W-Bracken.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Clarkia-AR-Pant-W-Black.jpg",
    "is_new": true,
    "low": 240,
    "low_d": "2026-11-20",
@@ -8126,6 +8101,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
+   "miss": 1,
    "name": "Kragg SL Cotton Jug Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -8355,7 +8331,7 @@
    ],
    "gender": "unisex",
    "id": "X000010716",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Ion-Chalk-Bucket-Black.jpg",
+   "img": "https://images.arcteryx.com/S27/1350x1710/Ion-Chalk-Bucket-Black.jpg",
    "is_new": false,
    "low": 80,
    "low_d": "2026-11-20",
@@ -8645,13 +8621,11 @@
   },
   "X000010730": {
    "colours": [
-    "Black",
-    "Blurple / Blk Sapphire",
-    "Solitude / Stratus"
+    "Blurple / Blk Sapphire"
    ],
    "gender": "mens",
    "id": "X000010730",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-Downword-Logo-Shirt-LS-Solitude-Stratus.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-Downword-Logo-Shirt-LS-Blurple-Blk-Sapphire.jpg",
    "is_new": false,
    "low": 70,
    "low_d": "2026-11-30",
@@ -8913,6 +8887,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
+   "miss": 1,
    "name": "Emblem Fleece Hoody Women's",
    "price": 140,
    "seen": [
@@ -9561,7 +9536,6 @@
     "Black Sapphire",
     "Mongoose",
     "Night Shade",
-    "Sea Salt",
     "Vitality"
    ],
    "gender": "mens",
@@ -9595,8 +9569,7 @@
     "Blurple",
     "Lt Renegade",
     "Mistline",
-    "Mongoose",
-    "Sea Salt / Arctic Silk"
+    "Mongoose"
    ],
    "gender": "womens",
    "id": "X000010869",
@@ -9679,12 +9652,11 @@
    "colours": [
     "Black",
     "Kasumi",
-    "Renegade",
-    "Solitude"
+    "Renegade"
    ],
    "gender": "womens",
    "id": "X000010881",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Beta-SL-Jacket-W-Solitude.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Beta-SL-Jacket-W-Kasumi.jpg",
    "is_new": false,
    "low": 500,
    "low_d": "2026-11-20",
@@ -9920,8 +9892,7 @@
    "colours": [
     "Atmos/Solitude",
     "Black",
-    "Dark Jade",
-    "Larch"
+    "Dark Jade"
    ],
    "gender": "womens",
    "id": "X000010924",
@@ -10014,6 +9985,7 @@
    "low_max_d": "2026-11-27",
    "max": 700,
    "min": 700,
+   "miss": 1,
    "name": "Alpha Jacket Men's",
    "price": 700,
    "seen": [
@@ -10141,6 +10113,7 @@
    "low_max_d": "2026-11-27",
    "max": 240,
    "min": 240,
+   "miss": 1,
    "name": "Serratus Pant Men's",
    "price": 240,
    "seen": [
@@ -10194,6 +10167,7 @@
    "low_max_d": "2026-11-27",
    "max": 350,
    "min": 350,
+   "miss": 1,
    "name": "Serratus Hoody Men's",
    "price": 350,
    "seen": [
@@ -10288,8 +10262,7 @@
    "colours": [
     "Black",
     "Cloud",
-    "Rune",
-    "Vitality"
+    "Rune"
    ],
    "gender": "mens",
    "id": "X000010952",
