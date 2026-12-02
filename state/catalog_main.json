@@ -466,30 +466,6 @@
    "slug": "stuff-sack---recut-7772",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000007856": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000007856",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Essent-High-Rise-Utility-Legging-26-W-Black.jpg",
-   "is_new": false,
-   "low": 98,
-   "low_d": "2026-11-20",
-   "low_max": 98,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Essent High-Rise Utility Legging 26\" Women's",
-   "price": 140,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/essent-high-rise-utility-legging-26",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000007933": {
    "colours": [
     "Black",
@@ -832,32 +808,6 @@
    "slug": "womens/kragg-cotton-little-bird-crew-neck-shirt-ss-8468",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000008469": {
-   "colours": [
-    "Black / White",
-    "White Light / White"
-   ],
-   "gender": "womens",
-   "id": "X000008469",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-Cotton-Bird-Crew-Neck-Shirt-LS-W-White-Light-White.jpg",
-   "is_new": false,
-   "low": 90,
-   "low_d": "2026-11-20",
-   "low_max": 90,
-   "low_max_d": "2026-11-27",
-   "max": 90,
-   "min": 90,
-   "miss": 2,
-   "name": "Kragg Cotton Bird Crew Neck Shirt LS Women's",
-   "price": 90,
-   "seen": [
-    "Black / White",
-    "White Light / White"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/kragg-cotton-bird-crew-neck-shirt-ls-8469",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000008474": {
    "colours": [
     "Alpine Rose",
@@ -1036,30 +986,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/kyanite-hoody-8535",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000008924": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "mens",
-   "id": "X000008924",
-   "img": "https://images.arcteryx.com/F24/1350x1710/Sabre-Bib-Pant-Black.jpg",
-   "is_new": false,
-   "low": 490,
-   "low_d": "2026-11-20",
-   "low_max": 490,
-   "low_max_d": "2026-11-27",
-   "max": 700,
-   "min": 700,
-   "miss": 2,
-   "name": "Sabre Bib Pant Men's",
-   "price": 700,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/sabre-bib-pant-8924",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000008973": {
@@ -1508,34 +1434,6 @@
    "slug": "bird-word-cap-9463",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009466": {
-   "colours": [
-    "Alpine Blue",
-    "Black",
-    "Dk Reef"
-   ],
-   "gender": "womens",
-   "id": "X000009466",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Coelle-Jacket-W-Black.jpg",
-   "is_new": false,
-   "low": 280,
-   "low_d": "2026-11-20",
-   "low_max": 280,
-   "low_max_d": "2026-11-27",
-   "max": 400,
-   "min": 400,
-   "miss": 2,
-   "name": "Coelle Jacket Women's",
-   "price": 400,
-   "seen": [
-    "Alpine Blue",
-    "Black",
-    "Dk Reef"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/coelle-jacket-9466",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000009468": {
    "colours": [
     "Black"
@@ -1703,34 +1601,6 @@
    "slug": "womens/sima-shirt-ss-9498",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009502": {
-   "colours": [
-    "Black",
-    "Dk Reef",
-    "White Light"
-   ],
-   "gender": "womens",
-   "id": "X000009502",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Emblem-Crew-Shirt-SS-W-White-Light.jpg",
-   "is_new": false,
-   "low": 42,
-   "low_d": "2026-11-20",
-   "low_max": 42,
-   "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
-   "miss": 2,
-   "name": "Kragg SL Cotton Emblem Crew Shirt SS Women's",
-   "price": 60,
-   "seen": [
-    "Black",
-    "Dk Reef",
-    "White Light"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/kragg-sl-cotton-emblem-crew-shirt-ss-9502",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000009507": {
    "colours": [
     "Alpine Rose",
@@ -1853,34 +1723,6 @@
    "slug": "womens/elec-insulated-jacket-9512",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009513": {
-   "colours": [
-    "Black",
-    "Forage",
-    "Lt Moondrop"
-   ],
-   "gender": "womens",
-   "id": "X000009513",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-Cotton-Pant-W-Black.jpg",
-   "is_new": false,
-   "low": 126,
-   "low_d": "2026-11-20",
-   "low_max": 126,
-   "low_max_d": "2026-11-27",
-   "max": 180,
-   "min": 180,
-   "miss": 2,
-   "name": "Kragg Cotton Pant Women's",
-   "price": 180,
-   "seen": [
-    "Black",
-    "Forage",
-    "Lt Moondrop"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/kragg-cotton-pant-9513",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000009530": {
    "colours": [
     "Black",
@@ -1908,150 +1750,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/kragg-cotton-pant-9530",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009533": {
-   "colours": [
-    "Black",
-    "Black Sapphire",
-    "Dark Jade",
-    "Stone Red",
-    "Void",
-    "White Light"
-   ],
-   "gender": "mens",
-   "id": "X000009533",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Shirt-SS-Black.jpg",
-   "is_new": false,
-   "low": 42,
-   "low_d": "2026-11-30",
-   "low_max": 60,
-   "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
-   "miss": 2,
-   "name": "Kragg SL Cotton Shirt SS Men's",
-   "price": 60,
-   "seen": [
-    "Black",
-    "Black Sapphire",
-    "Dark Jade",
-    "Stone Red",
-    "Void",
-    "White Light"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-shirt-ss-9533",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009535": {
-   "colours": [
-    "24K Black",
-    "Sea Salt / Mongoose",
-    "Stratus / Sea Salt"
-   ],
-   "gender": "mens",
-   "id": "X000009535",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Bird-Word-Shirt-SS-24K-Black.jpg",
-   "is_new": false,
-   "low": 49,
-   "low_d": "2026-11-30",
-   "low_max": 70,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Kragg SL Cotton Bird Word Shirt SS Men's",
-   "price": 70,
-   "seen": [
-    "24K Black",
-    "Sea Salt / Mongoose",
-    "Stratus / Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-bird-word-shirt-ss-9535",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009536": {
-   "colours": [
-    "Black",
-    "Sea Salt",
-    "White Light"
-   ],
-   "gender": "mens",
-   "id": "X000009536",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Shirt-LS-Black.jpg",
-   "is_new": false,
-   "low": 49,
-   "low_d": "2026-11-20",
-   "low_max": 49,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Kragg SL Cotton Shirt LS Men's",
-   "price": 70,
-   "seen": [
-    "Black",
-    "Sea Salt",
-    "White Light"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-shirt-ls-9536",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009537": {
-   "colours": [
-    "Alpine Blue / Moondrop",
-    "Black / Arctic Silk",
-    "Dk Stratus / Euphoria"
-   ],
-   "gender": "mens",
-   "id": "X000009537",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Kragg-SL-Cotton-Bird-Tile-Shirt-LS-Black-Arctic-Silk.jpg",
-   "is_new": false,
-   "low": 56,
-   "low_d": "2026-11-30",
-   "low_max": 80,
-   "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
-   "miss": 2,
-   "name": "Kragg SL Cotton Bird Tile Shirt LS Men's",
-   "price": 80,
-   "seen": [
-    "Alpine Blue / Moondrop",
-    "Black / Arctic Silk",
-    "Dk Stratus / Euphoria"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-bird-tile-shirt-ls-9537",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009538": {
-   "colours": [
-    "Black/Dynasty",
-    "White Light / Atmos"
-   ],
-   "gender": "mens",
-   "id": "X000009538",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Kragg-SL-Cotton-Blurred-Bird-Shirt-SS-White-Light-Atmos.jpg",
-   "is_new": false,
-   "low": 49,
-   "low_d": "2026-11-20",
-   "low_max": 49,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Kragg SL Cotton Blurred Bird Shirt SS Men's",
-   "price": 70,
-   "seen": [
-    "Black/Dynasty",
-    "White Light / Atmos"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-blurred-bird-shirt-ss-9538",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009540": {
@@ -2510,66 +2208,6 @@
    "slug": "womens/vertex-speed-low-shoe-9716",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009787": {
-   "colours": [
-    "Black",
-    "Dark Jade",
-    "Dk Stratus",
-    "Sea Salt",
-    "Ultima"
-   ],
-   "gender": "mens",
-   "id": "X000009787",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Crew-Neck-Pullover-Black.jpg",
-   "is_new": false,
-   "low": 84,
-   "low_d": "2026-11-20",
-   "low_max": 84,
-   "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
-   "miss": 2,
-   "name": "Emblem Fleece Crew Neck Pullover Men's",
-   "price": 120,
-   "seen": [
-    "Black",
-    "Dark Jade",
-    "Dk Stratus",
-    "Sea Salt",
-    "Ultima"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/emblem-fleece-crew-neck-pullover-9787",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009788": {
-   "colours": [
-    "Black",
-    "Blurple",
-    "Sea Salt"
-   ],
-   "gender": "mens",
-   "id": "X000009788",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Hoody-Black.jpg",
-   "is_new": false,
-   "low": 98,
-   "low_d": "2026-11-20",
-   "low_max": 98,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Emblem Fleece Hoody Men's",
-   "price": 140,
-   "seen": [
-    "Black",
-    "Blurple",
-    "Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/emblem-fleece-hoody-9788",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000009807": {
    "colours": [
     "Black"
@@ -2672,32 +2310,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/konseal-shoe-9834",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009835": {
-   "colours": [
-    "Black/Arctic Silk",
-    "Black/Black"
-   ],
-   "gender": "mens",
-   "id": "X000009835",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-4-Nivalis-Shoe-Black-Arctic-Silk.jpg",
-   "is_new": false,
-   "low": 150,
-   "low_d": "2026-11-20",
-   "low_max": 150,
-   "low_max_d": "2026-11-27",
-   "max": 250,
-   "min": 250,
-   "miss": 2,
-   "name": "Norvan 4 Nivalis GTX Shoe Men's",
-   "price": 250,
-   "seen": [
-    "Black/Arctic Silk",
-    "Black/Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/norvan-4-nivalis-shoe-9835",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009852": {
@@ -3017,30 +2629,6 @@
    "slug": "womens/alpha-sv-jacket-9865",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009866": {
-   "colours": [
-    "Graphite / Black"
-   ],
-   "gender": "womens",
-   "id": "X000009866",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Alpha-Jacket-W-Graphite-Black.jpg",
-   "is_new": false,
-   "low": 560,
-   "low_d": "2026-11-20",
-   "low_max": 560,
-   "low_max_d": "2026-11-27",
-   "max": 700,
-   "min": 700,
-   "miss": 2,
-   "name": "Alpha Jacket Women's",
-   "price": 700,
-   "seen": [
-    "Graphite / Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/alpha-jacket-9866",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000009886": {
    "colours": [
     "Black",
@@ -3238,32 +2826,6 @@
    "slug": "mens/gamma-hoody-9905",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009906": {
-   "colours": [
-    "Headwaters",
-    "Solitude / Void"
-   ],
-   "gender": "mens",
-   "id": "X000009906",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Beta-AR-Jacket-Solitude-Void.jpg",
-   "is_new": false,
-   "low": 520,
-   "low_d": "2026-11-20",
-   "low_max": 520,
-   "low_max_d": "2026-11-27",
-   "max": 650,
-   "min": 650,
-   "miss": 2,
-   "name": "Beta AR Jacket Men's",
-   "price": 650,
-   "seen": [
-    "Headwaters",
-    "Solitude / Void"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/beta-ar-jacket-9906",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000009913": {
    "colours": [
     "Black",
@@ -3345,32 +2907,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/therme-down-jacket-9915",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000009926": {
-   "colours": [
-    "Black",
-    "White Light"
-   ],
-   "gender": "mens",
-   "id": "X000009926",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Kragg-Cotton-Lithographica-Shirt-SS-White-Light.jpg",
-   "is_new": false,
-   "low": 56,
-   "low_d": "2026-11-20",
-   "low_max": 56,
-   "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
-   "miss": 2,
-   "name": "Kragg Cotton Lithographica Shirt SS Men's",
-   "price": 80,
-   "seen": [
-    "Black",
-    "White Light"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kragg-cotton-lithographica-shirt-ss-9926",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000009929": {
@@ -3696,32 +3232,6 @@
    "slug": "womens/patera-parka-9949",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000009967": {
-   "colours": [
-    "Black/Arctic Silk",
-    "Black/Black"
-   ],
-   "gender": "womens",
-   "id": "X000009967",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-4-Nivalis-Shoe-W-Black-Arctic-Silk.jpg",
-   "is_new": false,
-   "low": 150,
-   "low_d": "2026-11-20",
-   "low_max": 150,
-   "low_max_d": "2026-11-27",
-   "max": 250,
-   "min": 250,
-   "miss": 2,
-   "name": "Norvan 4 Nivalis GTX Shoe Women's",
-   "price": 250,
-   "seen": [
-    "Black/Arctic Silk",
-    "Black/Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/norvan-4-nivalis-shoe-9967",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000009970": {
    "colours": [
     "Black/Black",
@@ -3899,30 +3409,6 @@
    "slug": "womens/alpha-sv-jacket-9990",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010020": {
-   "colours": [
-    "Solitude"
-   ],
-   "gender": "womens",
-   "id": "X000010020",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Beta-SL-Jacket-W-Solitude.jpg",
-   "is_new": false,
-   "low": 400,
-   "low_d": "2026-11-20",
-   "low_max": 400,
-   "low_max_d": "2026-11-27",
-   "max": 500,
-   "min": 500,
-   "miss": 2,
-   "name": "Beta SL Jacket Women's",
-   "price": 500,
-   "seen": [
-    "Solitude"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/beta-sl-jacket-0020",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000010023": {
    "colours": [
     "Atmos/Lt Rune",
@@ -4030,32 +3516,6 @@
    "since": "2026-11-20",
    "slug": "womens/kopec-mid-gtx-boot-0031",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010033": {
-   "colours": [
-    "Black",
-    "Dark Jade"
-   ],
-   "gender": "womens",
-   "id": "X000010033",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Gamma-Pant-W-Black.jpg",
-   "is_new": false,
-   "low": 140,
-   "low_d": "2026-11-20",
-   "low_max": 140,
-   "low_max_d": "2026-11-27",
-   "max": 200,
-   "min": 200,
-   "miss": 2,
-   "name": "Gamma Pant Women's",
-   "price": 200,
-   "seen": [
-    "Black",
-    "Dark Jade"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/gamma-pant-0033",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010034": {
    "colours": [
@@ -4250,32 +3710,6 @@
    "since": "2026-11-20",
    "slug": "chunky-ribbed-toque-0085",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010087": {
-   "colours": [
-    "Arctic Silk",
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000010087",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rula-T-Shirt-SS-W-Black.jpg",
-   "is_new": false,
-   "low": 49,
-   "low_d": "2026-11-20",
-   "low_max": 49,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Rula T-Shirt SS Women's",
-   "price": 70,
-   "seen": [
-    "Arctic Silk",
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/rula-t-shirt-ss-0087",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010088": {
    "colours": [
@@ -4592,100 +4026,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/emblem-fleece-jogger-0222",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
-  "X000010223": {
-   "colours": [
-    "Black",
-    "Black II",
-    "Kasumi",
-    "Lt Moondrop",
-    "Lt Renegade",
-    "White Light"
-   ],
-   "gender": "womens",
-   "id": "X000010223",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-SL-Cotton-Heatmap-Crew-Shirt-SS-W-White-Light.jpg",
-   "is_new": false,
-   "low": 49,
-   "low_d": "2026-11-20",
-   "low_max": 49,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Kragg SL Cotton Heatmap Crew Shirt SS Women's",
-   "price": 70,
-   "seen": [
-    "Black",
-    "Black II",
-    "Kasumi",
-    "Lt Moondrop",
-    "Lt Renegade",
-    "White Light"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/kragg-sl-cotton-heatmap-crew-shirt-ss-0223",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
-  "X000010224": {
-   "colours": [
-    "Alpine Blue",
-    "Black",
-    "Mallow",
-    "Sea Salt"
-   ],
-   "gender": "womens",
-   "id": "X000010224",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-SL-Cotton-Bloom-Crew-Shirt-LS-W-Black.jpg",
-   "is_new": false,
-   "low": 80,
-   "low_d": "2026-11-20",
-   "low_max": 80,
-   "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
-   "miss": 2,
-   "name": "Kragg SL Cotton Bloom Crew Shirt LS Women's",
-   "price": 80,
-   "seen": [
-    "Alpine Blue",
-    "Black",
-    "Mallow",
-    "Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/kragg-sl-cotton-bloom-crew-shirt-ls-0224",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010226": {
-   "colours": [
-    "Black",
-    "Dk Reef",
-    "Habitat",
-    "White Light"
-   ],
-   "gender": "womens",
-   "id": "X000010226",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-SL-Cotton-Superbloom-Crew-Shirt-SS-W-Habitat.jpg",
-   "is_new": false,
-   "low": 49,
-   "low_d": "2026-11-20",
-   "low_max": 49,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Kragg SL Cotton Superbloom Crew Shirt SS Women's",
-   "price": 70,
-   "seen": [
-    "Black",
-    "Dk Reef",
-    "Habitat",
-    "White Light"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/kragg-sl-cotton-superbloom-crew-shirt-ss-0226",
    "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010230": {
@@ -5931,154 +5271,6 @@
    "slug": "mens/emblem-fleece-jogger-0393",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010397": {
-   "colours": [
-    "Black/Black",
-    "Dk Mongoose/Dk Mongoose",
-    "Habitat/Habitat",
-    "Mid Bracken/Mid Bracken",
-    "Passport/Passport",
-    "Rune/Rune",
-    "SL Forage/SL Forage"
-   ],
-   "gender": "mens",
-   "id": "X000010397",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-LD-4-GTX-Shoe-Black-Black.jpg",
-   "is_new": false,
-   "low": 120,
-   "low_d": "2026-11-20",
-   "low_max": 120,
-   "low_max_d": "2026-11-27",
-   "max": 200,
-   "min": 200,
-   "miss": 2,
-   "name": "Norvan LD 4 GTX Shoe Men's",
-   "price": 200,
-   "seen": [
-    "Black/Black",
-    "Dk Mongoose/Dk Mongoose",
-    "Habitat/Habitat",
-    "Mid Bracken/Mid Bracken",
-    "Passport/Passport",
-    "Rune/Rune",
-    "SL Forage/SL Forage"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/norvan-ld-4-gtx-shoe-0397",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010398": {
-   "colours": [
-    "Atmos/Solitude",
-    "Black/Graphite",
-    "Dk Mongoose/Tatsu",
-    "Dk Stratus/Lt Stratus",
-    "Fogstone/Neptune",
-    "Lt Bracken/Oakmoss",
-    "Luminary/Carotene",
-    "Rune/Void LT",
-    "Solaris/Dynasty"
-   ],
-   "gender": "mens",
-   "id": "X000010398",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-LD-4-Shoe-Rune-Void-LT.jpg",
-   "is_new": false,
-   "low": 102,
-   "low_d": "2026-11-20",
-   "low_max": 102,
-   "low_max_d": "2026-11-27",
-   "max": 170,
-   "min": 170,
-   "miss": 2,
-   "name": "Norvan LD 4 Shoe Men's",
-   "price": 170,
-   "seen": [
-    "Atmos/Solitude",
-    "Black/Graphite",
-    "Dk Mongoose/Tatsu",
-    "Dk Stratus/Lt Stratus",
-    "Fogstone/Neptune",
-    "Lt Bracken/Oakmoss",
-    "Luminary/Carotene",
-    "Rune/Void LT",
-    "Solaris/Dynasty"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/norvan-ld-4-shoe-0398",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010399": {
-   "colours": [
-    "Arctic Silk/Arctic Silk",
-    "Black/Black",
-    "Dark Jade/Dark Jade",
-    "Dk Alpine Rose/Dk Alpine Rose",
-    "Dk Solitude/Dk Solitude",
-    "Fogstone/Fogstone"
-   ],
-   "gender": "womens",
-   "id": "X000010399",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-LD-4-GTX-Shoe-W-Arctic-Silk-Arctic-Silk.jpg",
-   "is_new": false,
-   "low": 120,
-   "low_d": "2026-11-20",
-   "low_max": 120,
-   "low_max_d": "2026-11-27",
-   "max": 200,
-   "min": 200,
-   "miss": 2,
-   "name": "Norvan LD 4 GTX Shoe Women's",
-   "price": 200,
-   "seen": [
-    "Arctic Silk/Arctic Silk",
-    "Black/Black",
-    "Dark Jade/Dark Jade",
-    "Dk Alpine Rose/Dk Alpine Rose",
-    "Dk Solitude/Dk Solitude",
-    "Fogstone/Fogstone"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/norvan-ld-4-gtx-shoe-0399",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
-  "X000010400": {
-   "colours": [
-    "Atmos/Solitude",
-    "Black/Graphite",
-    "Flicker/Lumos",
-    "Kasumi/Moondrop Grey",
-    "Pink Aura/Fruit Punch",
-    "Rune/Void LT",
-    "SL Forage/Fogstone",
-    "SL Larch/Lt Bracken"
-   ],
-   "gender": "womens",
-   "id": "X000010400",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-LD-4-Shoe-W-Rune-Void-LT.jpg",
-   "is_new": false,
-   "low": 102,
-   "low_d": "2026-11-20",
-   "low_max": 102,
-   "low_max_d": "2026-11-27",
-   "max": 170,
-   "min": 170,
-   "miss": 2,
-   "name": "Norvan LD 4 Shoe Women's",
-   "price": 170,
-   "seen": [
-    "Atmos/Solitude",
-    "Black/Graphite",
-    "Flicker/Lumos",
-    "Kasumi/Moondrop Grey",
-    "Pink Aura/Fruit Punch",
-    "Rune/Void LT",
-    "SL Forage/Fogstone",
-    "SL Larch/Lt Bracken"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/norvan-ld-4-shoe-0400",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
   "X000010449": {
    "colours": [
     "Black",
@@ -6749,32 +5941,6 @@
    "slug": "mens/postour-boot-0507",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010511": {
-   "colours": [
-    "Headwaters",
-    "Spotlight"
-   ],
-   "gender": "mens",
-   "id": "X000010511",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Beta-Jacket-Spotlight.jpg",
-   "is_new": false,
-   "low": 320,
-   "low_d": "2026-11-20",
-   "low_max": 320,
-   "low_max_d": "2026-11-27",
-   "max": 400,
-   "min": 400,
-   "miss": 2,
-   "name": "Beta Jacket Men's",
-   "price": 400,
-   "seen": [
-    "Headwaters",
-    "Spotlight"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/beta-jacket-0511",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000010512": {
    "colours": [
     "Black"
@@ -6796,34 +5962,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/beta-insulated-jacket-0512",
-   "up_since": "2026-12-02T00:22:33+00:00"
-  },
-  "X000010516": {
-   "colours": [
-    "Headwaters",
-    "Sea Salt / Arctic Silk",
-    "Stone Red"
-   ],
-   "gender": "womens",
-   "id": "X000010516",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Beta-Jacket-W-Headwaters.jpg",
-   "is_new": false,
-   "low": 320,
-   "low_d": "2026-11-20",
-   "low_max": 320,
-   "low_max_d": "2026-11-27",
-   "max": 400,
-   "min": 400,
-   "miss": 2,
-   "name": "Beta Jacket Women's",
-   "price": 400,
-   "seen": [
-    "Headwaters",
-    "Sea Salt / Arctic Silk",
-    "Stone Red"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/beta-jacket-0516",
    "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010521": {
@@ -6885,30 +6023,6 @@
    "since": "2026-11-20",
    "slug": "mens/cerium-vest-0531",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010539": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000010539",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Sentinel-Jacket-W-Black.jpg",
-   "is_new": false,
-   "low": 525,
-   "low_d": "2026-11-20",
-   "low_max": 525,
-   "low_max_d": "2026-11-27",
-   "max": 750,
-   "min": 750,
-   "miss": 2,
-   "name": "Sentinel Jacket Women's",
-   "price": 750,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/sentinel-jacket-0539",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010546": {
    "colours": [
@@ -6989,34 +6103,6 @@
    "slug": "mens/delta-1-2-zip-neck-0550",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010551": {
-   "colours": [
-    "Black",
-    "Black Sapphire",
-    "Habitat"
-   ],
-   "gender": "mens",
-   "id": "X000010551",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Delta-Hoody-Black.jpg",
-   "is_new": false,
-   "low": 154,
-   "low_d": "2026-11-20",
-   "low_max": 154,
-   "low_max_d": "2026-11-27",
-   "max": 220,
-   "min": 220,
-   "miss": 2,
-   "name": "Delta Hoody Men's",
-   "price": 220,
-   "seen": [
-    "Black",
-    "Black Sapphire",
-    "Habitat"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/delta-hoody-0551",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000010554": {
    "colours": [
     "Black",
@@ -7044,34 +6130,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/cerium-hoody-0554",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010555": {
-   "colours": [
-    "Black",
-    "Dark Jade",
-    "Ultima"
-   ],
-   "gender": "mens",
-   "id": "X000010555",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Cerium-SV-Hoody-Black.jpg",
-   "is_new": false,
-   "low": 480,
-   "low_d": "2026-11-20",
-   "low_max": 480,
-   "low_max_d": "2026-11-27",
-   "max": 600,
-   "min": 600,
-   "miss": 2,
-   "name": "Cerium SV Hoody Men's",
-   "price": 600,
-   "seen": [
-    "Black",
-    "Dark Jade",
-    "Ultima"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/cerium-sv-hoody-0555",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010556": {
@@ -7414,30 +6472,6 @@
    "since": "2026-11-20",
    "slug": "mens/gamma-lightweight-hoody-0606",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010608": {
-   "colours": [
-    "Pineberry"
-   ],
-   "gender": "womens",
-   "id": "X000010608",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-Lightweight-Hoody-W-Pineberry.jpg",
-   "is_new": false,
-   "low": 208,
-   "low_d": "2026-11-20",
-   "low_max": 208,
-   "low_max_d": "2026-11-27",
-   "max": 260,
-   "min": 260,
-   "miss": 2,
-   "name": "Gamma Lightweight Hoody Women's",
-   "price": 260,
-   "seen": [
-    "Pineberry"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/gamma-lightweight-hoody-0608",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010609": {
    "colours": [
@@ -8082,36 +7116,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/cronin-ar-hoody-0699",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010700": {
-   "colours": [
-    "Black / Violectric",
-    "Dark Jade / Aqua",
-    "Larch / Dark Jade",
-    "Sea Salt / Vitality"
-   ],
-   "gender": "mens",
-   "id": "X000010700",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Jug-Shirt-SS-Black-Violectric.jpg",
-   "is_new": true,
-   "low": 49,
-   "low_d": "2026-11-20",
-   "low_max": 49,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Kragg SL Cotton Jug Shirt SS Men's",
-   "price": 70,
-   "seen": [
-    "Black / Violectric",
-    "Dark Jade / Aqua",
-    "Larch / Dark Jade",
-    "Sea Salt / Vitality"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-jug-shirt-0700",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010702": {
@@ -8869,36 +7873,6 @@
    "since": "2026-11-20",
    "slug": "womens/kragg-cotton-since-1989-crew-neck-shirt-ls-0739",
    "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010740": {
-   "colours": [
-    "Black",
-    "Lt Renegade",
-    "Mongoose",
-    "Sea Salt"
-   ],
-   "gender": "womens",
-   "id": "X000010740",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Hoody-W-Lt-Renegade.jpg",
-   "is_new": false,
-   "low": 98,
-   "low_d": "2026-11-20",
-   "low_max": 98,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Emblem Fleece Hoody Women's",
-   "price": 140,
-   "seen": [
-    "Black",
-    "Lt Renegade",
-    "Mongoose",
-    "Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-hoody-0740",
-   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010741": {
    "colours": [
@@ -9970,32 +8944,6 @@
    "slug": "womens/rula-t-shirt-ss-0931",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010932": {
-   "colours": [
-    "Graphite/Black",
-    "Larch / Dk Grey"
-   ],
-   "gender": "mens",
-   "id": "X000010932",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Alpha-Jacket-Graphite-Black.jpg",
-   "is_new": false,
-   "low": 560,
-   "low_d": "2026-11-20",
-   "low_max": 560,
-   "low_max_d": "2026-11-27",
-   "max": 700,
-   "min": 700,
-   "miss": 2,
-   "name": "Alpha Jacket Men's",
-   "price": 700,
-   "seen": [
-    "Graphite/Black",
-    "Larch / Dk Grey"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/alpha-jacket-0932",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000010933": {
    "colours": [
     "Black"
@@ -10098,32 +9046,6 @@
    "slug": "mens/rho-sv-bottom-0937",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
-  "X000010939": {
-   "colours": [
-    "Black/Graphite",
-    "Void"
-   ],
-   "gender": "mens",
-   "id": "X000010939",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Serratus-Pant-Black-Graphite.jpg",
-   "is_new": false,
-   "low": 168,
-   "low_d": "2026-11-20",
-   "low_max": 168,
-   "low_max_d": "2026-11-27",
-   "max": 240,
-   "min": 240,
-   "miss": 2,
-   "name": "Serratus Pant Men's",
-   "price": 240,
-   "seen": [
-    "Black/Graphite",
-    "Void"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/serratous-pant-0939",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
   "X000010940": {
    "colours": [
     "Black",
@@ -10149,34 +9071,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/gamma-jacket-0940",
-   "up_since": "2026-12-02T00:02:32+00:00"
-  },
-  "X000010941": {
-   "colours": [
-    "Black",
-    "Nucleus / Larch",
-    "Void / Cloud"
-   ],
-   "gender": "mens",
-   "id": "X000010941",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Serratus-Hoody-Black.jpg",
-   "is_new": false,
-   "low": 245,
-   "low_d": "2026-11-20",
-   "low_max": 245,
-   "low_max_d": "2026-11-27",
-   "max": 350,
-   "min": 350,
-   "miss": 2,
-   "name": "Serratus Hoody Men's",
-   "price": 350,
-   "seen": [
-    "Black",
-    "Nucleus / Larch",
-    "Void / Cloud"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/serratus-hoody-0941",
    "up_since": "2026-12-02T00:02:32+00:00"
   },
   "X000010942": {
@@ -10941,6 +9835,690 @@
   }
  },
  "removed": {
+  "X000007856": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000007856",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Essent-High-Rise-Utility-Legging-26-W-Black.jpg",
+   "is_new": false,
+   "low": 98,
+   "low_d": "2026-11-20",
+   "low_max": 98,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Essent High-Rise Utility Legging 26\" Women's",
+   "price": 140,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/essent-high-rise-utility-legging-26",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000008469": {
+   "colours": [
+    "Black / White",
+    "White Light / White"
+   ],
+   "gender": "womens",
+   "id": "X000008469",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-Cotton-Bird-Crew-Neck-Shirt-LS-W-White-Light-White.jpg",
+   "is_new": false,
+   "low": 90,
+   "low_d": "2026-11-20",
+   "low_max": 90,
+   "low_max_d": "2026-11-27",
+   "max": 90,
+   "min": 90,
+   "name": "Kragg Cotton Bird Crew Neck Shirt LS Women's",
+   "price": 90,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black / White",
+    "White Light / White"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/kragg-cotton-bird-crew-neck-shirt-ls-8469",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000008924": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "mens",
+   "id": "X000008924",
+   "img": "https://images.arcteryx.com/F24/1350x1710/Sabre-Bib-Pant-Black.jpg",
+   "is_new": false,
+   "low": 490,
+   "low_d": "2026-11-20",
+   "low_max": 490,
+   "low_max_d": "2026-11-27",
+   "max": 700,
+   "min": 700,
+   "name": "Sabre Bib Pant Men's",
+   "price": 700,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/sabre-bib-pant-8924",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009466": {
+   "colours": [
+    "Alpine Blue",
+    "Black",
+    "Dk Reef"
+   ],
+   "gender": "womens",
+   "id": "X000009466",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Coelle-Jacket-W-Black.jpg",
+   "is_new": false,
+   "low": 280,
+   "low_d": "2026-11-20",
+   "low_max": 280,
+   "low_max_d": "2026-11-27",
+   "max": 400,
+   "min": 400,
+   "name": "Coelle Jacket Women's",
+   "price": 400,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Alpine Blue",
+    "Black",
+    "Dk Reef"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/coelle-jacket-9466",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000009502": {
+   "colours": [
+    "Black",
+    "Dk Reef",
+    "White Light"
+   ],
+   "gender": "womens",
+   "id": "X000009502",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Emblem-Crew-Shirt-SS-W-White-Light.jpg",
+   "is_new": false,
+   "low": 42,
+   "low_d": "2026-11-20",
+   "low_max": 42,
+   "low_max_d": "2026-11-27",
+   "max": 60,
+   "min": 60,
+   "name": "Kragg SL Cotton Emblem Crew Shirt SS Women's",
+   "price": 60,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Dk Reef",
+    "White Light"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/kragg-sl-cotton-emblem-crew-shirt-ss-9502",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000009513": {
+   "colours": [
+    "Black",
+    "Forage",
+    "Lt Moondrop"
+   ],
+   "gender": "womens",
+   "id": "X000009513",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-Cotton-Pant-W-Black.jpg",
+   "is_new": false,
+   "low": 126,
+   "low_d": "2026-11-20",
+   "low_max": 126,
+   "low_max_d": "2026-11-27",
+   "max": 180,
+   "min": 180,
+   "name": "Kragg Cotton Pant Women's",
+   "price": 180,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Forage",
+    "Lt Moondrop"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/kragg-cotton-pant-9513",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000009533": {
+   "colours": [
+    "Black",
+    "Black Sapphire",
+    "Dark Jade",
+    "Stone Red",
+    "Void",
+    "White Light"
+   ],
+   "gender": "mens",
+   "id": "X000009533",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Shirt-SS-Black.jpg",
+   "is_new": false,
+   "low": 42,
+   "low_d": "2026-11-30",
+   "low_max": 60,
+   "low_max_d": "2026-11-27",
+   "max": 60,
+   "min": 60,
+   "name": "Kragg SL Cotton Shirt SS Men's",
+   "price": 60,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Black Sapphire",
+    "Dark Jade",
+    "Stone Red",
+    "Void",
+    "White Light"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kragg-sl-cotton-shirt-ss-9533",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009535": {
+   "colours": [
+    "24K Black",
+    "Sea Salt / Mongoose",
+    "Stratus / Sea Salt"
+   ],
+   "gender": "mens",
+   "id": "X000009535",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Bird-Word-Shirt-SS-24K-Black.jpg",
+   "is_new": false,
+   "low": 49,
+   "low_d": "2026-11-30",
+   "low_max": 70,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Kragg SL Cotton Bird Word Shirt SS Men's",
+   "price": 70,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "24K Black",
+    "Sea Salt / Mongoose",
+    "Stratus / Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kragg-sl-cotton-bird-word-shirt-ss-9535",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009536": {
+   "colours": [
+    "Black",
+    "Sea Salt",
+    "White Light"
+   ],
+   "gender": "mens",
+   "id": "X000009536",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Shirt-LS-Black.jpg",
+   "is_new": false,
+   "low": 49,
+   "low_d": "2026-11-20",
+   "low_max": 49,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Kragg SL Cotton Shirt LS Men's",
+   "price": 70,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Sea Salt",
+    "White Light"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kragg-sl-cotton-shirt-ls-9536",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009537": {
+   "colours": [
+    "Alpine Blue / Moondrop",
+    "Black / Arctic Silk",
+    "Dk Stratus / Euphoria"
+   ],
+   "gender": "mens",
+   "id": "X000009537",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Kragg-SL-Cotton-Bird-Tile-Shirt-LS-Black-Arctic-Silk.jpg",
+   "is_new": false,
+   "low": 56,
+   "low_d": "2026-11-30",
+   "low_max": 80,
+   "low_max_d": "2026-11-27",
+   "max": 80,
+   "min": 80,
+   "name": "Kragg SL Cotton Bird Tile Shirt LS Men's",
+   "price": 80,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Alpine Blue / Moondrop",
+    "Black / Arctic Silk",
+    "Dk Stratus / Euphoria"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kragg-sl-cotton-bird-tile-shirt-ls-9537",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009538": {
+   "colours": [
+    "Black/Dynasty",
+    "White Light / Atmos"
+   ],
+   "gender": "mens",
+   "id": "X000009538",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Kragg-SL-Cotton-Blurred-Bird-Shirt-SS-White-Light-Atmos.jpg",
+   "is_new": false,
+   "low": 49,
+   "low_d": "2026-11-20",
+   "low_max": 49,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Kragg SL Cotton Blurred Bird Shirt SS Men's",
+   "price": 70,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black/Dynasty",
+    "White Light / Atmos"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kragg-sl-cotton-blurred-bird-shirt-ss-9538",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009787": {
+   "colours": [
+    "Black",
+    "Dark Jade",
+    "Dk Stratus",
+    "Sea Salt",
+    "Ultima"
+   ],
+   "gender": "mens",
+   "id": "X000009787",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Crew-Neck-Pullover-Black.jpg",
+   "is_new": false,
+   "low": 84,
+   "low_d": "2026-11-20",
+   "low_max": 84,
+   "low_max_d": "2026-11-27",
+   "max": 120,
+   "min": 120,
+   "name": "Emblem Fleece Crew Neck Pullover Men's",
+   "price": 120,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Dark Jade",
+    "Dk Stratus",
+    "Sea Salt",
+    "Ultima"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/emblem-fleece-crew-neck-pullover-9787",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009788": {
+   "colours": [
+    "Black",
+    "Blurple",
+    "Sea Salt"
+   ],
+   "gender": "mens",
+   "id": "X000009788",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Hoody-Black.jpg",
+   "is_new": false,
+   "low": 98,
+   "low_d": "2026-11-20",
+   "low_max": 98,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Emblem Fleece Hoody Men's",
+   "price": 140,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Blurple",
+    "Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/emblem-fleece-hoody-9788",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009835": {
+   "colours": [
+    "Black/Arctic Silk",
+    "Black/Black"
+   ],
+   "gender": "mens",
+   "id": "X000009835",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-4-Nivalis-Shoe-Black-Arctic-Silk.jpg",
+   "is_new": false,
+   "low": 150,
+   "low_d": "2026-11-20",
+   "low_max": 150,
+   "low_max_d": "2026-11-27",
+   "max": 250,
+   "min": 250,
+   "name": "Norvan 4 Nivalis GTX Shoe Men's",
+   "price": 250,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black/Arctic Silk",
+    "Black/Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/norvan-4-nivalis-shoe-9835",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009866": {
+   "colours": [
+    "Graphite / Black"
+   ],
+   "gender": "womens",
+   "id": "X000009866",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Alpha-Jacket-W-Graphite-Black.jpg",
+   "is_new": false,
+   "low": 560,
+   "low_d": "2026-11-20",
+   "low_max": 560,
+   "low_max_d": "2026-11-27",
+   "max": 700,
+   "min": 700,
+   "name": "Alpha Jacket Women's",
+   "price": 700,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Graphite / Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/alpha-jacket-9866",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000009906": {
+   "colours": [
+    "Headwaters",
+    "Solitude / Void"
+   ],
+   "gender": "mens",
+   "id": "X000009906",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Beta-AR-Jacket-Solitude-Void.jpg",
+   "is_new": false,
+   "low": 520,
+   "low_d": "2026-11-20",
+   "low_max": 520,
+   "low_max_d": "2026-11-27",
+   "max": 650,
+   "min": 650,
+   "name": "Beta AR Jacket Men's",
+   "price": 650,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Headwaters",
+    "Solitude / Void"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/beta-ar-jacket-9906",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009926": {
+   "colours": [
+    "Black",
+    "White Light"
+   ],
+   "gender": "mens",
+   "id": "X000009926",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Kragg-Cotton-Lithographica-Shirt-SS-White-Light.jpg",
+   "is_new": false,
+   "low": 56,
+   "low_d": "2026-11-20",
+   "low_max": 56,
+   "low_max_d": "2026-11-27",
+   "max": 80,
+   "min": 80,
+   "name": "Kragg Cotton Lithographica Shirt SS Men's",
+   "price": 80,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "White Light"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kragg-cotton-lithographica-shirt-ss-9926",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000009967": {
+   "colours": [
+    "Black/Arctic Silk",
+    "Black/Black"
+   ],
+   "gender": "womens",
+   "id": "X000009967",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-4-Nivalis-Shoe-W-Black-Arctic-Silk.jpg",
+   "is_new": false,
+   "low": 150,
+   "low_d": "2026-11-20",
+   "low_max": 150,
+   "low_max_d": "2026-11-27",
+   "max": 250,
+   "min": 250,
+   "name": "Norvan 4 Nivalis GTX Shoe Women's",
+   "price": 250,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black/Arctic Silk",
+    "Black/Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/norvan-4-nivalis-shoe-9967",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010020": {
+   "colours": [
+    "Solitude"
+   ],
+   "gender": "womens",
+   "id": "X000010020",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Beta-SL-Jacket-W-Solitude.jpg",
+   "is_new": false,
+   "low": 400,
+   "low_d": "2026-11-20",
+   "low_max": 400,
+   "low_max_d": "2026-11-27",
+   "max": 500,
+   "min": 500,
+   "name": "Beta SL Jacket Women's",
+   "price": 500,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Solitude"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/beta-sl-jacket-0020",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010033": {
+   "colours": [
+    "Black",
+    "Dark Jade"
+   ],
+   "gender": "womens",
+   "id": "X000010033",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Gamma-Pant-W-Black.jpg",
+   "is_new": false,
+   "low": 140,
+   "low_d": "2026-11-20",
+   "low_max": 140,
+   "low_max_d": "2026-11-27",
+   "max": 200,
+   "min": 200,
+   "name": "Gamma Pant Women's",
+   "price": 200,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Dark Jade"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/gamma-pant-0033",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010087": {
+   "colours": [
+    "Arctic Silk",
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000010087",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Rula-T-Shirt-SS-W-Black.jpg",
+   "is_new": false,
+   "low": 49,
+   "low_d": "2026-11-20",
+   "low_max": 49,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Rula T-Shirt SS Women's",
+   "price": 70,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Arctic Silk",
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/rula-t-shirt-ss-0087",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010223": {
+   "colours": [
+    "Black",
+    "Black II",
+    "Kasumi",
+    "Lt Moondrop",
+    "Lt Renegade",
+    "White Light"
+   ],
+   "gender": "womens",
+   "id": "X000010223",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-SL-Cotton-Heatmap-Crew-Shirt-SS-W-White-Light.jpg",
+   "is_new": false,
+   "low": 49,
+   "low_d": "2026-11-20",
+   "low_max": 49,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Kragg SL Cotton Heatmap Crew Shirt SS Women's",
+   "price": 70,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Black II",
+    "Kasumi",
+    "Lt Moondrop",
+    "Lt Renegade",
+    "White Light"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/kragg-sl-cotton-heatmap-crew-shirt-ss-0223",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010224": {
+   "colours": [
+    "Alpine Blue",
+    "Black",
+    "Mallow",
+    "Sea Salt"
+   ],
+   "gender": "womens",
+   "id": "X000010224",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-SL-Cotton-Bloom-Crew-Shirt-LS-W-Black.jpg",
+   "is_new": false,
+   "low": 80,
+   "low_d": "2026-11-20",
+   "low_max": 80,
+   "low_max_d": "2026-11-27",
+   "max": 80,
+   "min": 80,
+   "name": "Kragg SL Cotton Bloom Crew Shirt LS Women's",
+   "price": 80,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Alpine Blue",
+    "Black",
+    "Mallow",
+    "Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/kragg-sl-cotton-bloom-crew-shirt-ls-0224",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010226": {
+   "colours": [
+    "Black",
+    "Dk Reef",
+    "Habitat",
+    "White Light"
+   ],
+   "gender": "womens",
+   "id": "X000010226",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-SL-Cotton-Superbloom-Crew-Shirt-SS-W-Habitat.jpg",
+   "is_new": false,
+   "low": 49,
+   "low_d": "2026-11-20",
+   "low_max": 49,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Kragg SL Cotton Superbloom Crew Shirt SS Women's",
+   "price": 70,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Dk Reef",
+    "Habitat",
+    "White Light"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/kragg-sl-cotton-superbloom-crew-shirt-ss-0226",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
   "X000010252": {
    "colours": [
     "Black"
@@ -10961,6 +10539,467 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/sunna-tank-0252"
+  },
+  "X000010397": {
+   "colours": [
+    "Black/Black",
+    "Dk Mongoose/Dk Mongoose",
+    "Habitat/Habitat",
+    "Mid Bracken/Mid Bracken",
+    "Passport/Passport",
+    "Rune/Rune",
+    "SL Forage/SL Forage"
+   ],
+   "gender": "mens",
+   "id": "X000010397",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-LD-4-GTX-Shoe-Black-Black.jpg",
+   "is_new": false,
+   "low": 120,
+   "low_d": "2026-11-20",
+   "low_max": 120,
+   "low_max_d": "2026-11-27",
+   "max": 200,
+   "min": 200,
+   "name": "Norvan LD 4 GTX Shoe Men's",
+   "price": 200,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black/Black",
+    "Dk Mongoose/Dk Mongoose",
+    "Habitat/Habitat",
+    "Mid Bracken/Mid Bracken",
+    "Passport/Passport",
+    "Rune/Rune",
+    "SL Forage/SL Forage"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/norvan-ld-4-gtx-shoe-0397",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010398": {
+   "colours": [
+    "Atmos/Solitude",
+    "Black/Graphite",
+    "Dk Mongoose/Tatsu",
+    "Dk Stratus/Lt Stratus",
+    "Fogstone/Neptune",
+    "Lt Bracken/Oakmoss",
+    "Luminary/Carotene",
+    "Rune/Void LT",
+    "Solaris/Dynasty"
+   ],
+   "gender": "mens",
+   "id": "X000010398",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-LD-4-Shoe-Rune-Void-LT.jpg",
+   "is_new": false,
+   "low": 102,
+   "low_d": "2026-11-20",
+   "low_max": 102,
+   "low_max_d": "2026-11-27",
+   "max": 170,
+   "min": 170,
+   "name": "Norvan LD 4 Shoe Men's",
+   "price": 170,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Atmos/Solitude",
+    "Black/Graphite",
+    "Dk Mongoose/Tatsu",
+    "Dk Stratus/Lt Stratus",
+    "Fogstone/Neptune",
+    "Lt Bracken/Oakmoss",
+    "Luminary/Carotene",
+    "Rune/Void LT",
+    "Solaris/Dynasty"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/norvan-ld-4-shoe-0398",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010399": {
+   "colours": [
+    "Arctic Silk/Arctic Silk",
+    "Black/Black",
+    "Dark Jade/Dark Jade",
+    "Dk Alpine Rose/Dk Alpine Rose",
+    "Dk Solitude/Dk Solitude",
+    "Fogstone/Fogstone"
+   ],
+   "gender": "womens",
+   "id": "X000010399",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-LD-4-GTX-Shoe-W-Arctic-Silk-Arctic-Silk.jpg",
+   "is_new": false,
+   "low": 120,
+   "low_d": "2026-11-20",
+   "low_max": 120,
+   "low_max_d": "2026-11-27",
+   "max": 200,
+   "min": 200,
+   "name": "Norvan LD 4 GTX Shoe Women's",
+   "price": 200,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Arctic Silk/Arctic Silk",
+    "Black/Black",
+    "Dark Jade/Dark Jade",
+    "Dk Alpine Rose/Dk Alpine Rose",
+    "Dk Solitude/Dk Solitude",
+    "Fogstone/Fogstone"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/norvan-ld-4-gtx-shoe-0399",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010400": {
+   "colours": [
+    "Atmos/Solitude",
+    "Black/Graphite",
+    "Flicker/Lumos",
+    "Kasumi/Moondrop Grey",
+    "Pink Aura/Fruit Punch",
+    "Rune/Void LT",
+    "SL Forage/Fogstone",
+    "SL Larch/Lt Bracken"
+   ],
+   "gender": "womens",
+   "id": "X000010400",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-LD-4-Shoe-W-Rune-Void-LT.jpg",
+   "is_new": false,
+   "low": 102,
+   "low_d": "2026-11-20",
+   "low_max": 102,
+   "low_max_d": "2026-11-27",
+   "max": 170,
+   "min": 170,
+   "name": "Norvan LD 4 Shoe Women's",
+   "price": 170,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Atmos/Solitude",
+    "Black/Graphite",
+    "Flicker/Lumos",
+    "Kasumi/Moondrop Grey",
+    "Pink Aura/Fruit Punch",
+    "Rune/Void LT",
+    "SL Forage/Fogstone",
+    "SL Larch/Lt Bracken"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/norvan-ld-4-shoe-0400",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010511": {
+   "colours": [
+    "Headwaters",
+    "Spotlight"
+   ],
+   "gender": "mens",
+   "id": "X000010511",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Beta-Jacket-Spotlight.jpg",
+   "is_new": false,
+   "low": 320,
+   "low_d": "2026-11-20",
+   "low_max": 320,
+   "low_max_d": "2026-11-27",
+   "max": 400,
+   "min": 400,
+   "name": "Beta Jacket Men's",
+   "price": 400,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Headwaters",
+    "Spotlight"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/beta-jacket-0511",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010516": {
+   "colours": [
+    "Headwaters",
+    "Sea Salt / Arctic Silk",
+    "Stone Red"
+   ],
+   "gender": "womens",
+   "id": "X000010516",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Beta-Jacket-W-Headwaters.jpg",
+   "is_new": false,
+   "low": 320,
+   "low_d": "2026-11-20",
+   "low_max": 320,
+   "low_max_d": "2026-11-27",
+   "max": 400,
+   "min": 400,
+   "name": "Beta Jacket Women's",
+   "price": 400,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Headwaters",
+    "Sea Salt / Arctic Silk",
+    "Stone Red"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/beta-jacket-0516",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010539": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000010539",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Sentinel-Jacket-W-Black.jpg",
+   "is_new": false,
+   "low": 525,
+   "low_d": "2026-11-20",
+   "low_max": 525,
+   "low_max_d": "2026-11-27",
+   "max": 750,
+   "min": 750,
+   "name": "Sentinel Jacket Women's",
+   "price": 750,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/sentinel-jacket-0539",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010551": {
+   "colours": [
+    "Black",
+    "Black Sapphire",
+    "Habitat"
+   ],
+   "gender": "mens",
+   "id": "X000010551",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Delta-Hoody-Black.jpg",
+   "is_new": false,
+   "low": 154,
+   "low_d": "2026-11-20",
+   "low_max": 154,
+   "low_max_d": "2026-11-27",
+   "max": 220,
+   "min": 220,
+   "name": "Delta Hoody Men's",
+   "price": 220,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Black Sapphire",
+    "Habitat"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/delta-hoody-0551",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010555": {
+   "colours": [
+    "Black",
+    "Dark Jade",
+    "Ultima"
+   ],
+   "gender": "mens",
+   "id": "X000010555",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Cerium-SV-Hoody-Black.jpg",
+   "is_new": false,
+   "low": 480,
+   "low_d": "2026-11-20",
+   "low_max": 480,
+   "low_max_d": "2026-11-27",
+   "max": 600,
+   "min": 600,
+   "name": "Cerium SV Hoody Men's",
+   "price": 600,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Dark Jade",
+    "Ultima"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/cerium-sv-hoody-0555",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010608": {
+   "colours": [
+    "Pineberry"
+   ],
+   "gender": "womens",
+   "id": "X000010608",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-Lightweight-Hoody-W-Pineberry.jpg",
+   "is_new": false,
+   "low": 208,
+   "low_d": "2026-11-20",
+   "low_max": 208,
+   "low_max_d": "2026-11-27",
+   "max": 260,
+   "min": 260,
+   "name": "Gamma Lightweight Hoody Women's",
+   "price": 260,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Pineberry"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/gamma-lightweight-hoody-0608",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010700": {
+   "colours": [
+    "Black / Violectric",
+    "Dark Jade / Aqua",
+    "Larch / Dark Jade",
+    "Sea Salt / Vitality"
+   ],
+   "gender": "mens",
+   "id": "X000010700",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Kragg-SL-Cotton-Jug-Shirt-SS-Black-Violectric.jpg",
+   "is_new": true,
+   "low": 49,
+   "low_d": "2026-11-20",
+   "low_max": 49,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Kragg SL Cotton Jug Shirt SS Men's",
+   "price": 70,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black / Violectric",
+    "Dark Jade / Aqua",
+    "Larch / Dark Jade",
+    "Sea Salt / Vitality"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kragg-sl-cotton-jug-shirt-0700",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010740": {
+   "colours": [
+    "Black",
+    "Lt Renegade",
+    "Mongoose",
+    "Sea Salt"
+   ],
+   "gender": "womens",
+   "id": "X000010740",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Emblem-Fleece-Hoody-W-Lt-Renegade.jpg",
+   "is_new": false,
+   "low": 98,
+   "low_d": "2026-11-20",
+   "low_max": 98,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Emblem Fleece Hoody Women's",
+   "price": 140,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Lt Renegade",
+    "Mongoose",
+    "Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/emblem-fleece-hoody-0740",
+   "up_since": "2026-12-02T00:22:33+00:00"
+  },
+  "X000010932": {
+   "colours": [
+    "Graphite/Black",
+    "Larch / Dk Grey"
+   ],
+   "gender": "mens",
+   "id": "X000010932",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Alpha-Jacket-Graphite-Black.jpg",
+   "is_new": false,
+   "low": 560,
+   "low_d": "2026-11-20",
+   "low_max": 560,
+   "low_max_d": "2026-11-27",
+   "max": 700,
+   "min": 700,
+   "name": "Alpha Jacket Men's",
+   "price": 700,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Graphite/Black",
+    "Larch / Dk Grey"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/alpha-jacket-0932",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010939": {
+   "colours": [
+    "Black/Graphite",
+    "Void"
+   ],
+   "gender": "mens",
+   "id": "X000010939",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Serratus-Pant-Black-Graphite.jpg",
+   "is_new": false,
+   "low": 168,
+   "low_d": "2026-11-20",
+   "low_max": 168,
+   "low_max_d": "2026-11-27",
+   "max": 240,
+   "min": 240,
+   "name": "Serratus Pant Men's",
+   "price": 240,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black/Graphite",
+    "Void"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/serratous-pant-0939",
+   "up_since": "2026-12-02T00:02:32+00:00"
+  },
+  "X000010941": {
+   "colours": [
+    "Black",
+    "Nucleus / Larch",
+    "Void / Cloud"
+   ],
+   "gender": "mens",
+   "id": "X000010941",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Serratus-Hoody-Black.jpg",
+   "is_new": false,
+   "low": 245,
+   "low_d": "2026-11-20",
+   "low_max": 245,
+   "low_max_d": "2026-11-27",
+   "max": 350,
+   "min": 350,
+   "name": "Serratus Hoody Men's",
+   "price": 350,
+   "removed": "2026-12-02",
+   "removed_at": "2026-12-02T16:32:31+00:00",
+   "seen": [
+    "Black",
+    "Nucleus / Larch",
+    "Void / Cloud"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/serratus-hoody-0941",
+   "up_since": "2026-12-02T00:02:32+00:00"
   }
  }
 }
