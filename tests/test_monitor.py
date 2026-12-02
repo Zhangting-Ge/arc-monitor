@@ -713,6 +713,35 @@ def test_rediscount_after_black_friday():
     assert body_at(t + timedelta(days=3, hours=1), n=3) == ""   # 不重复
 
 
+def test_big_outlet_drop_is_pushed():
+    """奥莱一次进一大批货（新增超过现有的六成）：先观察两次确认不是数据错误，然后照常推上新，
+    分几条推送列出来，不能当成异常静默吞掉。"""
+    import copy
+    O = "outlet.arcteryx.com"
+    cfg, sdir = _no_url_rules()
+    cfg, sdir, site, t = _baseline(cfg, sdir)
+    mens = site.plp[f"{O}|mens/"]
+    n_old = sum(len(v) for k, v in site.plp.items() if k.startswith(O + "|"))
+    tmpl = next(x for x in mens if "Men's" in x["marketingName"])
+    for i in range(int(n_old * 0.7)):
+        x = copy.deepcopy(tmpl)
+        x["id"] = f"X9{i:08d}"
+        x["slug"] = f"mens/new-batch-jacket-{i}"
+        x["marketingName"] = f"New Batch Jacket {i} Men's"
+        x["analyticsName"] = x["marketingName"]
+        mens.append(x)
+    held = _pushes_after(cfg, sdir, site, t, n=2)
+    assert not any("上新" in p.title for w, p in held), [p.title for w, p in held]
+    sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=20))
+    titles = [p.title for w, p in sent if w == "我"]
+    print(titles)
+    assert titles[0].startswith("奥莱：上新") and titles[0].endswith("（1/4）"), titles
+    assert len([x for x in titles if x.startswith("奥莱：上新")]) == 4, titles
+    last = [p for w, p in sent if w == "我" and p.title.endswith("（4/4）")][0]
+    assert "款没列出，点开看官网" in last.body and last.url.endswith("/c/new-arrivals"), last.body
+    assert not any("重新建立基线" in p.body for w, p in sent)
+
+
 def test_restock_flapping_pushed_once():
     """最后几件库存时状态来回跳（11/27 Cerium SV Vest 的情况）：3 小时内只推一次补货。"""
     cfg, sdir, site, t = _baseline()

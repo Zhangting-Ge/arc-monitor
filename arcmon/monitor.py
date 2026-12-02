@@ -69,7 +69,7 @@ def _fresh(p: dict, today: str, now: datetime) -> dict:
     return p
 
 
-def diff_catalog(site: str, prev: dict | None, cur: dict[str, dict], now: datetime):
+def diff_catalog(site: str, prev: dict | None, cur: dict[str, dict], now: datetime, force: bool = False):
     """返回 (事件列表, 备注, 新快照)。备注: baseline / anomaly / ''。
 
     - 列表里少了的商品先标记 miss=1，连续两次都不在才算下架（防止接口偶发漏数据导致误报）
@@ -84,8 +84,8 @@ def diff_catalog(site: str, prev: dict | None, cur: dict[str, dict], now: dateti
     confirmed_old = {k for k, v in old.items() if not v.get("miss")}
     added = cur.keys() - old.keys()
     gone = confirmed_old - cur.keys()
-    if len(confirmed_old) >= 20 and (len(gone) > 0.4 * len(confirmed_old)
-                                     or len(added) > 0.6 * len(confirmed_old)):
+    if not force and len(confirmed_old) >= 20 and (len(gone) > 0.4 * len(confirmed_old)
+                                                   or len(added) > 0.6 * len(confirmed_old)):
         return [], "anomaly", None
 
     removed: dict = dict(prev.get("removed") or {})
@@ -555,12 +555,18 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
                 log.warning("%s 商品变化异常大，本次忽略（第 %d 次）", site, anomaly[site])
                 catalogs[site] = prev["products"]   # 关注规则继续用旧快照，不误删
                 continue
-            # 持续异常 → 接受为新基线，关注规则在这个站重新静默初始化
-            _, _, snap = diff_catalog(site, None, cur, now)
-            for w in state.watch.values():
-                w["ready_sites"] = [s for s in w.get("ready_sites") or [] if s != site]
-            sys_msgs.append(f"⚠️ {label}商品列表变化异常大且持续，已重新建立基线（本次不推送上新/下架）")
-            evs = []
+            old_ok = {k for k, v in prev["products"].items() if not v.get("miss")}
+            if len(old_ok - cur.keys()) <= 0.1 * len(old_ok):
+                # 老商品基本都在、只是一下子多了很多：奥莱进了一大批货。持续了几次说明不是数据抖动，照常推上新
+                log.warning("%s 一次新增 %d 款，确认是真的进货", site, len(cur.keys() - old_ok))
+                evs, _, snap = diff_catalog(site, prev, cur, now, force=True)
+            else:
+                # 持续异常 → 接受为新基线，关注规则在这个站重新静默初始化
+                _, _, snap = diff_catalog(site, None, cur, now)
+                for w in state.watch.values():
+                    w["ready_sites"] = [s for s in w.get("ready_sites") or [] if s != site]
+                sys_msgs.append(f"⚠️ {label}商品列表变化异常大且持续，已重新建立基线（本次不推送上新/下架）")
+                evs = []
         anomaly.pop(site, None)
         state.catalog[site] = snap
         catalogs[site] = snap["products"]
@@ -658,7 +664,7 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
         feed = [e for e in wanted if e["type"] in ("new_product", "back_in_catalog", "price_drop", "colour_sale",
                                                    "new_colour")
                 and not (e["type"] == "price_drop" and e["site"] in my_promo_sites)]   # 折上折时降价已在活动推送里
-        hint = "，今晚汇总里看" if sub.digest else ""
+        hint = ""
         for p in feed_pushes(feed, cfg.country, cfg.language, hint, sizes=sub.feed.sizes, details=feed_details):
             bark.send(sub, p)
 

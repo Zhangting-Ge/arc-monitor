@@ -13,7 +13,8 @@ from .config import SITES, BarkTarget, Subscriber, size_matches
 log = logging.getLogger(__name__)
 
 MAX_WATCH_PUSHES = 6      # 每人每次运行最多几条单独的关注提醒，多的合并
-MAX_FEED_ITEMS = 8        # 每条全站动态推送最多列几款，多的进日报
+MAX_FEED_ITEMS = 8        # 每条全站动态推送最多列几款
+MAX_FEED_PAGES = 4        # 一次来很多（奥莱进一批货）时最多分几条推送，再多就让用户点开官网看
 BODY_LIMIT = 1800         # iOS 推送内容有大小上限，留余量
 
 
@@ -213,20 +214,23 @@ def feed_pushes(events: list[dict], country: str, language: str, more_hint: str,
         label = SITES[site]["label"]
         title = f"{label}：" + " · ".join(
             f"{_FEED_NAME[t]} {n}" for t, n in sorted(counts.items(), key=lambda kv: _FEED_ORDER[kv[0]]))
-        lines = [feed_line(e, avail_of(e), sizes, details.get((e["site"], e["slug"])))
-                 for e in evs[:MAX_FEED_ITEMS]]
-        if len(evs) > MAX_FEED_ITEMS:
-            lines.append(f"…还有 {len(evs) - MAX_FEED_ITEMS} 款{more_hint}")
         base = f"https://{SITES[site]['host']}/{country}/{language}"
         single = evs[0] if len(evs) == 1 else None
-        out.append(Push(
-            title=title,
-            body=_clip("\n".join(lines)),
-            url=f"{base}/shop/{single['slug']}" if single else
-                (f"{base}/c/new-arrivals" if counts.get("new_product") else f"{base}/"),
-            icon=single.get("img") if single else None,
-            group="始祖鸟·上新",
-        ))
+        url = (f"{base}/shop/{single['slug']}" if single else
+               f"{base}/c/new-arrivals" if counts.get("new_product") else f"{base}/")
+        shown = evs[:MAX_FEED_ITEMS * MAX_FEED_PAGES]
+        pages = [shown[i:i + MAX_FEED_ITEMS] for i in range(0, len(shown), MAX_FEED_ITEMS)]
+        for i, page in enumerate(pages):
+            lines = [feed_line(e, avail_of(e), sizes, details.get((e["site"], e["slug"]))) for e in page]
+            if i == len(pages) - 1 and len(evs) > len(shown):
+                lines.append(f"…还有 {len(evs) - len(shown)} 款没列出，点开看官网{more_hint}")
+            out.append(Push(
+                title=title + (f"（{i + 1}/{len(pages)}）" if len(pages) > 1 else ""),
+                body=_clip("\n".join(lines)),
+                url=url,
+                icon=single.get("img") if single else None,
+                group="始祖鸟·上新",
+            ))
     return out
 
 
