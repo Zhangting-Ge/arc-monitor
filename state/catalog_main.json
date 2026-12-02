@@ -478,15 +478,16 @@
    "low_d": "2026-11-20",
    "low_max": 98,
    "low_max_d": "2026-11-27",
-   "max": 98,
-   "min": 98,
+   "max": 140,
+   "min": 140,
    "name": "Essent High-Rise Utility Legging 26\" Women's",
    "price": 140,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/essent-high-rise-utility-legging-26"
+   "slug": "womens/essent-high-rise-utility-legging-26",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000007933": {
    "colours": [
@@ -1533,8 +1534,8 @@
    "low_d": "2026-11-20",
    "low_max": 280,
    "low_max_d": "2026-11-27",
-   "max": 280,
-   "min": 280,
+   "max": 400,
+   "min": 400,
    "name": "Coelle Jacket Women's",
    "price": 400,
    "seen": [
@@ -1543,7 +1544,8 @@
     "Dk Reef"
    ],
    "since": "2026-11-20",
-   "slug": "womens/coelle-jacket-9466"
+   "slug": "womens/coelle-jacket-9466",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009468": {
    "colours": [
@@ -1655,15 +1657,16 @@
    "low_d": "2026-11-20",
    "low_max": 63,
    "low_max_d": "2026-11-27",
-   "max": 63,
-   "min": 63,
+   "max": 90,
+   "min": 90,
    "name": "Lana Merino Wool Crew Shirt SS Women's",
    "price": 90,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/lana-merino-wool-crew-shirt-ss-9495"
+   "slug": "womens/lana-merino-wool-crew-shirt-ss-9495",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009497": {
    "colours": [
@@ -1725,8 +1728,8 @@
    "low_d": "2026-11-20",
    "low_max": 42,
    "low_max_d": "2026-11-27",
-   "max": 42,
-   "min": 42,
+   "max": 60,
+   "min": 60,
    "name": "Kragg SL Cotton Emblem Crew Shirt SS Women's",
    "price": 60,
    "seen": [
@@ -1735,7 +1738,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-sl-cotton-emblem-crew-shirt-ss-9502"
+   "slug": "womens/kragg-sl-cotton-emblem-crew-shirt-ss-9502",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009507": {
    "colours": [
@@ -1874,8 +1878,8 @@
    "low_d": "2026-11-20",
    "low_max": 126,
    "low_max_d": "2026-11-27",
-   "max": 126,
-   "min": 126,
+   "max": 180,
+   "min": 180,
    "name": "Kragg Cotton Pant Women's",
    "price": 180,
    "seen": [
@@ -1884,7 +1888,8 @@
     "Lt Moondrop"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-cotton-pant-9513"
+   "slug": "womens/kragg-cotton-pant-9513",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009530": {
    "colours": [
@@ -2429,15 +2434,16 @@
    "low_d": "2026-11-20",
    "low_max": 400,
    "low_max_d": "2026-11-27",
-   "max": 400,
-   "min": 400,
+   "max": 500,
+   "min": 500,
    "name": "Beta SL Jacket Women's",
    "price": 500,
    "seen": [
     "Solitude"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-sl-jacket-9674"
+   "slug": "womens/beta-sl-jacket-9674",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009714": {
    "colours": [
@@ -3041,15 +3047,16 @@
    "low_d": "2026-11-20",
    "low_max": 560,
    "low_max_d": "2026-11-27",
-   "max": 560,
-   "min": 560,
+   "max": 700,
+   "min": 700,
    "name": "Alpha Jacket Women's",
    "price": 700,
    "seen": [
     "Graphite / Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/alpha-jacket-9866"
+   "slug": "womens/alpha-jacket-9866",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009886": {
    "colours": [
@@ -3718,8 +3725,8 @@
    "low_d": "2026-11-20",
    "low_max": 150,
    "low_max_d": "2026-11-27",
-   "max": 150,
-   "min": 150,
+   "max": 250,
+   "min": 250,
    "name": "Norvan 4 Nivalis GTX Shoe Women's",
    "price": 250,
    "seen": [
@@ -3727,7 +3734,8 @@
     "Black/Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-4-nivalis-shoe-9967"
+   "slug": "womens/norvan-4-nivalis-shoe-9967",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000009970": {
    "colours": [
@@ -3918,15 +3926,16 @@
    "low_d": "2026-11-20",
    "low_max": 400,
    "low_max_d": "2026-11-27",
-   "max": 400,
-   "min": 400,
+   "max": 500,
+   "min": 500,
    "name": "Beta SL Jacket Women's",
    "price": 500,
    "seen": [
     "Solitude"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-sl-jacket-0020"
+   "slug": "womens/beta-sl-jacket-0020",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010023": {
    "colours": [
@@ -4049,8 +4058,8 @@
    "low_d": "2026-11-20",
    "low_max": 140,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 200,
+   "min": 200,
    "name": "Gamma Pant Women's",
    "price": 200,
    "seen": [
@@ -4058,7 +4067,8 @@
     "Dark Jade"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-pant-0033"
+   "slug": "womens/gamma-pant-0033",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010034": {
    "colours": [
@@ -4072,15 +4082,16 @@
    "low_d": "2026-11-20",
    "low_max": 112,
    "low_max_d": "2026-11-27",
-   "max": 112,
-   "min": 112,
+   "max": 160,
+   "min": 160,
    "name": "Gamma SL Pant Women's",
    "price": 160,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-sl-pant-0034"
+   "slug": "womens/gamma-sl-pant-0034",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010037": {
    "colours": [
@@ -4267,8 +4278,8 @@
    "low_d": "2026-11-20",
    "low_max": 49,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Rula T-Shirt SS Women's",
    "price": 70,
    "seen": [
@@ -4276,7 +4287,8 @@
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rula-t-shirt-ss-0087"
+   "slug": "womens/rula-t-shirt-ss-0087",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010088": {
    "colours": [
@@ -4292,8 +4304,8 @@
    "low_d": "2026-11-20",
    "low_max": 280,
    "low_max_d": "2026-11-27",
-   "max": 280,
-   "min": 280,
+   "max": 400,
+   "min": 400,
    "name": "Sonii MX Jacket Women's",
    "price": 400,
    "seen": [
@@ -4302,7 +4314,8 @@
     "Mongoose"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sonii-mx-jacket-0088"
+   "slug": "womens/sonii-mx-jacket-0088",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010089": {
    "colours": [
@@ -4582,8 +4595,8 @@
    "low_d": "2026-11-20",
    "low_max": 84,
    "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
+   "max": 120,
+   "min": 120,
    "name": "Emblem Fleece Jogger Women's",
    "price": 120,
    "seen": [
@@ -4592,7 +4605,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-jogger-0222"
+   "slug": "womens/emblem-fleece-jogger-0222",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010223": {
    "colours": [
@@ -4611,8 +4625,8 @@
    "low_d": "2026-11-20",
    "low_max": 49,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Kragg SL Cotton Heatmap Crew Shirt SS Women's",
    "price": 70,
    "seen": [
@@ -4624,7 +4638,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-sl-cotton-heatmap-crew-shirt-ss-0223"
+   "slug": "womens/kragg-sl-cotton-heatmap-crew-shirt-ss-0223",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010224": {
    "colours": [
@@ -4670,8 +4685,8 @@
    "low_d": "2026-11-20",
    "low_max": 49,
    "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
+   "max": 70,
+   "min": 70,
    "name": "Kragg SL Cotton Superbloom Crew Shirt SS Women's",
    "price": 70,
    "seen": [
@@ -4681,7 +4696,8 @@
     "White Light"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-sl-cotton-superbloom-crew-shirt-ss-0226"
+   "slug": "womens/kragg-sl-cotton-superbloom-crew-shirt-ss-0226",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010230": {
    "colours": [
@@ -4898,8 +4914,8 @@
    "low_d": "2026-11-20",
    "low_max": 84,
    "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
+   "max": 120,
+   "min": 120,
    "name": "Emblem Fleece Crew Women's",
    "price": 120,
    "seen": [
@@ -4909,7 +4925,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-crew-0260"
+   "slug": "womens/emblem-fleece-crew-0260",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010263": {
    "colours": [
@@ -6033,8 +6050,8 @@
    "low_d": "2026-11-20",
    "low_max": 120,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 200,
+   "min": 200,
    "name": "Norvan LD 4 GTX Shoe Women's",
    "price": 200,
    "seen": [
@@ -6046,7 +6063,8 @@
     "Fogstone/Fogstone"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-ld-4-gtx-shoe-0399"
+   "slug": "womens/norvan-ld-4-gtx-shoe-0399",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010400": {
    "colours": [
@@ -6067,8 +6085,8 @@
    "low_d": "2026-11-20",
    "low_max": 102,
    "low_max_d": "2026-11-27",
-   "max": 102,
-   "min": 102,
+   "max": 170,
+   "min": 170,
    "name": "Norvan LD 4 Shoe Women's",
    "price": 170,
    "seen": [
@@ -6082,7 +6100,8 @@
     "SL Larch/Lt Bracken"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-ld-4-shoe-0400"
+   "slug": "womens/norvan-ld-4-shoe-0400",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010449": {
    "colours": [
@@ -6792,15 +6811,16 @@
    "low_d": "2026-11-20",
    "low_max": 525,
    "low_max_d": "2026-11-27",
-   "max": 525,
-   "min": 525,
+   "max": 750,
+   "min": 750,
    "name": "Beta Insulated Jacket Women's",
    "price": 750,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-insulated-jacket-0512"
+   "slug": "womens/beta-insulated-jacket-0512",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010516": {
    "colours": [
@@ -6816,8 +6836,8 @@
    "low_d": "2026-11-20",
    "low_max": 320,
    "low_max_d": "2026-11-27",
-   "max": 320,
-   "min": 320,
+   "max": 400,
+   "min": 400,
    "name": "Beta Jacket Women's",
    "price": 400,
    "seen": [
@@ -6826,7 +6846,8 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-jacket-0516"
+   "slug": "womens/beta-jacket-0516",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010521": {
    "colours": [
@@ -6900,15 +6921,16 @@
    "low_d": "2026-11-20",
    "low_max": 525,
    "low_max_d": "2026-11-27",
-   "max": 525,
-   "min": 525,
+   "max": 750,
+   "min": 750,
    "name": "Sentinel Jacket Women's",
    "price": 750,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sentinel-jacket-0539"
+   "slug": "womens/sentinel-jacket-0539",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010546": {
    "colours": [
@@ -7136,15 +7158,16 @@
    "low_d": "2026-11-20",
    "low_max": 144,
    "low_max_d": "2026-11-27",
-   "max": 144,
-   "min": 144,
+   "max": 180,
+   "min": 180,
    "name": "Covert Cardigan Women's",
    "price": 180,
    "seen": [
     "Atmos Heather"
    ],
    "since": "2026-11-20",
-   "slug": "womens/covert-cardigan-0559"
+   "slug": "womens/covert-cardigan-0559",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010560": {
    "colours": [
@@ -7426,15 +7449,16 @@
    "low_d": "2026-11-20",
    "low_max": 208,
    "low_max_d": "2026-11-27",
-   "max": 208,
-   "min": 208,
+   "max": 260,
+   "min": 260,
    "name": "Gamma Lightweight Hoody Women's",
    "price": 260,
    "seen": [
     "Pineberry"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-lightweight-hoody-0608"
+   "slug": "womens/gamma-lightweight-hoody-0608",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010609": {
    "colours": [
@@ -8887,8 +8911,8 @@
    "low_d": "2026-11-20",
    "low_max": 98,
    "low_max_d": "2026-11-27",
-   "max": 98,
-   "min": 98,
+   "max": 140,
+   "min": 140,
    "name": "Emblem Fleece Hoody Women's",
    "price": 140,
    "seen": [
@@ -8898,7 +8922,8 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-hoody-0740"
+   "slug": "womens/emblem-fleece-hoody-0740",
+   "up_since": "2026-12-02T00:22:33+00:00"
   },
   "X000010741": {
    "colours": [
