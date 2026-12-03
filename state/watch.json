@@ -25,6 +25,26 @@
   "rule": "Atom SL Jacket（已买）",
   "sub": "我"
  },
+ "我|51a38bd134": {
+  "announced": true,
+  "items": {
+   "outlet:bird-word-toque-0065": {
+    "a": [],
+    "img": "https://images.arcteryx.com/details/1350x1710/S26-X000010065-Bird-Word-Toque-Alpine-Rose-Bliss-Front.jpg",
+    "low": [],
+    "name": "Bird Word Toque ",
+    "p": null,
+    "r": null,
+    "site": "outlet",
+    "slug": "bird-word-toque-0065"
+   }
+  },
+  "ready_sites": [
+   "outlet"
+  ],
+  "rule": "Bird Word Toque（奥莱，任何颜色）",
+  "sub": "我"
+ },
  "我|588d48a3e8": {
   "announced": true,
   "items": {
@@ -53,26 +73,6 @@
    "outlet"
   ],
   "rule": "Solano Jacket Void（已买）",
-  "sub": "我"
- },
- "我|e907ce226f": {
-  "announced": true,
-  "items": {
-   "outlet:bird-word-toque-0065": {
-    "a": [],
-    "img": "https://images.arcteryx.com/details/1350x1710/S26-X000010065-Bird-Word-Toque-Alpine-Rose-Bliss-Front.jpg",
-    "low": [],
-    "name": "Bird Word Toque ",
-    "p": null,
-    "r": null,
-    "site": "outlet",
-    "slug": "bird-word-toque-0065"
-   }
-  },
-  "ready_sites": [
-   "outlet"
-  ],
-  "rule": "Bird Word Toque 樱花粉",
   "sub": "我"
  },
  "我|ecb3a6471b": {
