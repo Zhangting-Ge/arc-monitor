@@ -188,8 +188,16 @@ def feed_line(ev: dict, avail: list[str] | None = None, sizes: list[str] | None 
     return head + ("\n    " + "｜".join(extra) if extra else "")
 
 
+def category_url(site: str, country: str, language: str, gender: str | None) -> str:
+    """推送点开去哪。不用官网的 new-arrivals 页：那是人工挑的十来款，奥莱进一大批货时根本不更新
+    （2026-12-03 进了 80 多款，新品页还是 12 款）。按性别去分类页，那里是完整列表。"""
+    base = f"https://{SITES[site]['host']}/{country}/{language}"
+    return f"{base}/c/{gender}" if gender in ("mens", "womens") else f"{base}/"
+
+
 def feed_pushes(events: list[dict], country: str, language: str, more_hint: str,
-                sizes: list[str] | None = None, details: dict | None = None) -> list[Push]:
+                sizes: list[str] | None = None, details: dict | None = None,
+                gender: str | None = None) -> list[Push]:
     """每个站合并成一条推送。sizes + details 用来标注想要的尺码哪些颜色有货，有货的排前面。"""
     details = details or {}
     sizes = sizes or []
@@ -216,14 +224,13 @@ def feed_pushes(events: list[dict], country: str, language: str, more_hint: str,
             f"{_FEED_NAME[t]} {n}" for t, n in sorted(counts.items(), key=lambda kv: _FEED_ORDER[kv[0]]))
         base = f"https://{SITES[site]['host']}/{country}/{language}"
         single = evs[0] if len(evs) == 1 else None
-        url = (f"{base}/shop/{single['slug']}" if single else
-               f"{base}/c/new-arrivals" if counts.get("new_product") else f"{base}/")
+        url = f"{base}/shop/{single['slug']}" if single else category_url(site, country, language, gender)
         shown = evs[:MAX_FEED_ITEMS * MAX_FEED_PAGES]
         pages = [shown[i:i + MAX_FEED_ITEMS] for i in range(0, len(shown), MAX_FEED_ITEMS)]
         for i, page in enumerate(pages):
             lines = [feed_line(e, avail_of(e), sizes, details.get((e["site"], e["slug"]))) for e in page]
             if i == len(pages) - 1 and len(evs) > len(shown):
-                lines.append(f"…还有 {len(evs) - len(shown)} 款没列出，点开看官网{more_hint}")
+                lines.append(f"…还有 {len(evs) - len(shown)} 款没列出，点开看完整列表{more_hint}")
             out.append(Push(
                 title=title + (f"（{i + 1}/{len(pages)}）" if len(pages) > 1 else ""),
                 body=_clip("\n".join(lines)),

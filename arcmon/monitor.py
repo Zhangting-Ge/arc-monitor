@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 
 from .config import SITES, Config, discount_pct
 from .fetch import AVAILABLE, BlockedError, FetchError, SiteClient
-from .notify import (Bark, Push, banner_push, eur, feed_pushes, initial_push, promo_push, sizes_text,
+from .notify import (Bark, Push, banner_push, category_url, eur, feed_pushes, initial_push, promo_push, sizes_text,
                      watch_pushes, zhe)
 from .state import State
 
@@ -665,7 +665,8 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
                                                    "new_colour")
                 and not (e["type"] == "price_drop" and e["site"] in my_promo_sites)]   # 折上折时降价已在活动推送里
         hint = ""
-        for p in feed_pushes(feed, cfg.country, cfg.language, hint, sizes=sub.feed.sizes, details=feed_details):
+        for p in feed_pushes(feed, cfg.country, cfg.language, hint, sizes=sub.feed.sizes, details=feed_details,
+                             gender=sub.feed.gender):
             bark.send(sub, p)
 
     state.log_events(events)
@@ -733,7 +734,7 @@ def digest(cfg: Config, state: State, bark: Bark, now: datetime | None = None) -
         bark.send(sub, Push(
             title=f"始祖鸟日报 {local:%m-%d}",
             body="\n".join(blocks)[:1800],
-            url=f"https://{SITES[site0]['host']}/{cfg.country}/{cfg.language}/c/new-arrivals",
+            url=category_url(site0, cfg.country, cfg.language, sub.feed.gender),
             group="始祖鸟·日报",
         ))
         count += 1

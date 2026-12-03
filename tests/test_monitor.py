@@ -738,7 +738,7 @@ def test_big_outlet_drop_is_pushed():
     assert titles[0].startswith("奥莱：上新") and titles[0].endswith("（1/4）"), titles
     assert len([x for x in titles if x.startswith("奥莱：上新")]) == 4, titles
     last = [p for w, p in sent if w == "我" and p.title.endswith("（4/4）")][0]
-    assert "款没列出，点开看官网" in last.body and last.url.endswith("/c/new-arrivals"), last.body
+    assert "款没列出，点开看完整列表" in last.body and last.url.endswith("outlet.arcteryx.com/de/en/c/mens"), (last.body, last.url)
     assert not any("重新建立基线" in p.body for w, p in sent)
 
 
