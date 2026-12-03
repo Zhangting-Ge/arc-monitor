@@ -265,7 +265,25 @@ def detect_promo(site: str, old: dict, cur: dict, meta: dict, now: datetime,
     t = now.isoformat(timespec="seconds")
     promos = meta.get("promo") or {}
     st = dict(promos.get(site) or {"active": False})
-    ignore = ignore or set()
+    ignore = set(ignore or ())
+    # 数据抖动：折扣价短暂消失、显示成原价，下一次又恢复（2026-12-02 奥莱 92 款一起这样跳了一次，
+    # 恢复时被当成「再打 7 折」）。记下「从折扣价跳回原价」的商品，几小时内降回原来的价格不算降价。
+    rises: dict = dict((meta.get("promo_rise") or {}).get(site) or {})
+    cutoff = (now - timedelta(hours=PROMO_WINDOW_HOURS)).isoformat(timespec="seconds")
+    rises = {k: v for k, v in rises.items() if v[1] >= cutoff}
+    for k in common:
+        o, c = old[k], cur[k]
+        if (c["min"] > o["min"] * 1.03 and c.get("price") and c["min"] >= c["price"] - 0.005
+                and o["min"] < c["price"] - 0.005):
+            rises[k] = [o["min"], t]
+        elif k in rises and c["min"] < o["min"] * 0.97 and c["min"] >= rises[k][0] - 0.005:
+            ignore.add(k)                                # 只是恢复到跳动前的价格
+            rises.pop(k)
+    if rises != ((meta.get("promo_rise") or {}).get(site) or {}):
+        if rises:
+            meta.setdefault("promo_rise", {})[site] = rises
+        else:
+            (meta.get("promo_rise") or {}).pop(site, None)
     down = {k: round(cur[k]["min"] / old[k]["min"], 3) for k in common
             if cur[k]["min"] < old[k]["min"] * 0.97 and k not in ignore}
     events: list[dict] = []
@@ -475,12 +493,14 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                         regular=cur["r"], avail=cur["a"], low=bool(cur["low"]))
             if prev is None:
                 # 规则在这个站刚建立时静默记录；之后新出现的符合商品才提醒
-                if site in ready_before and cur["a"]:
+                if site in ready_before and cur["a"] and not rule.price_only:
                     events.append({"t": t, "type": "watch_match", **base})
                 continue
             gained = sorted(set(cur["a"]) - set(prev.get("a") or []))
             if prev.get("pushed_at"):
                 cur["pushed_at"] = prev["pushed_at"]
+            if rule.price_only:
+                gained = []                              # 已经买了：补货不提醒，只看降价
             if gained:
                 # 最后几件库存时，加购/取消会让状态在有货、无货之间来回跳，几小时内只推一次
                 quiet = bool(prev.get("pushed_at")) and prev["pushed_at"] >= (

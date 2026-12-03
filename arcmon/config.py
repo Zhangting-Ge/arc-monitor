@@ -119,6 +119,7 @@ class WatchRule:
     colours: list[str] = field(default_factory=list)
     max_price: float | None = None
     min_discount: int | None = None
+    price_only: bool = False         # 已经买了的：只关心降价，不推补货/上架
     rid: str = ""
 
     def matches_listing(self, site: str, p: dict) -> bool:
@@ -246,6 +247,7 @@ def _parse_rule(raw: dict, sites: list[str], owner: str, idx: int) -> WatchRule:
         colours=[str(c) for c in _list(raw.get("colours", raw.get("colors")))],
         max_price=float(raw["max_price"]) if raw.get("max_price") is not None else None,
         min_discount=int(raw["min_discount"]) if raw.get("min_discount") else None,
+        price_only=bool(raw.get("price_only")),
     )
     if raw.get("url"):
         site, rule.slug = _slug_from_url(raw["url"])

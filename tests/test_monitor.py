@@ -742,6 +742,37 @@ def test_big_outlet_drop_is_pushed():
     assert not any("重新建立基线" in p.body for w, p in sent)
 
 
+def test_discount_glitch_is_not_a_promo():
+    """2026-12-02 真实情况：奥莱 92 款的折扣价短暂消失（列表显示原价），10–20 分钟后恢复，来回跳了几次。
+    恢复不是「折上折开始」。之后真的全场再打 8 折，仍然要识别。"""
+    cfg, sdir, site, t = _baseline()
+    O = "outlet.arcteryx.com"
+    keys = [k for k in site.plp if k.startswith(O + "|")]
+    items = {x["id"]: x for k in keys for x in site.plp[k]}
+    orig = {i: dict(x["priceRange"]) for i, x in items.items()}
+    glitchy = sorted(i for i in items if orig[i]["minDiscountPrice"] < orig[i]["regularPrice"])[: int(len(items) * 0.55)]
+
+    def set_all(f=None, full=False):
+        for k in keys:
+            for x in site.plp[k]:
+                pr, o = x["priceRange"], orig[x["id"]]
+                if full and x["id"] in glitchy:
+                    pr["minDiscountPrice"] = pr["maxDiscountPrice"] = o["regularPrice"]
+                else:
+                    pr["minDiscountPrice"] = round(o["minDiscountPrice"] * (f or 1), 2)
+                    pr["maxDiscountPrice"] = round(o["maxDiscountPrice"] * (f or 1), 2)
+
+    sent = []
+    for i, full in enumerate([True, False, True, False, False, True, False]):   # 跳几次
+        set_all(full=full)
+        sent += _pushes_after(cfg, sdir, site, t + timedelta(minutes=10 * i))
+    assert not any("折上折" in p.title for w, p in sent), [p.title for w, p in sent]
+    assert not (State(sdir).meta.get("promo") or {}).get("outlet", {}).get("active")
+    set_all(f=0.8)                                                              # 真的再打 8 折
+    sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=90))
+    assert any("奥莱折上折开始" in p.title for w, p in sent), [p.title for w, p in sent]
+
+
 def test_restock_flapping_pushed_once():
     """最后几件库存时状态来回跳（11/27 Cerium SV Vest 的情况）：3 小时内只推一次补货。"""
     cfg, sdir, site, t = _baseline()
@@ -758,6 +789,28 @@ def test_restock_flapping_pushed_once():
     site.stock_override[(M, slug, black, "M")] = "InStock"
     later = [p.title for w, p in _pushes_after(cfg, sdir, site, t + timedelta(hours=4, minutes=10)) if w == "我"]
     assert any("补货了" in x for x in later), later        # 过了 3 小时再补货，照常提醒
+
+
+def test_price_only_watch_for_bought_items():
+    """已经买了的（12-03 奥莱三件）：补货、尺码变化不推；降价（折上折）立刻推。"""
+    from arcmon.config import WatchRule
+    M = "arcteryx.com"
+    slug = "mens/gamma-mx-hoody-8485"
+    cfg, sdir = _no_url_rules()
+    me = next(s for s in cfg.subscribers if s.name == "我")
+    me.watch.append(WatchRule(name="已买", sites=["main"], slug=slug, price_only=True, rid="bought1"))
+    cfg, sdir, site, t = _baseline(cfg, sdir)
+    black = [c["label"] for c in site._product(M, slug)["colourOptions"] if c["label"] == "Black"][0]
+    site.stock_override[(M, slug, black, "M")] = "OutOfStock"
+    _pushes_after(cfg, sdir, site, t)
+    site.stock_override[(M, slug, black, "M")] = "InStock"
+    sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=10))
+    assert not any("补货" in p.title for w, p in sent), [p.title for w, p in sent]
+    hoody = site.find(M, slug)
+    hoody["priceRange"].update(minDiscountPrice=hoody["priceRange"]["regularPrice"] * 0.8,
+                               maxDiscountPrice=hoody["priceRange"]["regularPrice"] * 0.8)
+    sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=20))
+    assert any("关注商品降价" in p.title for w, p in sent if w == "我"), [p.title for w, p in sent]
 
 
 def test_config_checks():

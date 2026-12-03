@@ -31,17 +31,28 @@ subscribers:
       new_products: [outlet]          # 奥莱新上架的款（价格、几折、所有颜色、M 码哪些颜色有货）
       new_colours: [outlet, main]     # 已有款式新出的配色（附价格、几折、M 码哪些颜色有货）
       price_drops: [main]             # 正价站男款降价，包括「之前原价的颜色也开始打折」
-      promo: [main]                   # 正价站全场打折开始/结束
+      promo: [main, outlet]           # 全场打折 / 奥莱折上折 开始、结束
       gender: mens                    # 只推男款（配件、背包这类不分男女的照推）
       sizes: [M]                      # 推送里标出 M 码哪些颜色有货，M 有货的排前面
 
     # 关注清单：指定款式/颜色/尺码有货、补货、降价时单独推送（会穿透专注模式）
-    # 目前没有在盯的单品。要加的话照下面的格式写：
+    # 要加的话照下面的格式写：
     #   - name: Thorium Jacket 黑色 S
     #     url: https://arcteryx.com/de/en/shop/mens/thorium-jacket-0695
     #     colours: [Black]
     #     sizes: [S]
-    watch: []
+    # 12-03 在奥莱买的三件：只在降价（比如折上折）时推送，补货不推；日报里能看到还剩哪些尺码
+    watch:
+      - name: Solano Jacket Void（已买）
+        price_only: true
+        url: https://outlet.arcteryx.com/de/en/shop/mens/solano-jacket-0896
+        colours: [Void]
+      - name: Atom SL Jacket（已买）
+        price_only: true
+        url: https://outlet.arcteryx.com/de/en/shop/mens/atom-sl-jacket-0282
+      - name: Voronoi Wool Jacket（已买）
+        price_only: true
+        url: https://outlet.arcteryx.com/de/en/shop/mens/voronoi-wool-jacket-1088
 
   # ---------------- 朋友：去掉下面每行开头的 "# " 启用，并添加同名 Secret ----------------
   # - name: 朋友A
