@@ -61,7 +61,7 @@
    "low_max_d": "2026-11-27",
    "max": 63,
    "min": 63,
-   "miss": 1,
+   "miss": 2,
    "name": "Ionia Merino Wool Shirt SS Men's",
    "price": 90,
    "seen": [
@@ -217,7 +217,7 @@
    "low_max_d": "2026-11-27",
    "max": 24.5,
    "min": 24.5,
-   "miss": 1,
+   "miss": 2,
    "name": "Taema Crew Neck Shirt SS Women's",
    "price": 70,
    "seen": [
@@ -263,7 +263,7 @@
    "low_max_d": "2026-11-27",
    "max": 135,
    "min": 135,
-   "miss": 1,
+   "miss": 2,
    "name": "Secant Comp Short Men's",
    "price": 225,
    "seen": [
@@ -356,6 +356,7 @@
    "low_max_d": "2026-11-27",
    "max": 210,
    "min": 210,
+   "miss": 1,
    "name": "Carrier 75 Duffle",
    "price": 300,
    "seen": [
@@ -470,6 +471,7 @@
    "low_max_d": "2026-11-27",
    "max": 30,
    "min": 30,
+   "miss": 1,
    "name": "Performance Trucker Hat",
    "price": 60,
    "seen": [
@@ -539,7 +541,7 @@
    "low_max_d": "2026-11-27",
    "max": 210,
    "min": 210,
-   "miss": 1,
+   "miss": 2,
    "name": "Gamma MX Pant Women's",
    "price": 300,
    "seen": [
@@ -585,7 +587,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
-   "miss": 1,
+   "miss": 2,
    "name": "Norvan Insulated Pant Women's",
    "price": 200,
    "seen": [
@@ -609,7 +611,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
-   "miss": 1,
+   "miss": 2,
    "name": "Rho Crew Neck LS Women's",
    "price": 100,
    "seen": [
@@ -710,7 +712,7 @@
    "low_max_d": "2026-11-27",
    "max": 245,
    "min": 245,
-   "miss": 1,
+   "miss": 2,
    "name": "Gamma MX Jacket Men's",
    "price": 350,
    "seen": [
@@ -734,6 +736,7 @@
    "low_max_d": "2026-11-27",
    "max": 120,
    "min": 120,
+   "miss": 1,
    "name": "Beta Down Mitten",
    "price": 200,
    "seen": [
@@ -756,7 +759,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
-   "miss": 1,
+   "miss": 2,
    "name": "Kyanite Hoody Women's",
    "price": 200,
    "seen": [
@@ -803,7 +806,7 @@
    "low_max_d": "2026-11-27",
    "max": 210,
    "min": 210,
-   "miss": 1,
+   "miss": 2,
    "name": "Gamma MX Straight Leg Pant Women's",
    "price": 300,
    "seen": [
@@ -947,7 +950,7 @@
    "low_max_d": "2026-11-27",
    "max": 84,
    "min": 84,
-   "miss": 1,
+   "miss": 2,
    "name": "Satoro SL Merino Wool Bottom Women's",
    "price": 120,
    "seen": [
@@ -971,7 +974,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
-   "miss": 1,
+   "miss": 2,
    "name": "Satoro SL Merino Wool Crew Neck SS Women's",
    "price": 100,
    "seen": [
@@ -995,7 +998,7 @@
    "low_max_d": "2026-11-27",
    "max": 84,
    "min": 84,
-   "miss": 1,
+   "miss": 2,
    "name": "Satoro SL Merino Wool Crew Neck LS Women's",
    "price": 120,
    "seen": [
@@ -1085,7 +1088,7 @@
    "low_max_d": "2026-11-27",
    "max": 490,
    "min": 490,
-   "miss": 1,
+   "miss": 2,
    "name": "Sentinel Bib Pant Women's",
    "price": 700,
    "seen": [
@@ -1320,7 +1323,7 @@
    "low_max_d": "2026-11-27",
    "max": 60,
    "min": 60,
-   "miss": 1,
+   "miss": 2,
    "name": "Rho LT Bottom Print Men's",
    "price": 120,
    "seen": [
@@ -1366,7 +1369,7 @@
    "low_max_d": "2026-11-27",
    "max": 196,
    "min": 196,
-   "miss": 1,
+   "miss": 2,
    "name": "Atom Hoody Women's",
    "price": 280,
    "seen": [
@@ -1506,6 +1509,7 @@
    "low_max_d": "2026-11-27",
    "max": 28,
    "min": 28,
+   "miss": 1,
    "name": "Sinsolo Bucket Hat",
    "price": 80,
    "seen": [
@@ -1528,6 +1532,7 @@
    "low_max_d": "2026-11-27",
    "max": 28,
    "min": 28,
+   "miss": 1,
    "name": "Sinsola Shade Hat",
    "price": 80,
    "seen": [
@@ -1602,7 +1607,7 @@
    "low_max_d": "2026-11-27",
    "max": 154,
    "min": 154,
-   "miss": 1,
+   "miss": 2,
    "name": "Aestas Pullover Hoody Women's",
    "price": 220,
    "seen": [
@@ -1749,7 +1754,7 @@
    "low_max_d": "2026-11-27",
    "max": 168,
    "min": 168,
-   "miss": 1,
+   "miss": 2,
    "name": "Psiphon Pant Women's",
    "price": 240,
    "seen": [
@@ -1773,7 +1778,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
-   "miss": 1,
+   "miss": 2,
    "name": "Atom Vest Women's",
    "price": 200,
    "seen": [
@@ -1797,7 +1802,7 @@
    "low_max_d": "2026-11-27",
    "max": 168,
    "min": 168,
-   "miss": 1,
+   "miss": 2,
    "name": "Atom SL Jacket Women's",
    "price": 240,
    "seen": [
@@ -1821,7 +1826,7 @@
    "low_max_d": "2026-11-27",
    "max": 182,
    "min": 182,
-   "miss": 1,
+   "miss": 2,
    "name": "Atom SL Hoody Women's",
    "price": 260,
    "seen": [
@@ -1914,7 +1919,7 @@
    "low_max_d": "2026-11-27",
    "max": 112,
    "min": 112,
-   "miss": 1,
+   "miss": 2,
    "name": "Gamma SL Pant Men's",
    "price": 160,
    "seen": [
@@ -2194,7 +2199,7 @@
    "low_max_d": "2026-11-27",
    "max": 315,
    "min": 315,
-   "miss": 1,
+   "miss": 2,
    "name": "Rhoam Hybrid Jacket Women's",
    "price": 450,
    "seen": [
@@ -2265,7 +2270,7 @@
    "low_max_d": "2026-11-27",
    "max": 315,
    "min": 315,
-   "miss": 1,
+   "miss": 2,
    "name": "Rhoam Hybrid Jacket Men's",
    "price": 450,
    "seen": [
@@ -2365,7 +2370,7 @@
    "low_max_d": "2026-11-27",
    "max": 138,
    "min": 138,
-   "miss": 1,
+   "miss": 2,
    "name": "Sylan GTX Shoe Women's",
    "price": 230,
    "seen": [
@@ -2785,7 +2790,7 @@
    "low_max_d": "2026-11-27",
    "max": 375,
    "min": 375,
-   "miss": 1,
+   "miss": 2,
    "name": "Rush Bib Pant Women's",
    "price": 750,
    "seen": [
@@ -2810,7 +2815,7 @@
    "low_max_d": "2026-11-27",
    "max": 245,
    "min": 245,
-   "miss": 1,
+   "miss": 2,
    "name": "Incendia Pant Women's",
    "price": 700,
    "seen": [
@@ -2833,7 +2838,7 @@
    "low_max_d": "2026-11-27",
    "max": 700,
    "min": 700,
-   "miss": 1,
+   "miss": 2,
    "name": "Incendia One Piece Women's",
    "price": 1400,
    "seen": [
@@ -2925,7 +2930,7 @@
    "low_max_d": "2026-11-27",
    "max": 630,
    "min": 630,
-   "miss": 1,
+   "miss": 2,
    "name": "Alpha SV Jacket Men's",
    "price": 900,
    "seen": [
@@ -2993,7 +2998,7 @@
    "low_max_d": "2026-11-27",
    "max": 455,
    "min": 455,
-   "miss": 1,
+   "miss": 2,
    "name": "Beta AR Jacket Men's",
    "price": 650,
    "seen": [
@@ -3017,7 +3022,7 @@
    "low_max_d": "2026-11-27",
    "max": 72,
    "min": 72,
-   "miss": 1,
+   "miss": 2,
    "name": "Rho SV Bottom Men's",
    "price": 120,
    "seen": [
@@ -3144,6 +3149,7 @@
    "low_max_d": "2026-11-27",
    "max": 56,
    "min": 56,
+   "miss": 1,
    "name": "Venta Glove",
    "price": 80,
    "seen": [
@@ -3166,6 +3172,7 @@
    "low_max_d": "2026-11-27",
    "max": 90,
    "min": 90,
+   "miss": 1,
    "name": "Venta GTX Glove",
    "price": 150,
    "seen": [
@@ -3373,7 +3380,7 @@
    "low_max_d": "2026-11-27",
    "max": 108,
    "min": 108,
-   "miss": 1,
+   "miss": 2,
    "name": "Kopec GTX Shoe Women's",
    "price": 180,
    "seen": [
@@ -3397,7 +3404,7 @@
    "low_max_d": "2026-11-27",
    "max": 120,
    "min": 120,
-   "miss": 1,
+   "miss": 2,
    "name": "Kopec Mid GTX Boot Men's",
    "price": 200,
    "seen": [
@@ -3494,7 +3501,7 @@
    "low_max_d": "2026-11-27",
    "max": 60,
    "min": 60,
-   "miss": 1,
+   "miss": 2,
    "name": "Rho LT Bottom Men's",
    "price": 100,
    "seen": [
@@ -3812,7 +3819,7 @@
    "low_max_d": "2026-11-27",
    "max": 245,
    "min": 245,
-   "miss": 1,
+   "miss": 2,
    "name": "Cusec Shirt LS Men's",
    "price": 350,
    "seen": [
@@ -3859,7 +3866,7 @@
    "low_max_d": "2026-11-27",
    "max": 91,
    "min": 91,
-   "miss": 1,
+   "miss": 2,
    "name": "Norvan 4 Nivalis GTX Grotto Shoe Women's",
    "price": 260,
    "seen": [
@@ -3981,7 +3988,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
-   "miss": 1,
+   "miss": 2,
    "name": "Olia Pant Women's",
    "price": 200,
    "seen": [
@@ -4005,7 +4012,7 @@
    "low_max_d": "2026-11-27",
    "max": 84,
    "min": 84,
-   "miss": 1,
+   "miss": 2,
    "name": "Emblem Fleece Jogger Women's",
    "price": 120,
    "seen": [
@@ -4313,7 +4320,7 @@
    "low_max_d": "2026-11-27",
    "max": 60,
    "min": 60,
-   "miss": 1,
+   "miss": 2,
    "name": "Norvan Crew Shirt LS Women's",
    "price": 100,
    "seen": [
@@ -4451,7 +4458,7 @@
    "low_max_d": "2026-11-27",
    "max": 420,
    "min": 420,
-   "miss": 1,
+   "miss": 2,
    "name": "Therme Jacket Men's",
    "price": 600,
    "seen": [
@@ -4534,7 +4541,7 @@
    "low_max_d": "2026-11-27",
    "max": 350,
    "min": 350,
-   "miss": 1,
+   "miss": 2,
    "name": "Beta SV Pant Men's",
    "price": 500,
    "seen": [
@@ -4628,7 +4635,7 @@
    "low_max_d": "2026-11-27",
    "max": 56,
    "min": 56,
-   "miss": 1,
+   "miss": 2,
    "name": "Cormac Crew Neck Shirt LS Men's",
    "price": 80,
    "seen": [
@@ -4701,7 +4708,7 @@
    "low_max_d": "2026-11-27",
    "max": 49,
    "min": 49,
-   "miss": 1,
+   "miss": 2,
    "name": "Kragg SL Cotton Cacodaemon Shirt SS Men's",
    "price": 70,
    "seen": [
@@ -4769,7 +4776,7 @@
    "low_max_d": "2026-11-27",
    "max": 126,
    "min": 126,
-   "miss": 1,
+   "miss": 2,
    "name": "Ossa Overshirt Men's",
    "price": 180,
    "seen": [
@@ -5050,7 +5057,7 @@
    "low_max_d": "2026-11-27",
    "max": 112,
    "min": 112,
-   "miss": 1,
+   "miss": 2,
    "name": "Covert 1/2 Zip Neck Men's",
    "price": 160,
    "seen": [
@@ -5215,7 +5222,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
-   "miss": 1,
+   "miss": 2,
    "name": "Norvan LD 4 GTX Shoe Men's",
    "price": 200,
    "seen": [
@@ -5512,7 +5519,7 @@
    "low_max_d": "2026-11-27",
    "max": 320,
    "min": 320,
-   "miss": 1,
+   "miss": 2,
    "name": "Beta Jacket Women's",
    "price": 400,
    "seen": [
@@ -5535,7 +5542,7 @@
    "low_max_d": "2026-11-27",
    "max": 70,
    "min": 70,
-   "miss": 1,
+   "miss": 2,
    "name": "Rho Bottom Women's",
    "price": 100,
    "seen": [
@@ -5558,7 +5565,7 @@
    "low_max_d": "2026-11-27",
    "max": 72,
    "min": 72,
-   "miss": 1,
+   "miss": 2,
    "name": "Rho Zip Neck Women's",
    "price": 120,
    "seen": [
@@ -5778,6 +5785,7 @@
    "low_max_d": "2026-11-27",
    "max": 91,
    "min": 91,
+   "miss": 1,
    "name": "Mantis 16 Backpack",
    "price": 130,
    "seen": [
@@ -5853,6 +5861,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
+   "miss": 1,
    "name": "Granville 16 Backpack",
    "price": 200,
    "seen": [
