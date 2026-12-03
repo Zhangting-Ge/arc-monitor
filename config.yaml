@@ -47,10 +47,10 @@ subscribers:
     #     colours: [Black]
     #     sizes: [S]
     watch:
-      # 樱花粉冷帽：12-03 上奥莱后很快卖完，有人退货补回来时推送
-      - name: Bird Word Toque 樱花粉
-        url: https://outlet.arcteryx.com/de/en/shop/bird-word-toque-0065
-        colours: [Alpine Rose / Bliss]
+      # Bird Word Toque 很抢手：奥莱上任何颜色（包括以后新上的货号）、补货、降价都推送
+      - name: Bird Word Toque（奥莱，任何颜色）
+        site: outlet
+        keywords: [Bird Word Toque]
       # 12-03 在奥莱买的三件（可能退掉、等折上折再买）：只在降价时推送，补货不推；日报里能看到还剩哪些尺码
       - name: Solano Jacket Void（已买）
         price_only: true
