@@ -46,31 +46,6 @@
    "since": "2026-11-20",
    "slug": "womens/soria-tank"
   },
-  "X000006816": {
-   "colours": [
-    "Mantis",
-    "Void"
-   ],
-   "gender": "mens",
-   "id": "X000006816",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Ionia-Merino-Wool-Shirt-SS-Void.jpg",
-   "is_new": false,
-   "low": 50.4,
-   "low_d": "2026-11-24",
-   "low_max": 50.4,
-   "low_max_d": "2026-11-27",
-   "max": 63,
-   "min": 63,
-   "miss": 2,
-   "name": "Ionia Merino Wool Shirt SS Men's",
-   "price": 90,
-   "seen": [
-    "Mantis",
-    "Void"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/ionia-merino-wool-shirt-ss"
-  },
   "X000006860": {
    "colours": [
     "Black"
@@ -203,29 +178,6 @@
    "since": "2026-12-03",
    "slug": "womens/taema-hoody"
   },
-  "X000007309": {
-   "colours": [
-    "Black Heather"
-   ],
-   "gender": "womens",
-   "id": "X000007309",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Taema-Crew-Neck-Shirt-SS-W-Black-Heather.jpg",
-   "is_new": false,
-   "low": 19.6,
-   "low_d": "2026-11-24",
-   "low_max": 19.6,
-   "low_max_d": "2026-11-27",
-   "max": 24.5,
-   "min": 24.5,
-   "miss": 2,
-   "name": "Taema Crew Neck Shirt SS Women's",
-   "price": 70,
-   "seen": [
-    "Black Heather"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/taema-crew-neck-shirt-ss-7309"
-  },
   "X000007326": {
    "colours": [
     "Black"
@@ -248,29 +200,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/rho-hoody"
-  },
-  "X000007353": {
-   "colours": [
-    "Passport"
-   ],
-   "gender": "mens",
-   "id": "X000007353",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Secant-Comp-Short-Passport.jpg",
-   "is_new": false,
-   "low": 108,
-   "low_d": "2026-11-23",
-   "low_max": 108,
-   "low_max_d": "2026-11-27",
-   "max": 135,
-   "min": 135,
-   "miss": 2,
-   "name": "Secant Comp Short Men's",
-   "price": 225,
-   "seen": [
-    "Passport"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/secant-comp-short"
   },
   "X000007420": {
    "colours": [
@@ -356,7 +285,7 @@
    "low_max_d": "2026-11-27",
    "max": 210,
    "min": 210,
-   "miss": 1,
+   "miss": 2,
    "name": "Carrier 75 Duffle",
    "price": 300,
    "seen": [
@@ -471,7 +400,7 @@
    "low_max_d": "2026-11-27",
    "max": 30,
    "min": 30,
-   "miss": 1,
+   "miss": 2,
    "name": "Performance Trucker Hat",
    "price": 60,
    "seen": [
@@ -527,29 +456,6 @@
    "since": "2026-11-20",
    "slug": "womens/essent-high-rise-utility-legging-26"
   },
-  "X000008467": {
-   "colours": [
-    "Tatsu"
-   ],
-   "gender": "womens",
-   "id": "X000008467",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Gamma-MX-Pant-W-Tatsu.jpg",
-   "is_new": false,
-   "low": 168,
-   "low_d": "2026-11-23",
-   "low_max": 168,
-   "low_max_d": "2026-11-27",
-   "max": 210,
-   "min": 210,
-   "miss": 2,
-   "name": "Gamma MX Pant Women's",
-   "price": 300,
-   "seen": [
-    "Tatsu"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/gamma-mx-pant-8467"
-  },
   "X000008468": {
    "colours": [
     "Blaze"
@@ -571,54 +477,6 @@
    ],
    "since": "2026-12-03",
    "slug": "womens/kragg-cotton-little-bird-crew-neck-shirt-ss-8468"
-  },
-  "X000008471": {
-   "colours": [
-    "Black",
-    "Mars"
-   ],
-   "gender": "womens",
-   "id": "X000008471",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-Insulated-Pant-W-Black.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-23",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Norvan Insulated Pant Women's",
-   "price": 200,
-   "seen": [
-    "Black",
-    "Mars"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/norvan-insulated-pant-8471"
-  },
-  "X000008472": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000008472",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-Crew-Neck-LS-W-Black.jpg",
-   "is_new": false,
-   "low": 56,
-   "low_d": "2026-11-23",
-   "low_max": 56,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Rho Crew Neck LS Women's",
-   "price": 100,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/rho-crew-neck-ls-8472"
   },
   "X000008473": {
    "colours": [
@@ -697,31 +555,6 @@
    "since": "2026-11-20",
    "slug": "mens/gamma-mx-hoody-8485"
   },
-  "X000008486": {
-   "colours": [
-    "Dk Stratus",
-    "Spotlight"
-   ],
-   "gender": "mens",
-   "id": "X000008486",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-MX-Jacket-Dk-Stratus.jpg",
-   "is_new": false,
-   "low": 196,
-   "low_d": "2026-11-23",
-   "low_max": 196,
-   "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
-   "miss": 2,
-   "name": "Gamma MX Jacket Men's",
-   "price": 350,
-   "seen": [
-    "Dk Stratus",
-    "Spotlight"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/gamma-mx-jacket-8486"
-  },
   "X000008513": {
    "colours": [
     "Black"
@@ -736,7 +569,7 @@
    "low_max_d": "2026-11-27",
    "max": 120,
    "min": 120,
-   "miss": 1,
+   "miss": 2,
    "name": "Beta Down Mitten",
    "price": 200,
    "seen": [
@@ -744,29 +577,6 @@
    ],
    "since": "2026-11-20",
    "slug": "beta-down-mitten-8513"
-  },
-  "X000008535": {
-   "colours": [
-    "Pineberry"
-   ],
-   "gender": "womens",
-   "id": "X000008535",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Kyanite-Hoody-W-Pineberry.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-24",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Kyanite Hoody Women's",
-   "price": 200,
-   "seen": [
-    "Pineberry"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/kyanite-hoody-8535"
   },
   "X000008896": {
    "colours": [
@@ -791,29 +601,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/sentinel-pant-8896"
-  },
-  "X000008907": {
-   "colours": [
-    "Tatsu"
-   ],
-   "gender": "womens",
-   "id": "X000008907",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Gamma-MX-Straight-Leg-Pant-W-Tatsu.jpg",
-   "is_new": false,
-   "low": 168,
-   "low_d": "2026-11-24",
-   "low_max": 168,
-   "low_max_d": "2026-11-27",
-   "max": 210,
-   "min": 210,
-   "miss": 2,
-   "name": "Gamma MX Straight Leg Pant Women's",
-   "price": 300,
-   "seen": [
-    "Tatsu"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/gamma-mx-straight-leg-pant-8907"
   },
   "X000008924": {
    "colours": [
@@ -936,77 +723,6 @@
    "since": "2026-11-20",
    "slug": "womens/vertex-alpine-shoe"
   },
-  "X000009043": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000009043",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Satoro-SL-Merino-Wool-Bottom-W-Black.jpg",
-   "is_new": false,
-   "low": 67.2,
-   "low_d": "2026-11-23",
-   "low_max": 67.2,
-   "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
-   "miss": 2,
-   "name": "Satoro SL Merino Wool Bottom Women's",
-   "price": 120,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/satoro-sl-merino-wool-bottom-9043"
-  },
-  "X000009045": {
-   "colours": [
-    "Black",
-    "Dk Aster"
-   ],
-   "gender": "womens",
-   "id": "X000009045",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Satoro-SL-Merino-Wool-Crew-Neck-SS-W-Black.jpg",
-   "is_new": false,
-   "low": 56,
-   "low_d": "2026-11-23",
-   "low_max": 56,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Satoro SL Merino Wool Crew Neck SS Women's",
-   "price": 100,
-   "seen": [
-    "Black",
-    "Dk Aster"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/satoro-sl-merino-wool-crew-neck-ss-9045"
-  },
-  "X000009046": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000009046",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Satoro-SL-Merino-Wool-Crew-Neck-LS-W-Black.jpg",
-   "is_new": false,
-   "low": 67.2,
-   "low_d": "2026-11-23",
-   "low_max": 67.2,
-   "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
-   "miss": 2,
-   "name": "Satoro SL Merino Wool Crew Neck LS Women's",
-   "price": 120,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/satoro-sl-merino-wool-crew-neck-ls-9046"
-  },
   "X000009053": {
    "colours": [
     "Black/Multi"
@@ -1073,29 +789,6 @@
    ],
    "since": "2026-12-03",
    "slug": "womens/liatris-long-coat-9097"
-  },
-  "X000009106": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000009106",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Sentinel-Bib-Pant-W-Black.jpg",
-   "is_new": false,
-   "low": 392,
-   "low_d": "2026-11-23",
-   "low_max": 392,
-   "low_max_d": "2026-11-27",
-   "max": 490,
-   "min": 490,
-   "miss": 2,
-   "name": "Sentinel Bib Pant Women's",
-   "price": 700,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/sentinel-bib-pant-9106"
   },
   "X000009110": {
    "colours": [
@@ -1309,29 +1002,6 @@
    "since": "2026-12-03",
    "slug": "womens/clarkia-cotton-wide-leg-pant-9318"
   },
-  "X000009320": {
-   "colours": [
-    "Carob Grottoflage"
-   ],
-   "gender": "mens",
-   "id": "X000009320",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-LT-Bottom-Print-Carob-Grottoflage.jpg",
-   "is_new": false,
-   "low": 48,
-   "low_d": "2026-11-23",
-   "low_max": 48,
-   "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
-   "miss": 2,
-   "name": "Rho LT Bottom Print Men's",
-   "price": 120,
-   "seen": [
-    "Carob Grottoflage"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/rho-lt-bottom-print-9320"
-  },
   "X000009321": {
    "colours": [
     "Dynasty"
@@ -1354,29 +1024,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/satoro-merino-wool-bottom-9321"
-  },
-  "X000009452": {
-   "colours": [
-    "Dk Stratus / Blk Sapphire"
-   ],
-   "gender": "womens",
-   "id": "X000009452",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-Hoody-W-Dk-Stratus-Blk-Sapphire.jpg",
-   "is_new": false,
-   "low": 156.8,
-   "low_d": "2026-11-23",
-   "low_max": 156.8,
-   "low_max_d": "2026-11-27",
-   "max": 196,
-   "min": 196,
-   "miss": 2,
-   "name": "Atom Hoody Women's",
-   "price": 280,
-   "seen": [
-    "Dk Stratus / Blk Sapphire"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/atom-hoody-9452"
   },
   "X000009463": {
    "colours": [
@@ -1509,7 +1156,7 @@
    "low_max_d": "2026-11-27",
    "max": 28,
    "min": 28,
-   "miss": 1,
+   "miss": 2,
    "name": "Sinsolo Bucket Hat",
    "price": 80,
    "seen": [
@@ -1532,7 +1179,7 @@
    "low_max_d": "2026-11-27",
    "max": 28,
    "min": 28,
-   "miss": 1,
+   "miss": 2,
    "name": "Sinsola Shade Hat",
    "price": 80,
    "seen": [
@@ -1591,31 +1238,6 @@
    ],
    "since": "2026-11-20",
    "slug": "aerios-5-panel-cap-9489"
-  },
-  "X000009492": {
-   "colours": [
-    "Black",
-    "Rune"
-   ],
-   "gender": "womens",
-   "id": "X000009492",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Aestas-Pullover-Hoody-W-Black.jpg",
-   "is_new": false,
-   "low": 123.2,
-   "low_d": "2026-11-24",
-   "low_max": 123.2,
-   "low_max_d": "2026-11-27",
-   "max": 154,
-   "min": 154,
-   "miss": 2,
-   "name": "Aestas Pullover Hoody Women's",
-   "price": 220,
-   "seen": [
-    "Black",
-    "Rune"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/aestas-pullover-hoody-9492"
   },
   "X000009493": {
    "colours": [
@@ -1739,102 +1361,6 @@
    "since": "2026-12-03",
    "slug": "womens/kragg-sl-cotton-emblem-crew-shirt-ss-9502"
   },
-  "X000009505": {
-   "colours": [
-    "Black / Graphite",
-    "Mallow / Velocity"
-   ],
-   "gender": "womens",
-   "id": "X000009505",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Psiphon-Pant-W-Black-Graphite.jpg",
-   "is_new": false,
-   "low": 134.4,
-   "low_d": "2026-11-23",
-   "low_max": 134.4,
-   "low_max_d": "2026-11-27",
-   "max": 168,
-   "min": 168,
-   "miss": 2,
-   "name": "Psiphon Pant Women's",
-   "price": 240,
-   "seen": [
-    "Black / Graphite",
-    "Mallow / Velocity"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/psiphon-pant-9505"
-  },
-  "X000009507": {
-   "colours": [
-    "Dk Stratus / Blk Sapphire"
-   ],
-   "gender": "womens",
-   "id": "X000009507",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-Vest-W-Dk-Stratus-Blk-Sapphire.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-23",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Atom Vest Women's",
-   "price": 200,
-   "seen": [
-    "Dk Stratus / Blk Sapphire"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/atom-vest-9507"
-  },
-  "X000009510": {
-   "colours": [
-    "Alpine Rose",
-    "Arctic Silk"
-   ],
-   "gender": "womens",
-   "id": "X000009510",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-SL-Jacket-W-Arctic-Silk.jpg",
-   "is_new": false,
-   "low": 134.4,
-   "low_d": "2026-11-23",
-   "low_max": 134.4,
-   "low_max_d": "2026-11-27",
-   "max": 168,
-   "min": 168,
-   "miss": 2,
-   "name": "Atom SL Jacket Women's",
-   "price": 240,
-   "seen": [
-    "Alpine Rose",
-    "Arctic Silk"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/atom-sl-jacket-9510"
-  },
-  "X000009511": {
-   "colours": [
-    "Alpine Blue"
-   ],
-   "gender": "womens",
-   "id": "X000009511",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-SL-Hoody-W-Alpine-Blue.jpg",
-   "is_new": false,
-   "low": 145.6,
-   "low_d": "2026-11-23",
-   "low_max": 145.6,
-   "low_max_d": "2026-11-27",
-   "max": 182,
-   "min": 182,
-   "miss": 2,
-   "name": "Atom SL Hoody Women's",
-   "price": 260,
-   "seen": [
-    "Alpine Blue"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/atom-sl-hoody-9511"
-  },
   "X000009513": {
    "colours": [
     "Black",
@@ -1904,29 +1430,6 @@
    ],
    "since": "2026-12-03",
    "slug": "womens/kragg-cotton-short-9-9519"
-  },
-  "X000009525": {
-   "colours": [
-    "Forage"
-   ],
-   "gender": "mens",
-   "id": "X000009525",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-SL-Pant-Forage.jpg",
-   "is_new": false,
-   "low": 89.6,
-   "low_d": "2026-11-24",
-   "low_max": 89.6,
-   "low_max_d": "2026-11-27",
-   "max": 112,
-   "min": 112,
-   "miss": 2,
-   "name": "Gamma SL Pant Men's",
-   "price": 160,
-   "seen": [
-    "Forage"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/gamma-sl-pant-9525"
   },
   "X000009527": {
    "colours": [
@@ -2185,29 +1688,6 @@
    "since": "2026-12-03",
    "slug": "mens/atom-sl-hoody-9560"
   },
-  "X000009562": {
-   "colours": [
-    "Forage"
-   ],
-   "gender": "womens",
-   "id": "X000009562",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Rhoam-Hybrid-Jacket-W-Forage.jpg",
-   "is_new": true,
-   "low": 252,
-   "low_d": "2026-11-23",
-   "low_max": 252,
-   "low_max_d": "2026-11-27",
-   "max": 315,
-   "min": 315,
-   "miss": 2,
-   "name": "Rhoam Hybrid Jacket Women's",
-   "price": 450,
-   "seen": [
-    "Forage"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/rhoam-hybrid-jacket-9562"
-  },
   "X000009568": {
    "colours": [
     "Olive Moss"
@@ -2255,29 +1735,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/serratus-hoody-9570"
-  },
-  "X000009572": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "mens",
-   "id": "X000009572",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Rhoam-Hybrid-Jacket-Black.jpg",
-   "is_new": true,
-   "low": 252,
-   "low_d": "2026-11-23",
-   "low_max": 252,
-   "low_max_d": "2026-11-27",
-   "max": 315,
-   "min": 315,
-   "miss": 2,
-   "name": "Rhoam Hybrid Jacket Men's",
-   "price": 450,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/rhoam-hybrid-jacket-9572"
   },
   "X000009601": {
    "colours": [
@@ -2354,31 +1811,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/vertex-alpine-gtx-shoe-9603"
-  },
-  "X000009605": {
-   "colours": [
-    "Black / Black",
-    "Lt Forage/Forage"
-   ],
-   "gender": "womens",
-   "id": "X000009605",
-   "img": "https://images.arcteryx.com/F24/1350x1710/Sylan-GTX-Shoe-W-Black-Black.jpg",
-   "is_new": false,
-   "low": 110.4,
-   "low_d": "2026-11-23",
-   "low_max": 110.4,
-   "low_max_d": "2026-11-27",
-   "max": 138,
-   "min": 138,
-   "miss": 2,
-   "name": "Sylan GTX Shoe Women's",
-   "price": 230,
-   "seen": [
-    "Black / Black",
-    "Lt Forage/Forage"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/sylan-gtx-shoe-9605"
   },
   "X000009613": {
    "colours": [
@@ -2774,79 +2206,6 @@
    "since": "2026-12-03",
    "slug": "womens/rush-jacket-9856"
   },
-  "X000009857": {
-   "colours": [
-    "Aster / Black",
-    "Copper Sky / Blaze",
-    "Olive Moss"
-   ],
-   "gender": "womens",
-   "id": "X000009857",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rush-Bib-Pant-W-Aster-Black.jpg",
-   "is_new": false,
-   "low": 300,
-   "low_d": "2026-11-23",
-   "low_max": 300,
-   "low_max_d": "2026-11-27",
-   "max": 375,
-   "min": 375,
-   "miss": 2,
-   "name": "Rush Bib Pant Women's",
-   "price": 750,
-   "seen": [
-    "Aster / Black",
-    "Copper Sky / Blaze",
-    "Olive Moss"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/rush-bib-pant-9857"
-  },
-  "X000009860": {
-   "colours": [
-    "Aster / Black"
-   ],
-   "gender": "womens",
-   "id": "X000009860",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Incendia-Pant-W-Aster-Black.jpg",
-   "is_new": false,
-   "low": 196,
-   "low_d": "2026-11-23",
-   "low_max": 196,
-   "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
-   "miss": 2,
-   "name": "Incendia Pant Women's",
-   "price": 700,
-   "seen": [
-    "Aster / Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/incendia-pant-9860"
-  },
-  "X000009861": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000009861",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Incendia-One-Piece-W-Black.jpg",
-   "is_new": false,
-   "low": 560,
-   "low_d": "2026-11-24",
-   "low_max": 560,
-   "low_max_d": "2026-11-27",
-   "max": 700,
-   "min": 700,
-   "miss": 2,
-   "name": "Incendia One Piece Women's",
-   "price": 1400,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/incendia-one-piece-9861"
-  },
   "X000009862": {
    "colours": [
     "Solitude / Arctic Silk"
@@ -2916,29 +2275,6 @@
    "since": "2026-11-20",
    "slug": "mens/alpha-jacket-9898"
   },
-  "X000009899": {
-   "colours": [
-    "Sea Salt / Black"
-   ],
-   "gender": "mens",
-   "id": "X000009899",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Alpha-SV-Jacket-Sea-Salt-Black.jpg",
-   "is_new": false,
-   "low": 504,
-   "low_d": "2026-11-24",
-   "low_max": 504,
-   "low_max_d": "2026-11-27",
-   "max": 630,
-   "min": 630,
-   "miss": 2,
-   "name": "Alpha SV Jacket Men's",
-   "price": 900,
-   "seen": [
-    "Sea Salt / Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/alpha-sv-jacket-9899"
-  },
   "X000009900": {
    "colours": [
     "Dynasty"
@@ -2982,54 +2318,6 @@
    ],
    "since": "2026-12-03",
    "slug": "mens/gamma-hoody-9905"
-  },
-  "X000009906": {
-   "colours": [
-    "Fluidity / Vitality",
-    "Mantis / Tatsu"
-   ],
-   "gender": "mens",
-   "id": "X000009906",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Beta-AR-Jacket-Fluidity-Vitality.jpg",
-   "is_new": false,
-   "low": 364,
-   "low_d": "2026-11-23",
-   "low_max": 364,
-   "low_max_d": "2026-11-27",
-   "max": 455,
-   "min": 455,
-   "miss": 2,
-   "name": "Beta AR Jacket Men's",
-   "price": 650,
-   "seen": [
-    "Fluidity / Vitality",
-    "Mantis / Tatsu"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/beta-ar-jacket-9906"
-  },
-  "X000009923": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "mens",
-   "id": "X000009923",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-SV-Bottom-Black.jpg",
-   "is_new": false,
-   "low": 57.6,
-   "low_d": "2026-11-23",
-   "low_max": 57.6,
-   "low_max_d": "2026-11-27",
-   "max": 72,
-   "min": 72,
-   "miss": 2,
-   "name": "Rho SV Bottom Men's",
-   "price": 120,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/rho-sv-bottom-9923"
   },
   "X000009926": {
    "colours": [
@@ -3149,7 +2437,7 @@
    "low_max_d": "2026-11-27",
    "max": 56,
    "min": 56,
-   "miss": 1,
+   "miss": 2,
    "name": "Venta Glove",
    "price": 80,
    "seen": [
@@ -3172,7 +2460,7 @@
    "low_max_d": "2026-11-27",
    "max": 90,
    "min": 90,
-   "miss": 1,
+   "miss": 2,
    "name": "Venta GTX Glove",
    "price": 150,
    "seen": [
@@ -3365,54 +2653,6 @@
    "since": "2026-12-03",
    "slug": "womens/beta-sl-jacket-0020"
   },
-  "X000010028": {
-   "colours": [
-    "Bliss/Dk Arctic Silk",
-    "Moondrop Grey/Moondrop DK"
-   ],
-   "gender": "womens",
-   "id": "X000010028",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Kopec-GTX-Shoe-W-Bliss-Dk-Arctic-Silk.jpg",
-   "is_new": false,
-   "low": 86.4,
-   "low_d": "2026-11-23",
-   "low_max": 86.4,
-   "low_max_d": "2026-11-27",
-   "max": 108,
-   "min": 108,
-   "miss": 2,
-   "name": "Kopec GTX Shoe Women's",
-   "price": 180,
-   "seen": [
-    "Bliss/Dk Arctic Silk",
-    "Moondrop Grey/Moondrop DK"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/kopec-gtx-shoe-0028"
-  },
-  "X000010029": {
-   "colours": [
-    "Canvas/Forage"
-   ],
-   "gender": "mens",
-   "id": "X000010029",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Kopec-Mid-GTX-Boot-Canvas-Forage.jpg",
-   "is_new": false,
-   "low": 96,
-   "low_d": "2026-11-24",
-   "low_max": 96,
-   "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
-   "miss": 2,
-   "name": "Kopec Mid GTX Boot Men's",
-   "price": 200,
-   "seen": [
-    "Canvas/Forage"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kopec-mid-gtx-boot-0029"
-  },
   "X000010031": {
    "colours": [
     "Alpine Blue Grey/Lt Forage",
@@ -3485,31 +2725,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/gamma-sl-pant-0034"
-  },
-  "X000010037": {
-   "colours": [
-    "Forage/Tatsu",
-    "Mars"
-   ],
-   "gender": "mens",
-   "id": "X000010037",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-LT-Bottom-Mars.jpg",
-   "is_new": false,
-   "low": 48,
-   "low_d": "2026-11-24",
-   "low_max": 48,
-   "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
-   "miss": 2,
-   "name": "Rho LT Bottom Men's",
-   "price": 100,
-   "seen": [
-    "Forage/Tatsu",
-    "Mars"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/rho-lt-bottom-0037"
   },
   "X000010040": {
    "colours": [
@@ -3805,29 +3020,6 @@
    "since": "2026-11-20",
    "slug": "mens/sylan-2-shoe-0155"
   },
-  "X000010156": {
-   "colours": [
-    "Celestia"
-   ],
-   "gender": "mens",
-   "id": "X000010156",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Cusec-Shirt-LS-Celestia.jpg",
-   "is_new": false,
-   "low": 196,
-   "low_d": "2026-11-24",
-   "low_max": 196,
-   "low_max_d": "2026-11-27",
-   "max": 245,
-   "min": 245,
-   "miss": 2,
-   "name": "Cusec Shirt LS Men's",
-   "price": 350,
-   "seen": [
-    "Celestia"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/cusec-shirt-ls-0156"
-  },
   "X000010171": {
    "colours": [
     "Black",
@@ -3851,29 +3043,6 @@
    ],
    "since": "2026-12-03",
    "slug": "womens/diantric-sl-dress-0171"
-  },
-  "X000010174": {
-   "colours": [
-    "Dk Solitude/Dk Solitude"
-   ],
-   "gender": "womens",
-   "id": "X000010174",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-4-Nivalis-Grotto-Shoe-W-Dk-Solitude-Dk-Solitude.jpg",
-   "is_new": false,
-   "low": 72.8,
-   "low_d": "2026-11-23",
-   "low_max": 72.8,
-   "low_max_d": "2026-11-27",
-   "max": 91,
-   "min": 91,
-   "miss": 2,
-   "name": "Norvan 4 Nivalis GTX Grotto Shoe Women's",
-   "price": 260,
-   "seen": [
-    "Dk Solitude/Dk Solitude"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/norvan-4-nivalis-grotto-shoe-0174"
   },
   "X000010181": {
    "colours": [
@@ -3972,54 +3141,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/sinsola-short-5-0219"
-  },
-  "X000010220": {
-   "colours": [
-    "Rune",
-    "Tatsu"
-   ],
-   "gender": "womens",
-   "id": "X000010220",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Olia-Pant-W-Tatsu.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-23",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Olia Pant Women's",
-   "price": 200,
-   "seen": [
-    "Rune",
-    "Tatsu"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/olia-pant-0220"
-  },
-  "X000010222": {
-   "colours": [
-    "Habitat"
-   ],
-   "gender": "womens",
-   "id": "X000010222",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Emblem-Fleece-Jogger-W-Habitat.jpg",
-   "is_new": false,
-   "low": 67.2,
-   "low_d": "2026-11-24",
-   "low_max": 67.2,
-   "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
-   "miss": 2,
-   "name": "Emblem Fleece Jogger Women's",
-   "price": 120,
-   "seen": [
-    "Habitat"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-jogger-0222"
   },
   "X000010223": {
    "colours": [
@@ -4306,29 +3427,6 @@
    "since": "2026-11-20",
    "slug": "womens/olia-shirt-ss-0253"
   },
-  "X000010259": {
-   "colours": [
-    "Dynasty"
-   ],
-   "gender": "womens",
-   "id": "X000010259",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-Crew-Shirt-LS-W-Dynasty.jpg",
-   "is_new": false,
-   "low": 48,
-   "low_d": "2026-11-23",
-   "low_max": 48,
-   "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
-   "miss": 2,
-   "name": "Norvan Crew Shirt LS Women's",
-   "price": 100,
-   "seen": [
-    "Dynasty"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/norvan-crew-shirt-ls-0259"
-  },
   "X000010260": {
    "colours": [
     "Black",
@@ -4444,29 +3542,6 @@
    "since": "2026-11-20",
    "slug": "womens/squamish-hoody-0268"
   },
-  "X000010274": {
-   "colours": [
-    "Fluidity"
-   ],
-   "gender": "mens",
-   "id": "X000010274",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Therme-Jacket-Fluidity.jpg",
-   "is_new": false,
-   "low": 336,
-   "low_d": "2026-11-23",
-   "low_max": 336,
-   "low_max_d": "2026-11-27",
-   "max": 420,
-   "min": 420,
-   "miss": 2,
-   "name": "Therme Jacket Men's",
-   "price": 600,
-   "seen": [
-    "Fluidity"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/therme-jacket-0274"
-  },
   "X000010275": {
    "colours": [
     "Alpine Blue",
@@ -4526,29 +3601,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/squamish-hoody-0276"
-  },
-  "X000010280": {
-   "colours": [
-    "Dk Stratus"
-   ],
-   "gender": "mens",
-   "id": "X000010280",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Beta-SV-Pant-Dk-Stratus.jpg",
-   "is_new": false,
-   "low": 280,
-   "low_d": "2026-11-23",
-   "low_max": 280,
-   "low_max_d": "2026-11-27",
-   "max": 350,
-   "min": 350,
-   "miss": 2,
-   "name": "Beta SV Pant Men's",
-   "price": 500,
-   "seen": [
-    "Dk Stratus"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/beta-sv-pant-0280"
   },
   "X000010282": {
    "colours": [
@@ -4620,31 +3672,6 @@
    "since": "2026-12-03",
    "slug": "mens/ossa-stowhood-jacket-0285"
   },
-  "X000010291": {
-   "colours": [
-    "Habitat",
-    "Mantis"
-   ],
-   "gender": "mens",
-   "id": "X000010291",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Cormac-Crew-Neck-Shirt-LS-Habitat.jpg",
-   "is_new": false,
-   "low": 44.8,
-   "low_d": "2026-11-24",
-   "low_max": 44.8,
-   "low_max_d": "2026-11-27",
-   "max": 56,
-   "min": 56,
-   "miss": 2,
-   "name": "Cormac Crew Neck Shirt LS Men's",
-   "price": 80,
-   "seen": [
-    "Habitat",
-    "Mantis"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/cormac-crew-neck-shirt-ls-0291"
-  },
   "X000010292": {
    "colours": [
     "Alpine Blue"
@@ -4693,31 +3720,6 @@
    "since": "2026-11-20",
    "slug": "mens/cormac-logo-shirt-ss-0293"
   },
-  "X000010296": {
-   "colours": [
-    "Habitat / Sea Salt",
-    "White Light / Sea Salt"
-   ],
-   "gender": "mens",
-   "id": "X000010296",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-SL-Cotton-Cacodaemon-Shirt-SS-Habitat-Sea-Salt.jpg",
-   "is_new": false,
-   "low": 39.2,
-   "low_d": "2026-11-24",
-   "low_max": 39.2,
-   "low_max_d": "2026-11-27",
-   "max": 49,
-   "min": 49,
-   "miss": 2,
-   "name": "Kragg SL Cotton Cacodaemon Shirt SS Men's",
-   "price": 70,
-   "seen": [
-    "Habitat / Sea Salt",
-    "White Light / Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/kragg-sl-cotton-cacodaemon-shirt-ss-0296"
-  },
   "X000010297": {
    "colours": [
     "Mantis / Black"
@@ -4761,29 +3763,6 @@
    ],
    "since": "2026-12-03",
    "slug": "mens/konseal-pant-0299"
-  },
-  "X000010306": {
-   "colours": [
-    "Sea Salt"
-   ],
-   "gender": "mens",
-   "id": "X000010306",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Ossa-Overshirt-Sea-Salt.jpg",
-   "is_new": false,
-   "low": 100.8,
-   "low_d": "2026-11-23",
-   "low_max": 100.8,
-   "low_max_d": "2026-11-27",
-   "max": 126,
-   "min": 126,
-   "miss": 2,
-   "name": "Ossa Overshirt Men's",
-   "price": 180,
-   "seen": [
-    "Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/ossa-overshirt-0306"
   },
   "X000010311": {
    "colours": [
@@ -5043,29 +4022,6 @@
    "since": "2026-12-03",
    "slug": "heliad-crossbody-bag-0359"
   },
-  "X000010360": {
-   "colours": [
-    "Black Heather II"
-   ],
-   "gender": "mens",
-   "id": "X000010360",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Covert-1-2-Zip-Neck-Black-Heather-II.jpg",
-   "is_new": false,
-   "low": 89.6,
-   "low_d": "2026-11-24",
-   "low_max": 89.6,
-   "low_max_d": "2026-11-27",
-   "max": 112,
-   "min": 112,
-   "miss": 2,
-   "name": "Covert 1/2 Zip Neck Men's",
-   "price": 160,
-   "seen": [
-    "Black Heather II"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/covert-1-2-zip-neck-0360"
-  },
   "X000010361": {
    "colours": [
     "Moondrop Heather"
@@ -5207,29 +4163,6 @@
    ],
    "since": "2026-12-03",
    "slug": "mens/emblem-fleece-jogger-0393"
-  },
-  "X000010397": {
-   "colours": [
-    "Arctic Silk/Arctic Silk"
-   ],
-   "gender": "mens",
-   "id": "X000010397",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-LD-4-GTX-Shoe-Arctic-Silk-Arctic-Silk.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-23",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Norvan LD 4 GTX Shoe Men's",
-   "price": 200,
-   "seen": [
-    "Arctic Silk/Arctic Silk"
-   ],
-   "since": "2026-11-20",
-   "slug": "mens/norvan-ld-4-gtx-shoe-0397"
   },
   "X000010398": {
    "colours": [
@@ -5505,75 +4438,6 @@
    "since": "2026-11-20",
    "slug": "mens/beta-jacket-0511"
   },
-  "X000010516": {
-   "colours": [
-    "Solitude"
-   ],
-   "gender": "womens",
-   "id": "X000010516",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Beta-Jacket-W-Solitude.jpg",
-   "is_new": false,
-   "low": 256,
-   "low_d": "2026-11-23",
-   "low_max": 256,
-   "low_max_d": "2026-11-27",
-   "max": 320,
-   "min": 320,
-   "miss": 2,
-   "name": "Beta Jacket Women's",
-   "price": 400,
-   "seen": [
-    "Solitude"
-   ],
-   "since": "2026-11-23",
-   "slug": "womens/beta-jacket-0516"
-  },
-  "X000010534": {
-   "colours": [
-    "Aster / Lt Iola"
-   ],
-   "gender": "womens",
-   "id": "X000010534",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-Bottom-W-Aster-Lt-Iola.jpg",
-   "is_new": false,
-   "low": 56,
-   "low_d": "2026-11-24",
-   "low_max": 56,
-   "low_max_d": "2026-11-27",
-   "max": 70,
-   "min": 70,
-   "miss": 2,
-   "name": "Rho Bottom Women's",
-   "price": 100,
-   "seen": [
-    "Aster / Lt Iola"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/rho-bottom-0534"
-  },
-  "X000010535": {
-   "colours": [
-    "Vitality / Black Sapphire"
-   ],
-   "gender": "womens",
-   "id": "X000010535",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-Zip-Neck-W-Vitality-Black-Sapphire.jpg",
-   "is_new": false,
-   "low": 57.6,
-   "low_d": "2026-11-24",
-   "low_max": 57.6,
-   "low_max_d": "2026-11-27",
-   "max": 72,
-   "min": 72,
-   "miss": 2,
-   "name": "Rho Zip Neck Women's",
-   "price": 120,
-   "seen": [
-    "Vitality / Black Sapphire"
-   ],
-   "since": "2026-11-20",
-   "slug": "womens/rho-zip-neck-0535"
-  },
   "X000010536": {
    "colours": [
     "Azalea / Forage",
@@ -5785,7 +4649,7 @@
    "low_max_d": "2026-11-27",
    "max": 91,
    "min": 91,
-   "miss": 1,
+   "miss": 2,
    "name": "Mantis 16 Backpack",
    "price": 130,
    "seen": [
@@ -5861,7 +4725,7 @@
    "low_max_d": "2026-11-27",
    "max": 140,
    "min": 140,
-   "miss": 1,
+   "miss": 2,
    "name": "Granville 16 Backpack",
    "price": 200,
    "seen": [
@@ -6165,5 +5029,1190 @@
    "slug": "bird-trucker-hat-1285"
   }
  },
- "removed": {}
+ "removed": {
+  "X000006816": {
+   "colours": [
+    "Mantis",
+    "Void"
+   ],
+   "gender": "mens",
+   "id": "X000006816",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Ionia-Merino-Wool-Shirt-SS-Void.jpg",
+   "is_new": false,
+   "low": 50.4,
+   "low_d": "2026-11-24",
+   "low_max": 50.4,
+   "low_max_d": "2026-11-27",
+   "max": 63,
+   "min": 63,
+   "name": "Ionia Merino Wool Shirt SS Men's",
+   "price": 90,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Mantis",
+    "Void"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/ionia-merino-wool-shirt-ss"
+  },
+  "X000007309": {
+   "colours": [
+    "Black Heather"
+   ],
+   "gender": "womens",
+   "id": "X000007309",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Taema-Crew-Neck-Shirt-SS-W-Black-Heather.jpg",
+   "is_new": false,
+   "low": 19.6,
+   "low_d": "2026-11-24",
+   "low_max": 19.6,
+   "low_max_d": "2026-11-27",
+   "max": 24.5,
+   "min": 24.5,
+   "name": "Taema Crew Neck Shirt SS Women's",
+   "price": 70,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black Heather"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/taema-crew-neck-shirt-ss-7309"
+  },
+  "X000007353": {
+   "colours": [
+    "Passport"
+   ],
+   "gender": "mens",
+   "id": "X000007353",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Secant-Comp-Short-Passport.jpg",
+   "is_new": false,
+   "low": 108,
+   "low_d": "2026-11-23",
+   "low_max": 108,
+   "low_max_d": "2026-11-27",
+   "max": 135,
+   "min": 135,
+   "name": "Secant Comp Short Men's",
+   "price": 225,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Passport"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/secant-comp-short"
+  },
+  "X000008467": {
+   "colours": [
+    "Tatsu"
+   ],
+   "gender": "womens",
+   "id": "X000008467",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Gamma-MX-Pant-W-Tatsu.jpg",
+   "is_new": false,
+   "low": 168,
+   "low_d": "2026-11-23",
+   "low_max": 168,
+   "low_max_d": "2026-11-27",
+   "max": 210,
+   "min": 210,
+   "name": "Gamma MX Pant Women's",
+   "price": 300,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Tatsu"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/gamma-mx-pant-8467"
+  },
+  "X000008471": {
+   "colours": [
+    "Black",
+    "Mars"
+   ],
+   "gender": "womens",
+   "id": "X000008471",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-Insulated-Pant-W-Black.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-23",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Norvan Insulated Pant Women's",
+   "price": 200,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black",
+    "Mars"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/norvan-insulated-pant-8471"
+  },
+  "X000008472": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000008472",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-Crew-Neck-LS-W-Black.jpg",
+   "is_new": false,
+   "low": 56,
+   "low_d": "2026-11-23",
+   "low_max": 56,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Rho Crew Neck LS Women's",
+   "price": 100,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/rho-crew-neck-ls-8472"
+  },
+  "X000008486": {
+   "colours": [
+    "Dk Stratus",
+    "Spotlight"
+   ],
+   "gender": "mens",
+   "id": "X000008486",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-MX-Jacket-Dk-Stratus.jpg",
+   "is_new": false,
+   "low": 196,
+   "low_d": "2026-11-23",
+   "low_max": 196,
+   "low_max_d": "2026-11-27",
+   "max": 245,
+   "min": 245,
+   "name": "Gamma MX Jacket Men's",
+   "price": 350,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Dk Stratus",
+    "Spotlight"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/gamma-mx-jacket-8486"
+  },
+  "X000008535": {
+   "colours": [
+    "Pineberry"
+   ],
+   "gender": "womens",
+   "id": "X000008535",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Kyanite-Hoody-W-Pineberry.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-24",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Kyanite Hoody Women's",
+   "price": 200,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Pineberry"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/kyanite-hoody-8535"
+  },
+  "X000008907": {
+   "colours": [
+    "Tatsu"
+   ],
+   "gender": "womens",
+   "id": "X000008907",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Gamma-MX-Straight-Leg-Pant-W-Tatsu.jpg",
+   "is_new": false,
+   "low": 168,
+   "low_d": "2026-11-24",
+   "low_max": 168,
+   "low_max_d": "2026-11-27",
+   "max": 210,
+   "min": 210,
+   "name": "Gamma MX Straight Leg Pant Women's",
+   "price": 300,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Tatsu"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/gamma-mx-straight-leg-pant-8907"
+  },
+  "X000009043": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000009043",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Satoro-SL-Merino-Wool-Bottom-W-Black.jpg",
+   "is_new": false,
+   "low": 67.2,
+   "low_d": "2026-11-23",
+   "low_max": 67.2,
+   "low_max_d": "2026-11-27",
+   "max": 84,
+   "min": 84,
+   "name": "Satoro SL Merino Wool Bottom Women's",
+   "price": 120,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/satoro-sl-merino-wool-bottom-9043"
+  },
+  "X000009045": {
+   "colours": [
+    "Black",
+    "Dk Aster"
+   ],
+   "gender": "womens",
+   "id": "X000009045",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Satoro-SL-Merino-Wool-Crew-Neck-SS-W-Black.jpg",
+   "is_new": false,
+   "low": 56,
+   "low_d": "2026-11-23",
+   "low_max": 56,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Satoro SL Merino Wool Crew Neck SS Women's",
+   "price": 100,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black",
+    "Dk Aster"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/satoro-sl-merino-wool-crew-neck-ss-9045"
+  },
+  "X000009046": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000009046",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Satoro-SL-Merino-Wool-Crew-Neck-LS-W-Black.jpg",
+   "is_new": false,
+   "low": 67.2,
+   "low_d": "2026-11-23",
+   "low_max": 67.2,
+   "low_max_d": "2026-11-27",
+   "max": 84,
+   "min": 84,
+   "name": "Satoro SL Merino Wool Crew Neck LS Women's",
+   "price": 120,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/satoro-sl-merino-wool-crew-neck-ls-9046"
+  },
+  "X000009106": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000009106",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Sentinel-Bib-Pant-W-Black.jpg",
+   "is_new": false,
+   "low": 392,
+   "low_d": "2026-11-23",
+   "low_max": 392,
+   "low_max_d": "2026-11-27",
+   "max": 490,
+   "min": 490,
+   "name": "Sentinel Bib Pant Women's",
+   "price": 700,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/sentinel-bib-pant-9106"
+  },
+  "X000009320": {
+   "colours": [
+    "Carob Grottoflage"
+   ],
+   "gender": "mens",
+   "id": "X000009320",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-LT-Bottom-Print-Carob-Grottoflage.jpg",
+   "is_new": false,
+   "low": 48,
+   "low_d": "2026-11-23",
+   "low_max": 48,
+   "low_max_d": "2026-11-27",
+   "max": 60,
+   "min": 60,
+   "name": "Rho LT Bottom Print Men's",
+   "price": 120,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Carob Grottoflage"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/rho-lt-bottom-print-9320"
+  },
+  "X000009452": {
+   "colours": [
+    "Dk Stratus / Blk Sapphire"
+   ],
+   "gender": "womens",
+   "id": "X000009452",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-Hoody-W-Dk-Stratus-Blk-Sapphire.jpg",
+   "is_new": false,
+   "low": 156.8,
+   "low_d": "2026-11-23",
+   "low_max": 156.8,
+   "low_max_d": "2026-11-27",
+   "max": 196,
+   "min": 196,
+   "name": "Atom Hoody Women's",
+   "price": 280,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Dk Stratus / Blk Sapphire"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/atom-hoody-9452"
+  },
+  "X000009492": {
+   "colours": [
+    "Black",
+    "Rune"
+   ],
+   "gender": "womens",
+   "id": "X000009492",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Aestas-Pullover-Hoody-W-Black.jpg",
+   "is_new": false,
+   "low": 123.2,
+   "low_d": "2026-11-24",
+   "low_max": 123.2,
+   "low_max_d": "2026-11-27",
+   "max": 154,
+   "min": 154,
+   "name": "Aestas Pullover Hoody Women's",
+   "price": 220,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black",
+    "Rune"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/aestas-pullover-hoody-9492"
+  },
+  "X000009505": {
+   "colours": [
+    "Black / Graphite",
+    "Mallow / Velocity"
+   ],
+   "gender": "womens",
+   "id": "X000009505",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Psiphon-Pant-W-Black-Graphite.jpg",
+   "is_new": false,
+   "low": 134.4,
+   "low_d": "2026-11-23",
+   "low_max": 134.4,
+   "low_max_d": "2026-11-27",
+   "max": 168,
+   "min": 168,
+   "name": "Psiphon Pant Women's",
+   "price": 240,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black / Graphite",
+    "Mallow / Velocity"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/psiphon-pant-9505"
+  },
+  "X000009507": {
+   "colours": [
+    "Dk Stratus / Blk Sapphire"
+   ],
+   "gender": "womens",
+   "id": "X000009507",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-Vest-W-Dk-Stratus-Blk-Sapphire.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-23",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Atom Vest Women's",
+   "price": 200,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Dk Stratus / Blk Sapphire"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/atom-vest-9507"
+  },
+  "X000009510": {
+   "colours": [
+    "Alpine Rose",
+    "Arctic Silk"
+   ],
+   "gender": "womens",
+   "id": "X000009510",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-SL-Jacket-W-Arctic-Silk.jpg",
+   "is_new": false,
+   "low": 134.4,
+   "low_d": "2026-11-23",
+   "low_max": 134.4,
+   "low_max_d": "2026-11-27",
+   "max": 168,
+   "min": 168,
+   "name": "Atom SL Jacket Women's",
+   "price": 240,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Alpine Rose",
+    "Arctic Silk"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/atom-sl-jacket-9510"
+  },
+  "X000009511": {
+   "colours": [
+    "Alpine Blue"
+   ],
+   "gender": "womens",
+   "id": "X000009511",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-SL-Hoody-W-Alpine-Blue.jpg",
+   "is_new": false,
+   "low": 145.6,
+   "low_d": "2026-11-23",
+   "low_max": 145.6,
+   "low_max_d": "2026-11-27",
+   "max": 182,
+   "min": 182,
+   "name": "Atom SL Hoody Women's",
+   "price": 260,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Alpine Blue"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/atom-sl-hoody-9511"
+  },
+  "X000009525": {
+   "colours": [
+    "Forage"
+   ],
+   "gender": "mens",
+   "id": "X000009525",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Gamma-SL-Pant-Forage.jpg",
+   "is_new": false,
+   "low": 89.6,
+   "low_d": "2026-11-24",
+   "low_max": 89.6,
+   "low_max_d": "2026-11-27",
+   "max": 112,
+   "min": 112,
+   "name": "Gamma SL Pant Men's",
+   "price": 160,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Forage"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/gamma-sl-pant-9525"
+  },
+  "X000009562": {
+   "colours": [
+    "Forage"
+   ],
+   "gender": "womens",
+   "id": "X000009562",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Rhoam-Hybrid-Jacket-W-Forage.jpg",
+   "is_new": true,
+   "low": 252,
+   "low_d": "2026-11-23",
+   "low_max": 252,
+   "low_max_d": "2026-11-27",
+   "max": 315,
+   "min": 315,
+   "name": "Rhoam Hybrid Jacket Women's",
+   "price": 450,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Forage"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/rhoam-hybrid-jacket-9562"
+  },
+  "X000009572": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "mens",
+   "id": "X000009572",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Rhoam-Hybrid-Jacket-Black.jpg",
+   "is_new": true,
+   "low": 252,
+   "low_d": "2026-11-23",
+   "low_max": 252,
+   "low_max_d": "2026-11-27",
+   "max": 315,
+   "min": 315,
+   "name": "Rhoam Hybrid Jacket Men's",
+   "price": 450,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/rhoam-hybrid-jacket-9572"
+  },
+  "X000009605": {
+   "colours": [
+    "Black / Black",
+    "Lt Forage/Forage"
+   ],
+   "gender": "womens",
+   "id": "X000009605",
+   "img": "https://images.arcteryx.com/F24/1350x1710/Sylan-GTX-Shoe-W-Black-Black.jpg",
+   "is_new": false,
+   "low": 110.4,
+   "low_d": "2026-11-23",
+   "low_max": 110.4,
+   "low_max_d": "2026-11-27",
+   "max": 138,
+   "min": 138,
+   "name": "Sylan GTX Shoe Women's",
+   "price": 230,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black / Black",
+    "Lt Forage/Forage"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/sylan-gtx-shoe-9605"
+  },
+  "X000009857": {
+   "colours": [
+    "Aster / Black",
+    "Copper Sky / Blaze",
+    "Olive Moss"
+   ],
+   "gender": "womens",
+   "id": "X000009857",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Rush-Bib-Pant-W-Aster-Black.jpg",
+   "is_new": false,
+   "low": 300,
+   "low_d": "2026-11-23",
+   "low_max": 300,
+   "low_max_d": "2026-11-27",
+   "max": 375,
+   "min": 375,
+   "name": "Rush Bib Pant Women's",
+   "price": 750,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Aster / Black",
+    "Copper Sky / Blaze",
+    "Olive Moss"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/rush-bib-pant-9857"
+  },
+  "X000009860": {
+   "colours": [
+    "Aster / Black"
+   ],
+   "gender": "womens",
+   "id": "X000009860",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Incendia-Pant-W-Aster-Black.jpg",
+   "is_new": false,
+   "low": 196,
+   "low_d": "2026-11-23",
+   "low_max": 196,
+   "low_max_d": "2026-11-27",
+   "max": 245,
+   "min": 245,
+   "name": "Incendia Pant Women's",
+   "price": 700,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Aster / Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/incendia-pant-9860"
+  },
+  "X000009861": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000009861",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Incendia-One-Piece-W-Black.jpg",
+   "is_new": false,
+   "low": 560,
+   "low_d": "2026-11-24",
+   "low_max": 560,
+   "low_max_d": "2026-11-27",
+   "max": 700,
+   "min": 700,
+   "name": "Incendia One Piece Women's",
+   "price": 1400,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/incendia-one-piece-9861"
+  },
+  "X000009899": {
+   "colours": [
+    "Sea Salt / Black"
+   ],
+   "gender": "mens",
+   "id": "X000009899",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Alpha-SV-Jacket-Sea-Salt-Black.jpg",
+   "is_new": false,
+   "low": 504,
+   "low_d": "2026-11-24",
+   "low_max": 504,
+   "low_max_d": "2026-11-27",
+   "max": 630,
+   "min": 630,
+   "name": "Alpha SV Jacket Men's",
+   "price": 900,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Sea Salt / Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/alpha-sv-jacket-9899"
+  },
+  "X000009906": {
+   "colours": [
+    "Fluidity / Vitality",
+    "Mantis / Tatsu"
+   ],
+   "gender": "mens",
+   "id": "X000009906",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Beta-AR-Jacket-Fluidity-Vitality.jpg",
+   "is_new": false,
+   "low": 364,
+   "low_d": "2026-11-23",
+   "low_max": 364,
+   "low_max_d": "2026-11-27",
+   "max": 455,
+   "min": 455,
+   "name": "Beta AR Jacket Men's",
+   "price": 650,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Fluidity / Vitality",
+    "Mantis / Tatsu"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/beta-ar-jacket-9906"
+  },
+  "X000009923": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "mens",
+   "id": "X000009923",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-SV-Bottom-Black.jpg",
+   "is_new": false,
+   "low": 57.6,
+   "low_d": "2026-11-23",
+   "low_max": 57.6,
+   "low_max_d": "2026-11-27",
+   "max": 72,
+   "min": 72,
+   "name": "Rho SV Bottom Men's",
+   "price": 120,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/rho-sv-bottom-9923"
+  },
+  "X000010028": {
+   "colours": [
+    "Bliss/Dk Arctic Silk",
+    "Moondrop Grey/Moondrop DK"
+   ],
+   "gender": "womens",
+   "id": "X000010028",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Kopec-GTX-Shoe-W-Bliss-Dk-Arctic-Silk.jpg",
+   "is_new": false,
+   "low": 86.4,
+   "low_d": "2026-11-23",
+   "low_max": 86.4,
+   "low_max_d": "2026-11-27",
+   "max": 108,
+   "min": 108,
+   "name": "Kopec GTX Shoe Women's",
+   "price": 180,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Bliss/Dk Arctic Silk",
+    "Moondrop Grey/Moondrop DK"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/kopec-gtx-shoe-0028"
+  },
+  "X000010029": {
+   "colours": [
+    "Canvas/Forage"
+   ],
+   "gender": "mens",
+   "id": "X000010029",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Kopec-Mid-GTX-Boot-Canvas-Forage.jpg",
+   "is_new": false,
+   "low": 96,
+   "low_d": "2026-11-24",
+   "low_max": 96,
+   "low_max_d": "2026-11-27",
+   "max": 120,
+   "min": 120,
+   "name": "Kopec Mid GTX Boot Men's",
+   "price": 200,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Canvas/Forage"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kopec-mid-gtx-boot-0029"
+  },
+  "X000010037": {
+   "colours": [
+    "Forage/Tatsu",
+    "Mars"
+   ],
+   "gender": "mens",
+   "id": "X000010037",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-LT-Bottom-Mars.jpg",
+   "is_new": false,
+   "low": 48,
+   "low_d": "2026-11-24",
+   "low_max": 48,
+   "low_max_d": "2026-11-27",
+   "max": 60,
+   "min": 60,
+   "name": "Rho LT Bottom Men's",
+   "price": 100,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Forage/Tatsu",
+    "Mars"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/rho-lt-bottom-0037"
+  },
+  "X000010156": {
+   "colours": [
+    "Celestia"
+   ],
+   "gender": "mens",
+   "id": "X000010156",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Cusec-Shirt-LS-Celestia.jpg",
+   "is_new": false,
+   "low": 196,
+   "low_d": "2026-11-24",
+   "low_max": 196,
+   "low_max_d": "2026-11-27",
+   "max": 245,
+   "min": 245,
+   "name": "Cusec Shirt LS Men's",
+   "price": 350,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Celestia"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/cusec-shirt-ls-0156"
+  },
+  "X000010174": {
+   "colours": [
+    "Dk Solitude/Dk Solitude"
+   ],
+   "gender": "womens",
+   "id": "X000010174",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-4-Nivalis-Grotto-Shoe-W-Dk-Solitude-Dk-Solitude.jpg",
+   "is_new": false,
+   "low": 72.8,
+   "low_d": "2026-11-23",
+   "low_max": 72.8,
+   "low_max_d": "2026-11-27",
+   "max": 91,
+   "min": 91,
+   "name": "Norvan 4 Nivalis GTX Grotto Shoe Women's",
+   "price": 260,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Dk Solitude/Dk Solitude"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/norvan-4-nivalis-grotto-shoe-0174"
+  },
+  "X000010220": {
+   "colours": [
+    "Rune",
+    "Tatsu"
+   ],
+   "gender": "womens",
+   "id": "X000010220",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Olia-Pant-W-Tatsu.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-23",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Olia Pant Women's",
+   "price": 200,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Rune",
+    "Tatsu"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/olia-pant-0220"
+  },
+  "X000010222": {
+   "colours": [
+    "Habitat"
+   ],
+   "gender": "womens",
+   "id": "X000010222",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Emblem-Fleece-Jogger-W-Habitat.jpg",
+   "is_new": false,
+   "low": 67.2,
+   "low_d": "2026-11-24",
+   "low_max": 67.2,
+   "low_max_d": "2026-11-27",
+   "max": 84,
+   "min": 84,
+   "name": "Emblem Fleece Jogger Women's",
+   "price": 120,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Habitat"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/emblem-fleece-jogger-0222"
+  },
+  "X000010259": {
+   "colours": [
+    "Dynasty"
+   ],
+   "gender": "womens",
+   "id": "X000010259",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-Crew-Shirt-LS-W-Dynasty.jpg",
+   "is_new": false,
+   "low": 48,
+   "low_d": "2026-11-23",
+   "low_max": 48,
+   "low_max_d": "2026-11-27",
+   "max": 60,
+   "min": 60,
+   "name": "Norvan Crew Shirt LS Women's",
+   "price": 100,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Dynasty"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/norvan-crew-shirt-ls-0259"
+  },
+  "X000010274": {
+   "colours": [
+    "Fluidity"
+   ],
+   "gender": "mens",
+   "id": "X000010274",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Therme-Jacket-Fluidity.jpg",
+   "is_new": false,
+   "low": 336,
+   "low_d": "2026-11-23",
+   "low_max": 336,
+   "low_max_d": "2026-11-27",
+   "max": 420,
+   "min": 420,
+   "name": "Therme Jacket Men's",
+   "price": 600,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Fluidity"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/therme-jacket-0274"
+  },
+  "X000010280": {
+   "colours": [
+    "Dk Stratus"
+   ],
+   "gender": "mens",
+   "id": "X000010280",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Beta-SV-Pant-Dk-Stratus.jpg",
+   "is_new": false,
+   "low": 280,
+   "low_d": "2026-11-23",
+   "low_max": 280,
+   "low_max_d": "2026-11-27",
+   "max": 350,
+   "min": 350,
+   "name": "Beta SV Pant Men's",
+   "price": 500,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Dk Stratus"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/beta-sv-pant-0280"
+  },
+  "X000010291": {
+   "colours": [
+    "Habitat",
+    "Mantis"
+   ],
+   "gender": "mens",
+   "id": "X000010291",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Cormac-Crew-Neck-Shirt-LS-Habitat.jpg",
+   "is_new": false,
+   "low": 44.8,
+   "low_d": "2026-11-24",
+   "low_max": 44.8,
+   "low_max_d": "2026-11-27",
+   "max": 56,
+   "min": 56,
+   "name": "Cormac Crew Neck Shirt LS Men's",
+   "price": 80,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Habitat",
+    "Mantis"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/cormac-crew-neck-shirt-ls-0291"
+  },
+  "X000010296": {
+   "colours": [
+    "Habitat / Sea Salt",
+    "White Light / Sea Salt"
+   ],
+   "gender": "mens",
+   "id": "X000010296",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Kragg-SL-Cotton-Cacodaemon-Shirt-SS-Habitat-Sea-Salt.jpg",
+   "is_new": false,
+   "low": 39.2,
+   "low_d": "2026-11-24",
+   "low_max": 39.2,
+   "low_max_d": "2026-11-27",
+   "max": 49,
+   "min": 49,
+   "name": "Kragg SL Cotton Cacodaemon Shirt SS Men's",
+   "price": 70,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Habitat / Sea Salt",
+    "White Light / Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/kragg-sl-cotton-cacodaemon-shirt-ss-0296"
+  },
+  "X000010306": {
+   "colours": [
+    "Sea Salt"
+   ],
+   "gender": "mens",
+   "id": "X000010306",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Ossa-Overshirt-Sea-Salt.jpg",
+   "is_new": false,
+   "low": 100.8,
+   "low_d": "2026-11-23",
+   "low_max": 100.8,
+   "low_max_d": "2026-11-27",
+   "max": 126,
+   "min": 126,
+   "name": "Ossa Overshirt Men's",
+   "price": 180,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/ossa-overshirt-0306"
+  },
+  "X000010360": {
+   "colours": [
+    "Black Heather II"
+   ],
+   "gender": "mens",
+   "id": "X000010360",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Covert-1-2-Zip-Neck-Black-Heather-II.jpg",
+   "is_new": false,
+   "low": 89.6,
+   "low_d": "2026-11-24",
+   "low_max": 89.6,
+   "low_max_d": "2026-11-27",
+   "max": 112,
+   "min": 112,
+   "name": "Covert 1/2 Zip Neck Men's",
+   "price": 160,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Black Heather II"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/covert-1-2-zip-neck-0360"
+  },
+  "X000010397": {
+   "colours": [
+    "Arctic Silk/Arctic Silk"
+   ],
+   "gender": "mens",
+   "id": "X000010397",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-LD-4-GTX-Shoe-Arctic-Silk-Arctic-Silk.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-23",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Norvan LD 4 GTX Shoe Men's",
+   "price": 200,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Arctic Silk/Arctic Silk"
+   ],
+   "since": "2026-11-20",
+   "slug": "mens/norvan-ld-4-gtx-shoe-0397"
+  },
+  "X000010516": {
+   "colours": [
+    "Solitude"
+   ],
+   "gender": "womens",
+   "id": "X000010516",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Beta-Jacket-W-Solitude.jpg",
+   "is_new": false,
+   "low": 256,
+   "low_d": "2026-11-23",
+   "low_max": 256,
+   "low_max_d": "2026-11-27",
+   "max": 320,
+   "min": 320,
+   "name": "Beta Jacket Women's",
+   "price": 400,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Solitude"
+   ],
+   "since": "2026-11-23",
+   "slug": "womens/beta-jacket-0516"
+  },
+  "X000010534": {
+   "colours": [
+    "Aster / Lt Iola"
+   ],
+   "gender": "womens",
+   "id": "X000010534",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-Bottom-W-Aster-Lt-Iola.jpg",
+   "is_new": false,
+   "low": 56,
+   "low_d": "2026-11-24",
+   "low_max": 56,
+   "low_max_d": "2026-11-27",
+   "max": 70,
+   "min": 70,
+   "name": "Rho Bottom Women's",
+   "price": 100,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Aster / Lt Iola"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/rho-bottom-0534"
+  },
+  "X000010535": {
+   "colours": [
+    "Vitality / Black Sapphire"
+   ],
+   "gender": "womens",
+   "id": "X000010535",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Rho-Zip-Neck-W-Vitality-Black-Sapphire.jpg",
+   "is_new": false,
+   "low": 57.6,
+   "low_d": "2026-11-24",
+   "low_max": 57.6,
+   "low_max_d": "2026-11-27",
+   "max": 72,
+   "min": 72,
+   "name": "Rho Zip Neck Women's",
+   "price": 120,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:22:35+00:00",
+   "seen": [
+    "Vitality / Black Sapphire"
+   ],
+   "since": "2026-11-20",
+   "slug": "womens/rho-zip-neck-0535"
+  }
+ }
 }
