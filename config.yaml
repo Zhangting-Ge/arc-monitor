@@ -34,6 +34,11 @@ subscribers:
       promo: [main, outlet]           # 全场打折 / 奥莱折上折 开始、结束
       gender: mens                    # 只推男款（配件、背包这类不分男女的照推）
       sizes: [M]                      # 推送里标出 M 码哪些颜色有货，M 有货的排前面
+      skip: [短袖, 裤子]              # 短袖（含背心）和裤子（含短裤、背带裤）不推；还可以加「鞋」
+      # 只推热门系列：商品名里有下面任一个词才推（新品、新配色、降价都按这个过滤）
+      # 想加减直接改这一行，比如加 Voronoi、Konseal、Norvan
+      series: [Beta, Alpha, Atom, Gamma, Cerium, Thorium, Proton, Squamish, Solano, Delta, Covert, Kyanite,
+               Rush, Sabre, Macai, Fission, Ralle, Mantis, Heliad, Arro, Toque]
 
     # 关注清单：指定款式/颜色/尺码有货、补货、降价时单独推送（会穿透专注模式）
     # 要加的话照下面的格式写：
@@ -41,8 +46,12 @@ subscribers:
     #     url: https://arcteryx.com/de/en/shop/mens/thorium-jacket-0695
     #     colours: [Black]
     #     sizes: [S]
-    # 12-03 在奥莱买的三件：只在降价（比如折上折）时推送，补货不推；日报里能看到还剩哪些尺码
     watch:
+      # 樱花粉冷帽：12-03 上奥莱后很快卖完，有人退货补回来时推送
+      - name: Bird Word Toque 樱花粉
+        url: https://outlet.arcteryx.com/de/en/shop/bird-word-toque-0065
+        colours: [Alpine Rose / Bliss]
+      # 12-03 在奥莱买的三件（可能退掉、等折上折再买）：只在降价时推送，补货不推；日报里能看到还剩哪些尺码
       - name: Solano Jacket Void（已买）
         price_only: true
         url: https://outlet.arcteryx.com/de/en/shop/mens/solano-jacket-0896

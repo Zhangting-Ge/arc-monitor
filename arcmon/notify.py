@@ -197,7 +197,7 @@ def category_url(site: str, country: str, language: str, gender: str | None) -> 
 
 def feed_pushes(events: list[dict], country: str, language: str, more_hint: str,
                 sizes: list[str] | None = None, details: dict | None = None,
-                gender: str | None = None) -> list[Push]:
+                gender: str | None = None, hidden: dict | None = None) -> list[Push]:
     """每个站合并成一条推送。sizes + details 用来标注想要的尺码哪些颜色有货，有货的排前面。"""
     details = details or {}
     sizes = sizes or []
@@ -231,6 +231,8 @@ def feed_pushes(events: list[dict], country: str, language: str, more_hint: str,
             lines = [feed_line(e, avail_of(e), sizes, details.get((e["site"], e["slug"]))) for e in page]
             if i == len(pages) - 1 and len(evs) > len(shown):
                 lines.append(f"…还有 {len(evs) - len(shown)} 款没列出，点开看完整列表{more_hint}")
+            if i == len(pages) - 1 and (hidden or {}).get(site):
+                lines.append(f"（另有 {hidden[site]} 款是短袖、裤子或不在关注系列，没推）")
             out.append(Push(
                 title=title + (f"（{i + 1}/{len(pages)}）" if len(pages) > 1 else ""),
                 body=_clip("\n".join(lines)),

@@ -158,6 +158,20 @@ class WatchRule:
         return True
 
 
+# 按商品名识别类型（官网的命名很规整：短袖带 SS，背心带 Tank，裤子带 Pant / Short / Jogger …）
+SKIP_TYPES = {
+    "短袖": r"\bSS\b|\bTank\b|Sleeveless",
+    "裤子": r"\b(?:Pants?|Bib|Joggers?|Leggings?|Shorts?|Tights?|Skirt|Skort)\b",
+    "鞋": r"\b(?:Shoes?|Boots?|Sandals?|Sneakers?)\b",
+}
+
+
+def _word_re(words: list[str]) -> re.Pattern | None:
+    if not words:
+        return None
+    return re.compile(r"\b(?:" + "|".join(re.escape(w) for w in words) + r")\b", re.I)
+
+
 @dataclass
 class Feed:
     new_products: list[str] = field(default_factory=list)
@@ -170,17 +184,36 @@ class Feed:
     max_price: float | None = None
     min_discount: int | None = None
     sizes: list[str] = field(default_factory=list)     # 推送里标出这些尺码哪些颜色有货
+    skip: list[str] = field(default_factory=list)      # 不推的类型：短袖 / 裤子 / 鞋
+    series: list[str] = field(default_factory=list)    # 只推这些系列（按商品名里的词），空 = 不限
 
-    def wants(self, ev: dict) -> bool:
+    def __post_init__(self):
+        bad = [k for k in self.skip if k not in SKIP_TYPES]
+        if bad:
+            raise ConfigError(f"skip 只能用 {list(SKIP_TYPES)}：{bad}")
+        self._skip_re = re.compile("|".join(SKIP_TYPES[k] for k in self.skip), re.I) if self.skip else None
+        self._series_re = _word_re(self.series)
+
+    def name_ok(self, name: str) -> bool:
+        """短袖 / 裤子 / 不在关注的系列里 → 不推。"""
+        if self._skip_re and self._skip_re.search(name or ""):
+            return False
+        if self._series_re and not self._series_re.search(name or ""):
+            return False
+        return True
+
+    def wants(self, ev: dict, *, by_name: bool = True) -> bool:
         kind = FEED_KINDS.get(ev["type"])
         if not kind or ev["site"] not in getattr(self, kind):
             return False
         if ev.get("brief") or ev.get("quiet"):
             return False    # 短暂下架又回来 / 同一场活动重复识别：只记录不推送
-        return ev["type"] in SITE_LEVEL or self.passes_filters(ev)
+        return ev["type"] in SITE_LEVEL or self.passes_filters(ev, by_name=by_name)
 
-    def passes_filters(self, ev: dict) -> bool:
+    def passes_filters(self, ev: dict, *, by_name: bool = True) -> bool:
         if self.gender and ev.get("gender") not in (self.gender, "unisex"):
+            return False
+        if by_name and not self.name_ok(ev.get("name") or ""):
             return False
         if self.max_price is not None and (ev.get("min") or 0) > self.max_price:
             return False
@@ -298,6 +331,8 @@ def load_config(path: str = "config.yaml") -> Config:
             gender=f.get("gender"),
             max_price=float(f["max_price"]) if f.get("max_price") is not None else None,
             min_discount=int(f["min_discount"]) if f.get("min_discount") else None,
+            skip=[str(x) for x in _list(f.get("skip"))],
+            series=[str(x) for x in _list(f.get("series"))],
         )
         rules = [_parse_rule(r, sites, name, j) for j, r in enumerate(_list(s.get("watch")))]
         subs.append(Subscriber(

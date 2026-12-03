@@ -813,6 +813,35 @@ def test_price_only_watch_for_bought_items():
     assert any("关注商品降价" in p.title for w, p in sent if w == "我"), [p.title for w, p in sent]
 
 
+def test_skip_types_and_popular_series():
+    """12-03 用户反馈：一下推太多太杂，错过了想要的冷帽。短袖、裤子不推，只推热门系列；
+    没推的在末尾提一句数量。"""
+    O = "outlet.arcteryx.com"
+    cfg, sdir = _no_url_rules()
+    me = next(s for s in cfg.subscribers if s.name == "我")
+    from arcmon.config import Feed
+    f = me.feed
+    me.feed = Feed(new_products=f.new_products, new_colours=f.new_colours, price_drops=f.price_drops,
+                   promo=f.promo, gender=f.gender, sizes=f.sizes, skip=["短袖", "裤子"],
+                   series=["Beta", "Atom", "Toque"])
+    cfg, sdir, site, t = _baseline(cfg, sdir)
+    src = "mens/squamish-hoody-0276"
+    for i, name in enumerate(["Kragg SL Cotton Shirt SS Men's", "Norvan Downword Logo Tank Men's",
+                              "Gamma Pant Men's", "Sabre Bib Pant Men's", "Argand Short Men's",
+                              "Spere Insulated Jacket Men's", "Beta Insulated Hoody Men's", "Atom SL Jacket Men's",
+                              "Bird Word Toque"]):
+        site.add_copy(O, "mens", src, f"X95{i:07d}", f"mens/test-{i}", name)
+    sent = [p for w, p in _pushes_after(cfg, sdir, site, t) if w == "我" and p.title.startswith("奥莱：上新")]
+    body = "\n".join(p.body for p in sent)
+    print("\n" + "\n".join(p.title for p in sent) + "\n" + body)
+    assert sent and sent[0].title == "奥莱：上新 3", [p.title for p in sent]
+    for good in ["Beta Insulated Hoody Men's", "Atom SL Jacket Men's", "Bird Word Toque"]:
+        assert good in body
+    for bad in ["Shirt SS", "Tank", "Pant", "Short Men", "Spere"]:
+        assert bad not in body, bad
+    assert "另有 6 款是短袖、裤子或不在关注系列，没推" in body
+
+
 def test_config_checks():
     from arcmon.config import ConfigError, load_config
     d = tempfile.mkdtemp()

@@ -684,9 +684,15 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
         feed = [e for e in wanted if e["type"] in ("new_product", "back_in_catalog", "price_drop", "colour_sale",
                                                    "new_colour")
                 and not (e["type"] == "price_drop" and e["site"] in my_promo_sites)]   # 折上折时降价已在活动推送里
+        # 因为短袖 / 裤子 / 不在关注系列而没推的，按站点计数，在推送末尾提一句
+        hidden: dict[str, int] = defaultdict(int)
+        for e in events:
+            if (e["type"] in ("new_product", "back_in_catalog", "price_drop", "colour_sale", "new_colour")
+                    and sub.feed.wants(e, by_name=False) and not sub.feed.wants(e)):
+                hidden[e["site"]] += 1
         hint = ""
         for p in feed_pushes(feed, cfg.country, cfg.language, hint, sizes=sub.feed.sizes, details=feed_details,
-                             gender=sub.feed.gender):
+                             gender=sub.feed.gender, hidden=hidden):
             bark.send(sub, p)
 
     state.log_events(events)
