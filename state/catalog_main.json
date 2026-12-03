@@ -106,8 +106,8 @@
     "Blurple / Kasumi",
     "Lt Renegade / Rose",
     "Mongoose / Rune",
-    "Nucleus / Mongoose",
     "Orca",
+    "Sea Salt / Kasumi",
     "Solitude / Arctic Silk",
     "Ultima / Aquaculture"
    ],
@@ -130,6 +130,7 @@
     "Mongoose / Rune",
     "Nucleus / Mongoose",
     "Orca",
+    "Sea Salt / Kasumi",
     "Solitude / Arctic Silk",
     "Ultima / Aquaculture"
    ],
@@ -818,9 +819,7 @@
    "colours": [
     "Black",
     "Black Sapphire II",
-    "Bracken / Mongoose",
     "Cloud",
-    "Dark Jade",
     "Night Shade"
    ],
    "gender": "mens",
@@ -2661,7 +2660,6 @@
    "colours": [
     "Black",
     "Cloud",
-    "Sea Salt",
     "Ultima"
    ],
    "gender": "mens",
@@ -4079,9 +4077,7 @@
    "colours": [
     "Aquaculture",
     "Black",
-    "Blurple",
-    "Bracken",
-    "Larch"
+    "Blurple"
    ],
    "gender": "mens",
    "id": "X000010276",

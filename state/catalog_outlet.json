@@ -271,29 +271,6 @@
    "since": "2026-11-20",
    "slug": "carrier-40-duffle-7469"
   },
-  "X000007474": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "unisex",
-   "id": "X000007474",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Carrier-75-Duffle-Black.jpg",
-   "is_new": false,
-   "low": 168,
-   "low_d": "2026-11-24",
-   "low_max": 168,
-   "low_max_d": "2026-11-27",
-   "max": 210,
-   "min": 210,
-   "miss": 2,
-   "name": "Carrier 75 Duffle",
-   "price": 300,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "carrier-75-duffle-7474"
-  },
   "X000007657": {
    "colours": [
     "Black"
@@ -385,29 +362,6 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/essent-high-rise-utility-short-6"
-  },
-  "X000007769": {
-   "colours": [
-    "24K Black"
-   ],
-   "gender": "unisex",
-   "id": "X000007769",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Performance-Trucker-Hat-24K-Black.jpg",
-   "is_new": false,
-   "low": 24,
-   "low_d": "2026-11-24",
-   "low_max": 24,
-   "low_max_d": "2026-11-27",
-   "max": 30,
-   "min": 30,
-   "miss": 2,
-   "name": "Performance Trucker Hat",
-   "price": 60,
-   "seen": [
-    "24K Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "performance-trucker-hat"
   },
   "X000007791": {
    "colours": [
@@ -554,29 +508,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/gamma-mx-hoody-8485"
-  },
-  "X000008513": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "unisex",
-   "id": "X000008513",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Beta-Down-Mitten-Black.jpg",
-   "is_new": false,
-   "low": 96,
-   "low_d": "2026-11-24",
-   "low_max": 96,
-   "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
-   "miss": 2,
-   "name": "Beta Down Mitten",
-   "price": 200,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-11-20",
-   "slug": "beta-down-mitten-8513"
   },
   "X000008896": {
    "colours": [
@@ -1141,52 +1072,6 @@
    ],
    "since": "2026-11-20",
    "slug": "gamma-5-panel-cap-9484"
-  },
-  "X000009486": {
-   "colours": [
-    "Verve"
-   ],
-   "gender": "unisex",
-   "id": "X000009486",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Sinsolo-Bucket-Hat-Verve.jpg",
-   "is_new": false,
-   "low": 22.4,
-   "low_d": "2026-11-23",
-   "low_max": 22.4,
-   "low_max_d": "2026-11-27",
-   "max": 28,
-   "min": 28,
-   "miss": 2,
-   "name": "Sinsolo Bucket Hat",
-   "price": 80,
-   "seen": [
-    "Verve"
-   ],
-   "since": "2026-11-20",
-   "slug": "sinsolo-bucket-hat-9486"
-  },
-  "X000009487": {
-   "colours": [
-    "Ray"
-   ],
-   "gender": "unisex",
-   "id": "X000009487",
-   "img": "https://images.arcteryx.com/S25/1350x1710/Sinsola-Shade-Hat-Ray.jpg",
-   "is_new": false,
-   "low": 22.4,
-   "low_d": "2026-11-24",
-   "low_max": 22.4,
-   "low_max_d": "2026-11-27",
-   "max": 28,
-   "min": 28,
-   "miss": 2,
-   "name": "Sinsola Shade Hat",
-   "price": 80,
-   "seen": [
-    "Ray"
-   ],
-   "since": "2026-11-20",
-   "slug": "sinsola-shade-hat-9487"
   },
   "X000009488": {
    "colours": [
@@ -2422,52 +2307,6 @@
    ],
    "since": "2026-12-03",
    "slug": "color-block-toque-9931"
-  },
-  "X000009934": {
-   "colours": [
-    "Moondrop"
-   ],
-   "gender": "unisex",
-   "id": "X000009934",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Venta-Glove-Moondrop.jpg",
-   "is_new": false,
-   "low": 44.8,
-   "low_d": "2026-11-24",
-   "low_max": 44.8,
-   "low_max_d": "2026-11-27",
-   "max": 56,
-   "min": 56,
-   "miss": 2,
-   "name": "Venta Glove",
-   "price": 80,
-   "seen": [
-    "Moondrop"
-   ],
-   "since": "2026-11-20",
-   "slug": "venta-glove-9934"
-  },
-  "X000009935": {
-   "colours": [
-    "Forage / Canvas"
-   ],
-   "gender": "unisex",
-   "id": "X000009935",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Venta-GTX-Glove-Forage-Canvas.jpg",
-   "is_new": false,
-   "low": 72,
-   "low_d": "2026-11-24",
-   "low_max": 72,
-   "low_max_d": "2026-11-27",
-   "max": 90,
-   "min": 90,
-   "miss": 2,
-   "name": "Venta GTX Glove",
-   "price": 150,
-   "seen": [
-    "Forage / Canvas"
-   ],
-   "since": "2026-11-20",
-   "slug": "venta-gtx-glove-9935"
   },
   "X000009936": {
    "colours": [
@@ -4632,35 +4471,6 @@
    "since": "2026-11-20",
    "slug": "mens/norvan-short-5-0614"
   },
-  "X000010636": {
-   "colours": [
-    "Mantis / Dark Jade",
-    "Shincha",
-    "Stone Red",
-    "Stratus / Blk Sapphire"
-   ],
-   "gender": "unisex",
-   "id": "X000010636",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Mantis-16-Backpack-Stone-Red.jpg",
-   "is_new": false,
-   "low": 72.8,
-   "low_d": "2026-11-23",
-   "low_max": 72.8,
-   "low_max_d": "2026-11-27",
-   "max": 91,
-   "min": 91,
-   "miss": 2,
-   "name": "Mantis 16 Backpack",
-   "price": 130,
-   "seen": [
-    "Mantis / Dark Jade",
-    "Shincha",
-    "Stone Red",
-    "Stratus / Blk Sapphire"
-   ],
-   "since": "2026-11-20",
-   "slug": "mantis-16-backpack-0636"
-  },
   "X000010678": {
    "colours": [
     "Black"
@@ -4710,29 +4520,6 @@
    ],
    "since": "2026-12-03",
    "slug": "mens/kragg-sl-cotton-jug-shirt-0700"
-  },
-  "X000010715": {
-   "colours": [
-    "Sea Salt"
-   ],
-   "gender": "unisex",
-   "id": "X000010715",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Granville-16-Backpack-Sea-Salt.jpg",
-   "is_new": false,
-   "low": 112,
-   "low_d": "2026-11-23",
-   "low_max": 112,
-   "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
-   "miss": 2,
-   "name": "Granville 16 Backpack",
-   "price": 200,
-   "seen": [
-    "Sea Salt"
-   ],
-   "since": "2026-11-20",
-   "slug": "granville-16-backpack-0715"
   },
   "X000010740": {
    "colours": [
@@ -5104,6 +4891,54 @@
    "since": "2026-11-20",
    "slug": "mens/secant-comp-short"
   },
+  "X000007474": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "unisex",
+   "id": "X000007474",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Carrier-75-Duffle-Black.jpg",
+   "is_new": false,
+   "low": 168,
+   "low_d": "2026-11-24",
+   "low_max": 168,
+   "low_max_d": "2026-11-27",
+   "max": 210,
+   "min": 210,
+   "name": "Carrier 75 Duffle",
+   "price": 300,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "carrier-75-duffle-7474"
+  },
+  "X000007769": {
+   "colours": [
+    "24K Black"
+   ],
+   "gender": "unisex",
+   "id": "X000007769",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Performance-Trucker-Hat-24K-Black.jpg",
+   "is_new": false,
+   "low": 24,
+   "low_d": "2026-11-24",
+   "low_max": 24,
+   "low_max_d": "2026-11-27",
+   "max": 30,
+   "min": 30,
+   "name": "Performance Trucker Hat",
+   "price": 60,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "24K Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "performance-trucker-hat"
+  },
   "X000008467": {
    "colours": [
     "Tatsu"
@@ -5203,6 +5038,30 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/gamma-mx-jacket-8486"
+  },
+  "X000008513": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "unisex",
+   "id": "X000008513",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Beta-Down-Mitten-Black.jpg",
+   "is_new": false,
+   "low": 96,
+   "low_d": "2026-11-24",
+   "low_max": 96,
+   "low_max_d": "2026-11-27",
+   "max": 120,
+   "min": 120,
+   "name": "Beta Down Mitten",
+   "price": 200,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-11-20",
+   "slug": "beta-down-mitten-8513"
   },
   "X000008535": {
    "colours": [
@@ -5397,6 +5256,54 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/atom-hoody-9452"
+  },
+  "X000009486": {
+   "colours": [
+    "Verve"
+   ],
+   "gender": "unisex",
+   "id": "X000009486",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Sinsolo-Bucket-Hat-Verve.jpg",
+   "is_new": false,
+   "low": 22.4,
+   "low_d": "2026-11-23",
+   "low_max": 22.4,
+   "low_max_d": "2026-11-27",
+   "max": 28,
+   "min": 28,
+   "name": "Sinsolo Bucket Hat",
+   "price": 80,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "Verve"
+   ],
+   "since": "2026-11-20",
+   "slug": "sinsolo-bucket-hat-9486"
+  },
+  "X000009487": {
+   "colours": [
+    "Ray"
+   ],
+   "gender": "unisex",
+   "id": "X000009487",
+   "img": "https://images.arcteryx.com/S25/1350x1710/Sinsola-Shade-Hat-Ray.jpg",
+   "is_new": false,
+   "low": 22.4,
+   "low_d": "2026-11-24",
+   "low_max": 22.4,
+   "low_max_d": "2026-11-27",
+   "max": 28,
+   "min": 28,
+   "name": "Sinsola Shade Hat",
+   "price": 80,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "Ray"
+   ],
+   "since": "2026-11-20",
+   "slug": "sinsola-shade-hat-9487"
   },
   "X000009492": {
    "colours": [
@@ -5771,6 +5678,54 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/rho-sv-bottom-9923"
+  },
+  "X000009934": {
+   "colours": [
+    "Moondrop"
+   ],
+   "gender": "unisex",
+   "id": "X000009934",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Venta-Glove-Moondrop.jpg",
+   "is_new": false,
+   "low": 44.8,
+   "low_d": "2026-11-24",
+   "low_max": 44.8,
+   "low_max_d": "2026-11-27",
+   "max": 56,
+   "min": 56,
+   "name": "Venta Glove",
+   "price": 80,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "Moondrop"
+   ],
+   "since": "2026-11-20",
+   "slug": "venta-glove-9934"
+  },
+  "X000009935": {
+   "colours": [
+    "Forage / Canvas"
+   ],
+   "gender": "unisex",
+   "id": "X000009935",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Venta-GTX-Glove-Forage-Canvas.jpg",
+   "is_new": false,
+   "low": 72,
+   "low_d": "2026-11-24",
+   "low_max": 72,
+   "low_max_d": "2026-11-27",
+   "max": 90,
+   "min": 90,
+   "name": "Venta GTX Glove",
+   "price": 150,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "Forage / Canvas"
+   ],
+   "since": "2026-11-20",
+   "slug": "venta-gtx-glove-9935"
   },
   "X000010028": {
    "colours": [
@@ -6213,6 +6168,60 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/rho-zip-neck-0535"
+  },
+  "X000010636": {
+   "colours": [
+    "Mantis / Dark Jade",
+    "Shincha",
+    "Stone Red",
+    "Stratus / Blk Sapphire"
+   ],
+   "gender": "unisex",
+   "id": "X000010636",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Mantis-16-Backpack-Stone-Red.jpg",
+   "is_new": false,
+   "low": 72.8,
+   "low_d": "2026-11-23",
+   "low_max": 72.8,
+   "low_max_d": "2026-11-27",
+   "max": 91,
+   "min": 91,
+   "name": "Mantis 16 Backpack",
+   "price": 130,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "Mantis / Dark Jade",
+    "Shincha",
+    "Stone Red",
+    "Stratus / Blk Sapphire"
+   ],
+   "since": "2026-11-20",
+   "slug": "mantis-16-backpack-0636"
+  },
+  "X000010715": {
+   "colours": [
+    "Sea Salt"
+   ],
+   "gender": "unisex",
+   "id": "X000010715",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Granville-16-Backpack-Sea-Salt.jpg",
+   "is_new": false,
+   "low": 112,
+   "low_d": "2026-11-23",
+   "low_max": 112,
+   "low_max_d": "2026-11-27",
+   "max": 140,
+   "min": 140,
+   "name": "Granville 16 Backpack",
+   "price": 200,
+   "removed": "2026-12-03",
+   "removed_at": "2026-12-03T16:32:34+00:00",
+   "seen": [
+    "Sea Salt"
+   ],
+   "since": "2026-11-20",
+   "slug": "granville-16-backpack-0715"
   }
  }
 }
