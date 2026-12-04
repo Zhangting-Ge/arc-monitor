@@ -12,16 +12,15 @@
    "low_d": "2026-11-23",
    "low_max": 38.4,
    "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
+   "max": 48,
+   "min": 48,
    "name": "Norvan Tank Women's",
    "price": 80,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-tank",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/norvan-tank"
   },
   "X000006482": {
    "colours": [
@@ -81,16 +80,15 @@
    "low_d": "2026-12-03",
    "low_max": 40,
    "low_max_d": "2026-12-03",
-   "max": 80,
-   "min": 80,
+   "max": 40,
+   "min": 40,
    "name": "Taema Crew Neck Shirt LS Women's",
    "price": 80,
    "seen": [
     "Black Heather"
    ],
    "since": "2026-12-03",
-   "slug": "womens/taema-crew-neck-shirt-ls",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/taema-crew-neck-shirt-ls"
   },
   "X000006917": {
    "colours": [
@@ -126,16 +124,15 @@
    "low_d": "2026-12-03",
    "low_max": 30,
    "low_max_d": "2026-12-03",
-   "max": 60,
-   "min": 60,
+   "max": 30,
+   "min": 30,
    "name": "Taema Tank Women's",
    "price": 60,
    "seen": [
     "Atmos Heather"
    ],
    "since": "2026-12-03",
-   "slug": "womens/taema-tank",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/taema-tank"
   },
   "X000007258": {
    "colours": [
@@ -171,16 +168,15 @@
    "low_d": "2026-12-03",
    "low_max": 45,
    "low_max_d": "2026-12-03",
-   "max": 90,
-   "min": 90,
+   "max": 45,
+   "min": 45,
    "name": "Taema Hoody Women's",
    "price": 90,
    "seen": [
     "Black Heather"
    ],
    "since": "2026-12-03",
-   "slug": "womens/taema-hoody",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/taema-hoody"
   },
   "X000007326": {
    "colours": [
@@ -194,8 +190,8 @@
    "low_d": "2026-11-24",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 84,
+   "min": 84,
    "name": "Rho Hoody Women's",
    "price": 120,
    "seen": [
@@ -203,8 +199,7 @@
     "Vitality"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-hoody",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/rho-hoody"
   },
   "X000007420": {
    "colours": [
@@ -219,8 +214,8 @@
    "low_d": "2026-12-03",
    "low_max": 245,
    "low_max_d": "2026-12-03",
-   "max": 350,
-   "min": 350,
+   "max": 245,
+   "min": 245,
    "name": "Khara Pant Women's",
    "price": 350,
    "seen": [
@@ -228,8 +223,7 @@
     "Sable"
    ],
    "since": "2026-12-03",
-   "slug": "womens/khara-pant",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/khara-pant"
   },
   "X000007423": {
    "colours": [
@@ -289,16 +283,15 @@
    "low_d": "2026-12-03",
    "low_max": 180,
    "low_max_d": "2026-12-03",
-   "max": 300,
-   "min": 300,
+   "max": 180,
+   "min": 180,
    "name": "Belfry Pant Women's",
    "price": 300,
    "seen": [
     "Black"
    ],
    "since": "2026-12-03",
-   "slug": "womens/belfry-pant",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/belfry-pant"
   },
   "X000007688": {
    "colours": [
@@ -313,8 +306,8 @@
    "low_d": "2026-11-23",
    "low_max": 32,
    "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
+   "max": 40,
+   "min": 40,
    "name": "Silene Tank Women's",
    "price": 80,
    "seen": [
@@ -322,8 +315,7 @@
     "Black Heather"
    ],
    "since": "2026-11-20",
-   "slug": "womens/silene-tank",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/silene-tank"
   },
   "X000007692": {
    "colours": [
@@ -337,16 +329,15 @@
    "low_d": "2026-11-23",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 84,
+   "min": 84,
    "name": "Silene Crew Shirt SS Women's",
    "price": 120,
    "seen": [
     "Black Heather"
    ],
    "since": "2026-11-20",
-   "slug": "womens/silene-crew-shirt-ss",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/silene-crew-shirt-ss"
   },
   "X000007696": {
    "colours": [
@@ -431,16 +422,15 @@
    "low_d": "2026-12-03",
    "low_max": 49,
    "low_max_d": "2026-12-03",
-   "max": 70,
-   "min": 70,
+   "max": 49,
+   "min": 49,
    "name": "Kragg Cotton Little Bird Crew Shirt SS Women's",
    "price": 70,
    "seen": [
     "Blaze"
    ],
    "since": "2026-12-03",
-   "slug": "womens/kragg-cotton-little-bird-crew-neck-shirt-ss-8468",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/kragg-cotton-little-bird-crew-neck-shirt-ss-8468"
   },
   "X000008473": {
    "colours": [
@@ -454,16 +444,15 @@
    "low_d": "2026-11-24",
    "low_max": 100.8,
    "low_max_d": "2026-11-27",
-   "max": 180,
-   "min": 180,
+   "max": 126,
+   "min": 126,
    "name": "Rho Hybrid Insulated Bottom Women's",
    "price": 180,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rho-hybrid-insulated-bottom-8473",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/rho-hybrid-insulated-bottom-8473"
   },
   "X000008474": {
    "colours": [
@@ -477,8 +466,8 @@
    "low_d": "2026-11-23",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 72,
+   "min": 72,
    "name": "Satoro Merino Wool Crew Neck LS Women's",
    "price": 120,
    "seen": [
@@ -486,8 +475,7 @@
     "Dynasty"
    ],
    "since": "2026-11-20",
-   "slug": "womens/satoro-merino-wool-crew-neck-ls-8474",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/satoro-merino-wool-crew-neck-ls-8474"
   },
   "X000008485": {
    "colours": [
@@ -678,16 +666,15 @@
    "low_d": "2026-11-24",
    "low_max": 112,
    "low_max_d": "2026-11-27",
-   "max": 200,
-   "min": 200,
+   "max": 140,
+   "min": 140,
    "name": "Aestas Crew Neck Pullover Women's",
    "price": 200,
    "seen": [
     "Black/Multi"
    ],
    "since": "2026-11-20",
-   "slug": "womens/aestas-crew-neck-pullover-9053",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/aestas-crew-neck-pullover-9053"
   },
   "X000009096": {
    "colours": [
@@ -701,8 +688,8 @@
    "low_d": "2026-11-23",
    "low_max": 240,
    "low_max_d": "2026-11-27",
-   "max": 600,
-   "min": 600,
+   "max": 360,
+   "min": 360,
    "name": "Beta Coat Women's",
    "price": 600,
    "seen": [
@@ -710,8 +697,7 @@
     "Nightscape"
    ],
    "since": "2026-11-20",
-   "slug": "womens/beta-coat-9096",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/beta-coat-9096"
   },
   "X000009097": {
    "colours": [
@@ -725,16 +711,15 @@
    "low_d": "2026-12-03",
    "low_max": 375,
    "low_max_d": "2026-12-03",
-   "max": 750,
-   "min": 750,
+   "max": 375,
+   "min": 375,
    "name": "Liatris Long Coat Women's",
    "price": 750,
    "seen": [
     "Black"
    ],
    "since": "2026-12-03",
-   "slug": "womens/liatris-long-coat-9097",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/liatris-long-coat-9097"
   },
   "X000009110": {
    "colours": [
@@ -960,8 +945,8 @@
    "low_d": "2026-11-23",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 84,
+   "min": 84,
    "name": "Satoro Merino Wool Bottom Women's",
    "price": 120,
    "seen": [
@@ -969,8 +954,7 @@
     "Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "womens/satoro-merino-wool-bottom-9321",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/satoro-merino-wool-bottom-9321"
   },
   "X000009463": {
    "colours": [
@@ -1033,8 +1017,8 @@
    "low_d": "2026-12-03",
    "low_max": 420,
    "low_max_d": "2026-12-03",
-   "max": 600,
-   "min": 600,
+   "max": 420,
+   "min": 420,
    "name": "Limina Softshell Jacket Women's",
    "price": 600,
    "seen": [
@@ -1042,8 +1026,7 @@
     "Lt Gnosis"
    ],
    "since": "2026-12-03",
-   "slug": "womens/limina-softshell-jacket-9475",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/limina-softshell-jacket-9475"
   },
   "X000009477": {
    "colours": [
@@ -1179,8 +1162,8 @@
    "low_d": "2026-11-23",
    "low_max": 50.4,
    "low_max_d": "2026-11-27",
-   "max": 90,
-   "min": 90,
+   "max": 63,
+   "min": 63,
    "name": "Lana Merino Wool Crew Shirt SS Women's",
    "price": 90,
    "seen": [
@@ -1189,8 +1172,7 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "womens/lana-merino-wool-crew-shirt-ss-9495",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/lana-merino-wool-crew-shirt-ss-9495"
   },
   "X000009496": {
    "colours": [
@@ -1205,8 +1187,8 @@
    "low_d": "2026-11-23",
    "low_max": 44.8,
    "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
+   "max": 56,
+   "min": 56,
    "name": "Lana Merino Wool Tank Women's",
    "price": 80,
    "seen": [
@@ -1214,8 +1196,7 @@
     "Moonstone"
    ],
    "since": "2026-11-20",
-   "slug": "womens/lana-merino-wool-tank-9496",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/lana-merino-wool-tank-9496"
   },
   "X000009498": {
    "colours": [
@@ -1230,8 +1211,8 @@
    "low_d": "2026-11-23",
    "low_max": 56,
    "low_max_d": "2026-11-27",
-   "max": 100,
-   "min": 100,
+   "max": 70,
+   "min": 70,
    "name": "Sima Shirt SS Women's",
    "price": 100,
    "seen": [
@@ -1239,8 +1220,7 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sima-shirt-ss-9498",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/sima-shirt-ss-9498"
   },
   "X000009502": {
    "colours": [
@@ -1304,16 +1284,15 @@
    "low_d": "2026-12-03",
    "low_max": 245,
    "low_max_d": "2026-12-03",
-   "max": 350,
-   "min": 350,
+   "max": 245,
+   "min": 245,
    "name": "Psiphon Hoody Women's",
    "price": 350,
    "seen": [
     "Black / Graphite"
    ],
    "since": "2026-12-03",
-   "slug": "womens/psiphon-hoody-9515",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/psiphon-hoody-9515"
   },
   "X000009519": {
    "colours": [
@@ -1327,16 +1306,15 @@
    "low_d": "2026-12-03",
    "low_max": 72,
    "low_max_d": "2026-12-03",
-   "max": 120,
-   "min": 120,
+   "max": 72,
+   "min": 72,
    "name": "Kragg Cotton Short 9\" Women's",
    "price": 120,
    "seen": [
     "Black"
    ],
    "since": "2026-12-03",
-   "slug": "womens/kragg-cotton-short-9-9519",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/kragg-cotton-short-9-9519"
   },
   "X000009527": {
    "colours": [
@@ -1707,8 +1685,8 @@
    "low_d": "2026-11-23",
    "low_max": 120,
    "low_max_d": "2026-11-27",
-   "max": 250,
-   "min": 250,
+   "max": 125,
+   "min": 125,
    "name": "Vertex Alpine GTX Shoe Women's",
    "price": 250,
    "seen": [
@@ -1717,8 +1695,7 @@
     "Black / Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/vertex-alpine-gtx-shoe-9603",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/vertex-alpine-gtx-shoe-9603"
   },
   "X000009613": {
    "colours": [
@@ -1758,8 +1735,8 @@
    "low_d": "2026-11-23",
    "low_max": 76,
    "low_max_d": "2026-11-27",
-   "max": 190,
-   "min": 190,
+   "max": 95,
+   "min": 95,
    "name": "Vertex Speed Shoe Women's",
    "price": 190,
    "seen": [
@@ -1768,8 +1745,7 @@
     "Forage/Luminary"
    ],
    "since": "2026-11-20",
-   "slug": "womens/vertex-speed-shoe-9619",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/vertex-speed-shoe-9619"
   },
   "X000009636": {
    "colours": [
@@ -2082,8 +2058,8 @@
    "low_d": "2026-11-23",
    "low_max": 252,
    "low_max_d": "2026-11-27",
-   "max": 450,
-   "min": 450,
+   "max": 315,
+   "min": 315,
    "name": "Gamma MX Coat Women's",
    "price": 450,
    "seen": [
@@ -2091,8 +2067,7 @@
     "Carob"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-mx-coat-9851",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/gamma-mx-coat-9851"
   },
   "X000009856": {
    "colours": [
@@ -2106,16 +2081,15 @@
    "low_d": "2026-12-03",
    "low_max": 560,
    "low_max_d": "2026-12-03",
-   "max": 800,
-   "min": 800,
+   "max": 560,
+   "min": 560,
    "name": "Rush Jacket Women's",
    "price": 800,
    "seen": [
     "Graphite / Black"
    ],
    "since": "2026-12-03",
-   "slug": "womens/rush-jacket-9856",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/rush-jacket-9856"
   },
   "X000009862": {
    "colours": [
@@ -2129,16 +2103,15 @@
    "low_d": "2026-12-03",
    "low_max": 630,
    "low_max_d": "2026-12-03",
-   "max": 900,
-   "min": 900,
+   "max": 630,
+   "min": 630,
    "name": "Incendia Jacket Women's",
    "price": 900,
    "seen": [
     "Solitude / Arctic Silk"
    ],
    "since": "2026-12-03",
-   "slug": "womens/incendia-jacket-9862",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/incendia-jacket-9862"
   },
   "X000009863": {
    "colours": [
@@ -2391,16 +2364,15 @@
    "low_d": "2026-11-23",
    "low_max": 448,
    "low_max_d": "2026-11-27",
-   "max": 800,
-   "min": 800,
+   "max": 560,
+   "min": 560,
    "name": "Patera Parka Women's",
    "price": 800,
    "seen": [
     "Solitude"
    ],
    "since": "2026-11-20",
-   "slug": "womens/patera-parka-9949",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/patera-parka-9949"
   },
   "X000009958": {
    "colours": [
@@ -2415,8 +2387,8 @@
    "low_d": "2026-12-03",
    "low_max": 720,
    "low_max_d": "2026-12-03",
-   "max": 1200,
-   "min": 1200,
+   "max": 720,
+   "min": 720,
    "name": "Decca Down Bomber Women's",
    "price": 1200,
    "seen": [
@@ -2424,8 +2396,7 @@
     "Matsu"
    ],
    "since": "2026-12-03",
-   "slug": "womens/decca-down-bomber-9958",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/decca-down-bomber-9958"
   },
   "X000009967": {
    "colours": [
@@ -2488,8 +2459,8 @@
    "low_d": "2026-11-23",
    "low_max": 123.2,
    "low_max_d": "2026-11-27",
-   "max": 220,
-   "min": 220,
+   "max": 154,
+   "min": 154,
    "name": "Konseal GTX Shoe Women's",
    "price": 220,
    "seen": [
@@ -2497,8 +2468,7 @@
     "Void/Cloud"
    ],
    "since": "2026-11-20",
-   "slug": "womens/konseal-gtx-shoe-9972",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/konseal-gtx-shoe-9972"
   },
   "X000010020": {
    "colours": [
@@ -2512,16 +2482,15 @@
    "low_d": "2026-12-03",
    "low_max": 400,
    "low_max_d": "2026-12-03",
-   "max": 500,
-   "min": 500,
+   "max": 400,
+   "min": 400,
    "name": "Beta SL Jacket Women's",
    "price": 500,
    "seen": [
     "Solitude"
    ],
    "since": "2026-12-03",
-   "slug": "womens/beta-sl-jacket-0020",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/beta-sl-jacket-0020"
   },
   "X000010031": {
    "colours": [
@@ -2536,8 +2505,8 @@
    "low_d": "2026-11-23",
    "low_max": 96,
    "low_max_d": "2026-11-27",
-   "max": 200,
-   "min": 200,
+   "max": 120,
+   "min": 120,
    "name": "Kopec Mid GTX Boot Women's",
    "price": 200,
    "seen": [
@@ -2545,8 +2514,7 @@
     "Velocity/Lt Black Sapphire"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kopec-mid-gtx-boot-0031",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/kopec-mid-gtx-boot-0031"
   },
   "X000010033": {
    "colours": [
@@ -2749,8 +2717,8 @@
    "low_d": "2026-12-03",
    "low_max": 280,
    "low_max_d": "2026-12-03",
-   "max": 400,
-   "min": 400,
+   "max": 280,
+   "min": 280,
    "name": "Sonii MX Jacket Women's",
    "price": 400,
    "seen": [
@@ -2759,8 +2727,7 @@
     "Mongoose"
    ],
    "since": "2026-12-03",
-   "slug": "womens/sonii-mx-jacket-0088",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/sonii-mx-jacket-0088"
   },
   "X000010110": {
    "colours": [
@@ -2905,8 +2872,8 @@
    "low_d": "2026-12-03",
    "low_max": 270,
    "low_max_d": "2026-12-03",
-   "max": 450,
-   "min": 450,
+   "max": 270,
+   "min": 270,
    "name": "Diantric SL Dress Women's",
    "price": 450,
    "seen": [
@@ -2914,8 +2881,7 @@
     "Dark Cocoon"
    ],
    "since": "2026-12-03",
-   "slug": "womens/diantric-sl-dress-0171",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/diantric-sl-dress-0171"
   },
   "X000010181": {
    "colours": [
@@ -3110,16 +3076,15 @@
    "low_d": "2026-11-24",
    "low_max": 28.8,
    "low_max_d": "2026-11-27",
-   "max": 60,
-   "min": 60,
+   "max": 36,
+   "min": 36,
    "name": "Rula Tank Women's",
    "price": 60,
    "seen": [
     "Reef"
    ],
    "since": "2026-11-20",
-   "slug": "womens/rula-tank-0227",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/rula-tank-0227"
   },
   "X000010230": {
    "colours": [
@@ -3133,16 +3098,15 @@
    "low_d": "2026-12-03",
    "low_max": 70,
    "low_max_d": "2026-12-03",
-   "max": 100,
-   "min": 100,
+   "max": 70,
+   "min": 70,
    "name": "Silene Short 6\" Women's",
    "price": 100,
    "seen": [
     "Sea Salt"
    ],
    "since": "2026-12-03",
-   "slug": "womens/silene-short-6-0230",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/silene-short-6-0230"
   },
   "X000010232": {
    "colours": [
@@ -3178,16 +3142,15 @@
    "low_d": "2026-11-23",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 84,
+   "min": 84,
    "name": "Norvan 2-in-1 Short 5\" Women's",
    "price": 120,
    "seen": [
     "Moondrop"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-2-in-1-short-5-0236",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/norvan-2-in-1-short-5-0236"
   },
   "X000010237": {
    "colours": [
@@ -3201,16 +3164,15 @@
    "low_d": "2026-11-23",
    "low_max": 100.8,
    "low_max_d": "2026-11-27",
-   "max": 180,
-   "min": 180,
+   "max": 126,
+   "min": 126,
    "name": "Norvan Pant Women's",
    "price": 180,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/norvan-pant-0237",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/norvan-pant-0237"
   },
   "X000010240": {
    "colours": [
@@ -3224,16 +3186,15 @@
    "low_d": "2026-11-23",
    "low_max": 100.8,
    "low_max_d": "2026-11-27",
-   "max": 180,
-   "min": 180,
+   "max": 126,
+   "min": 126,
    "name": "Clarkia SL Cotton Overshirt Women's",
    "price": 180,
    "seen": [
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "womens/clarkia-sl-cotton-overshirt-0240",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/clarkia-sl-cotton-overshirt-0240"
   },
   "X000010248": {
    "colours": [
@@ -3247,16 +3208,15 @@
    "low_d": "2026-11-24",
    "low_max": 44.8,
    "low_max_d": "2026-11-27",
-   "max": 80,
-   "min": 80,
+   "max": 56,
+   "min": 56,
    "name": "Sunna Speed Bird Crew Shirt SS Women's",
    "price": 80,
    "seen": [
     "Alpine Blue"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sunna-speed-bird-crew-shirt-ss-0248",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/sunna-speed-bird-crew-shirt-ss-0248"
   },
   "X000010251": {
    "colours": [
@@ -3271,8 +3231,8 @@
    "low_d": "2026-11-24",
    "low_max": 89.6,
    "low_max_d": "2026-11-27",
-   "max": 160,
-   "min": 160,
+   "max": 112,
+   "min": 112,
    "name": "Olia Shirt LS Women's",
    "price": 160,
    "seen": [
@@ -3280,8 +3240,7 @@
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "womens/olia-shirt-ls-0251",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/olia-shirt-ls-0251"
   },
   "X000010253": {
    "colours": [
@@ -3296,8 +3255,8 @@
    "low_d": "2026-11-23",
    "low_max": 78.4,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 98,
+   "min": 98,
    "name": "Olia Shirt SS Women's",
    "price": 140,
    "seen": [
@@ -3305,8 +3264,7 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/olia-shirt-ss-0253",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/olia-shirt-ss-0253"
   },
   "X000010260": {
    "colours": [
@@ -3321,8 +3279,8 @@
    "low_d": "2026-11-24",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 84,
+   "min": 84,
    "name": "Emblem Fleece Crew Women's",
    "price": 120,
    "seen": [
@@ -3331,8 +3289,7 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/emblem-fleece-crew-0260",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/emblem-fleece-crew-0260"
   },
   "X000010261": {
    "colours": [
@@ -3346,16 +3303,15 @@
    "low_d": "2026-12-03",
    "low_max": 98,
    "low_max_d": "2026-12-03",
-   "max": 140,
-   "min": 140,
+   "max": 98,
+   "min": 98,
    "name": "Emblem Fleece Full Zip Crop Hoody Women's",
    "price": 140,
    "seen": [
     "Arctic Silk"
    ],
    "since": "2026-12-03",
-   "slug": "womens/emblem-fleece-full-zip-crop-hoody-0261",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/emblem-fleece-full-zip-crop-hoody-0261"
   },
   "X000010265": {
    "colours": [
@@ -3369,16 +3325,15 @@
    "low_d": "2026-11-23",
    "low_max": 168,
    "low_max_d": "2026-11-27",
-   "max": 300,
-   "min": 300,
+   "max": 210,
+   "min": 210,
    "name": "Sonii Utility Jacket Women's",
    "price": 300,
    "seen": [
     "Habitat"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sonii-utility-jacket-0265",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/sonii-utility-jacket-0265"
   },
   "X000010266": {
    "colours": [
@@ -3392,8 +3347,8 @@
    "low_d": "2026-11-23",
    "low_max": 134.4,
    "low_max_d": "2026-11-27",
-   "max": 240,
-   "min": 240,
+   "max": 168,
+   "min": 168,
    "name": "Sonii Utility Vest Women's",
    "price": 240,
    "seen": [
@@ -3401,8 +3356,7 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sonii-utility-vest-0266",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/sonii-utility-vest-0266"
   },
   "X000010268": {
    "colours": [
@@ -3661,16 +3615,15 @@
    "low_d": "2026-12-03",
    "low_max": 700,
    "low_max_d": "2026-12-03",
-   "max": 1000,
-   "min": 1000,
+   "max": 700,
+   "min": 700,
    "name": "Nitra Trench Coat Women's",
    "price": 1000,
    "seen": [
     "Lt Gnosis"
    ],
    "since": "2026-12-03",
-   "slug": "womens/nitra-trench-coat-0311",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/nitra-trench-coat-0311"
   },
   "X000010312": {
    "colours": [
@@ -3685,8 +3638,8 @@
    "low_d": "2026-12-03",
    "low_max": 560,
    "low_max_d": "2026-12-03",
-   "max": 800,
-   "min": 800,
+   "max": 560,
+   "min": 560,
    "name": "Nitra SL Trench Coat Women's",
    "price": 800,
    "seen": [
@@ -3694,8 +3647,7 @@
     "Relic"
    ],
    "since": "2026-12-03",
-   "slug": "womens/nitra-sl-trench-coat-0312",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/nitra-sl-trench-coat-0312"
   },
   "X000010316": {
    "colours": [
@@ -3731,16 +3683,15 @@
    "low_d": "2026-11-23",
    "low_max": 192,
    "low_max_d": "2026-11-27",
-   "max": 400,
-   "min": 400,
+   "max": 240,
+   "min": 240,
    "name": "Alpha SL Pant Women's",
    "price": 400,
    "seen": [
     "Euphoria"
    ],
    "since": "2026-11-20",
-   "slug": "womens/alpha-sl-pant-0323",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/alpha-sl-pant-0323"
   },
   "X000010338": {
    "colours": [
@@ -3944,16 +3895,15 @@
    "low_d": "2026-11-23",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 84,
+   "min": 84,
    "name": "Gamma Short 9\" Women's",
    "price": 120,
    "seen": [
     "Black"
    ],
    "since": "2026-11-20",
-   "slug": "womens/gamma-short-9-0367",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/gamma-short-9-0367"
   },
   "X000010385": {
    "colours": [
@@ -4201,8 +4151,8 @@
    "low_d": "2026-12-03",
    "low_max": 70,
    "low_max_d": "2026-12-03",
-   "max": 100,
-   "min": 100,
+   "max": 70,
+   "min": 70,
    "name": "Subida SS Tee Women's",
    "price": 100,
    "seen": [
@@ -4210,8 +4160,7 @@
     "Mallow"
    ],
    "since": "2026-12-03",
-   "slug": "womens/subida-ss-tee-0443",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/subida-ss-tee-0443"
   },
   "X000010457": {
    "colours": [
@@ -4270,8 +4219,8 @@
    "low_d": "2026-11-24",
    "low_max": 78.4,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 98,
+   "min": 98,
    "name": "Kragg Aura Shoe Women's",
    "price": 140,
    "seen": [
@@ -4279,8 +4228,7 @@
     "Stone Red LT/Stone Red LT"
    ],
    "since": "2026-11-20",
-   "slug": "womens/kragg-aura-shoe-0503",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/kragg-aura-shoe-0503"
   },
   "X000010505": {
    "colours": [
@@ -4365,16 +4313,15 @@
    "low_d": "2026-12-03",
    "low_max": 450,
    "low_max_d": "2026-12-03",
-   "max": 750,
-   "min": 750,
+   "max": 450,
+   "min": 450,
    "name": "Sentinel Jacket Women's",
    "price": 750,
    "seen": [
     "Midnight Frost"
    ],
    "since": "2026-12-03",
-   "slug": "womens/sentinel-jacket-0539",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/sentinel-jacket-0539"
   },
   "X000010551": {
    "colours": [
@@ -4586,16 +4533,15 @@
    "low_d": "2026-12-03",
    "low_max": 98,
    "low_max_d": "2026-12-03",
-   "max": 140,
-   "min": 140,
+   "max": 98,
+   "min": 98,
    "name": "Emblem Fleece Hoody Women's",
    "price": 140,
    "seen": [
     "Mongoose"
    ],
    "since": "2026-12-03",
-   "slug": "womens/emblem-fleece-hoody-0740",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/emblem-fleece-hoody-0740"
   },
   "X000010868": {
    "colours": [
@@ -4631,16 +4577,15 @@
    "low_d": "2026-12-03",
    "low_max": 400,
    "low_max_d": "2026-12-03",
-   "max": 500,
-   "min": 500,
+   "max": 400,
+   "min": 400,
    "name": "Beta SL Jacket Women's",
    "price": 500,
    "seen": [
     "Solitude"
    ],
    "since": "2026-12-03",
-   "slug": "womens/beta-sl-jacket-0881",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/beta-sl-jacket-0881"
   },
   "X000010896": {
    "colours": [
@@ -4676,16 +4621,15 @@
    "low_d": "2026-12-03",
    "low_max": 182,
    "low_max_d": "2026-12-03",
-   "max": 260,
-   "min": 260,
+   "max": 182,
+   "min": 182,
    "name": "Gamma Lightweight Hoody Women's",
    "price": 260,
    "seen": [
     "Larch"
    ],
    "since": "2026-12-03",
-   "slug": "womens/gamma-lightweight-hoody-0924",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/gamma-lightweight-hoody-0924"
   },
   "X000010932": {
    "colours": [
@@ -4813,8 +4757,8 @@
    "low_d": "2026-11-23",
    "low_max": 78.4,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 98,
+   "min": 98,
    "name": "Sonii SL Skort 4\" Women's",
    "price": 140,
    "seen": [
@@ -4822,8 +4766,7 @@
     "Moondrop"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sonii-sl-skort-4-1121",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/sonii-sl-skort-4-1121"
   },
   "X000011122": {
    "colours": [
@@ -4837,8 +4780,8 @@
    "low_d": "2026-11-23",
    "low_max": 78.4,
    "low_max_d": "2026-11-27",
-   "max": 140,
-   "min": 140,
+   "max": 98,
+   "min": 98,
    "name": "Sonii SL Utility Short 10\" Women's",
    "price": 140,
    "seen": [
@@ -4846,8 +4789,7 @@
     "Sea Salt"
    ],
    "since": "2026-11-20",
-   "slug": "womens/sonii-sl-utility-short-10-1122",
-   "up_since": "2026-12-04T17:52:30+00:00"
+   "slug": "womens/sonii-sl-utility-short-10-1122"
   },
   "X000011285": {
    "colours": [
