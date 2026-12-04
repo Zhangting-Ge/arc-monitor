@@ -4700,8 +4700,8 @@
    "low_d": "2026-12-03",
    "low_max": 560,
    "low_max_d": "2026-12-03",
-   "max": 700,
-   "min": 700,
+   "max": 560,
+   "min": 560,
    "name": "Alpha Jacket Men's",
    "price": 700,
    "seen": [
@@ -4709,8 +4709,7 @@
     "Larch / Dk Grey"
    ],
    "since": "2026-12-03",
-   "slug": "mens/alpha-jacket-0932",
-   "up_since": "2026-12-04T16:42:32+00:00"
+   "slug": "mens/alpha-jacket-0932"
   },
   "X000010939": {
    "colours": [
@@ -4725,8 +4724,8 @@
    "low_d": "2026-12-03",
    "low_max": 168,
    "low_max_d": "2026-12-03",
-   "max": 240,
-   "min": 240,
+   "max": 168,
+   "min": 168,
    "name": "Serratus Pant Men's",
    "price": 240,
    "seen": [
@@ -4734,8 +4733,7 @@
     "Void"
    ],
    "since": "2026-12-03",
-   "slug": "mens/serratous-pant-0939",
-   "up_since": "2026-12-04T16:42:32+00:00"
+   "slug": "mens/serratous-pant-0939"
   },
   "X000010941": {
    "colours": [
@@ -4749,16 +4747,15 @@
    "low_d": "2026-12-03",
    "low_max": 245,
    "low_max_d": "2026-12-03",
-   "max": 350,
-   "min": 350,
+   "max": 245,
+   "min": 245,
    "name": "Serratus Hoody Men's",
    "price": 350,
    "seen": [
     "Void / Cloud"
    ],
    "since": "2026-12-03",
-   "slug": "mens/serratus-hoody-0941",
-   "up_since": "2026-12-04T16:42:32+00:00"
+   "slug": "mens/serratus-hoody-0941"
   },
   "X000010952": {
    "colours": [
@@ -4772,16 +4769,15 @@
    "low_d": "2026-12-03",
    "low_max": 455,
    "low_max_d": "2026-12-03",
-   "max": 650,
-   "min": 650,
+   "max": 455,
+   "min": 455,
    "name": "Ralle Insulated Jacket Men's",
    "price": 650,
    "seen": [
     "Vitality"
    ],
    "since": "2026-12-03",
-   "slug": "mens/ralle-insulated-jacket-0952",
-   "up_since": "2026-12-04T16:42:32+00:00"
+   "slug": "mens/ralle-insulated-jacket-0952"
   },
   "X000011088": {
    "colours": [
@@ -4795,16 +4791,15 @@
    "low_d": "2026-12-03",
    "low_max": 490,
    "low_max_d": "2026-12-03",
-   "max": 700,
-   "min": 700,
+   "max": 490,
+   "min": 490,
    "name": "Voronoi Wool Jacket Men's",
    "price": 700,
    "seen": [
     "Black"
    ],
    "since": "2026-12-03",
-   "slug": "mens/voronoi-wool-jacket-1088",
-   "up_since": "2026-12-04T16:42:32+00:00"
+   "slug": "mens/voronoi-wool-jacket-1088"
   },
   "X000011121": {
    "colours": [
@@ -4867,8 +4862,8 @@
    "low_d": "2026-11-23",
    "low_max": 28,
    "low_max_d": "2026-11-27",
-   "max": 50,
-   "min": 50,
+   "max": 35,
+   "min": 35,
    "name": "Bird Trucker Hat",
    "price": 50,
    "seen": [
@@ -4876,8 +4871,7 @@
     "Tatsu / Forage"
    ],
    "since": "2026-11-20",
-   "slug": "bird-trucker-hat-1285",
-   "up_since": "2026-12-04T16:42:32+00:00"
+   "slug": "bird-trucker-hat-1285"
   }
  },
  "removed": {
