@@ -29,13 +29,15 @@
   "announced": true,
   "items": {
    "outlet:bird-word-toque-0065": {
-    "a": [],
+    "a": [
+     "Alpine Rose / Bliss|NA"
+    ],
     "img": "https://images.arcteryx.com/details/1350x1710/S26-X000010065-Bird-Word-Toque-Alpine-Rose-Bliss-Front.jpg",
     "low": [],
     "name": "Bird Word Toque ",
-    "p": null,
+    "p": 36,
     "pushed_at": "2026-12-07T17:02:33+00:00",
-    "r": null,
+    "r": 60,
     "site": "outlet",
     "slug": "bird-word-toque-0065"
    }
