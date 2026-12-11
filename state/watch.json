@@ -84,13 +84,10 @@
      "Black|L",
      "Black|M",
      "Black|S",
-     "Black|XL",
-     "Black|XS"
+     "Black|XL"
     ],
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011088-Voronoi-Wool-Jacket-Black-Front-View.jpg",
-    "low": [
-     "Black|XS"
-    ],
+    "low": [],
     "name": "Voronoi Wool Jacket Men's",
     "p": 490,
     "r": 700,
