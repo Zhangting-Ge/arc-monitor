@@ -76,6 +76,26 @@
   "rule": "Solano Jacket Void（已买）",
   "sub": "我"
  },
+ "我|816e24401c": {
+  "announced": true,
+  "items": {
+   "main:mens/cerium-hoody-0521": {
+    "a": [],
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Dark-Jade-Front-View.jpg",
+    "low": [],
+    "name": "Cerium Hoody Men's",
+    "p": null,
+    "r": null,
+    "site": "main",
+    "slug": "mens/cerium-hoody-0521"
+   }
+  },
+  "ready_sites": [
+   "main"
+  ],
+  "rule": "Cerium Hoody Dark Jade M",
+  "sub": "我"
+ },
  "我|ecb3a6471b": {
   "announced": true,
   "items": {
