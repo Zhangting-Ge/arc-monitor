@@ -19,6 +19,7 @@ log = logging.getLogger(__name__)
 FAIL_ALERT_AFTER = 3        # 连续失败几次才提醒（避免偶发网络抖动刷屏）
 ANOMALY_HOLD_RUNS = 2       # 商品数量剧变时先忽略几次，持续如此才接受为新基线
 DETAIL_TIME_BUDGET = 300    # 每次运行抓详情页最多花几秒（GitHub job 上限 10 分钟）
+WATCH_MIN_DETAILS = 15      # 关注清单至少保留这么多详情页名额：奥莱进一大批货那天也不能把它挤掉
 PRICE_TIME_BUDGET = 150     # 每个站每次运行查实时价格最多花几秒
 DETAIL_MAX_CONSEC_ERR = 3   # 同一站点详情页连续出错几次就停止本次抓取
 REDISCOUNT_AFTER_HOURS = 24  # 原价卖了至少这么久之后再打折，即使没低过近期最低价也推（黑五后的再次打折）
@@ -631,7 +632,8 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
     try:
         watch_events, initial = process_watch(cfg, state, clients, catalogs, new_ids, now, failures,
                                               deadline=deadline, prefetched=feed_details,
-                                              budget=cfg.max_detail_pages - len(feed_keys))
+                                              budget=max(cfg.max_detail_pages - len(feed_keys),
+                                                         min(WATCH_MIN_DETAILS, cfg.max_detail_pages)))
     except Exception as e:  # noqa: BLE001
         log.exception("关注规则处理出错")
         watch_events, initial = [], {}

@@ -46,27 +46,28 @@ subscribers:
     #     url: https://arcteryx.com/de/en/shop/mens/thorium-jacket-0695
     #     colours: [Black]
     #     sizes: [S]
+    # 正价站和奥莱都盯；有货（新出现）、补货、降价都推送，专注模式下也会弹
     watch:
-      # Bird Word Toque 很抢手：奥莱上任何颜色（包括以后新上的货号）、补货、降价都推送
-      - name: Bird Word Toque（奥莱，任何颜色）
-        site: outlet
-        keywords: [Bird Word Toque]
-      # 12-03 在奥莱买的三件（可能退掉、等折上折再买）：只在降价时推送，补货不推；日报里能看到还剩哪些尺码
-      # 正价站 Cerium Hoody：Dark Jade M 码有货、补货、降价时推送
-      - name: Cerium Hoody Dark Jade M
-        url: https://arcteryx.com/de/en/shop/mens/cerium-hoody-0521
-        colours: [Dark Jade]
+      - name: Cerium Hoody M（Dark Jade / 黑 / 蓝黑）
+        keywords: [Cerium Hoody]
+        gender: mens
+        colours: [Dark Jade, Black, Black Sapphire]
         sizes: [M]
-      - name: Solano Jacket Void（已买）
-        price_only: true
-        url: https://outlet.arcteryx.com/de/en/shop/mens/solano-jacket-0896
-        colours: [Void]
-      - name: Atom SL Jacket（已买）
-        price_only: true
-        url: https://outlet.arcteryx.com/de/en/shop/mens/atom-sl-jacket-0282
-      - name: Voronoi Wool Jacket（已买）
-        price_only: true
-        url: https://outlet.arcteryx.com/de/en/shop/mens/voronoi-wool-jacket-1088
+      - name: Cerium Jacket M（黑 / 蓝黑）
+        keywords: [Cerium Jacket]
+        gender: mens
+        colours: [Black, Black Sapphire]
+        sizes: [M]
+      - name: Cerium Vest M（黑 / 蓝黑）
+        keywords: [Cerium Vest]
+        gender: mens
+        colours: [Black, Black Sapphire]
+        sizes: [M]
+      - name: Grotto Toque（Black / Void、Solitude / Void）
+        keywords: [Grotto Toque]
+        colours: [Black / Void, Solitude / Void]
+      - name: Bird Head Toque（所有颜色）
+        keywords: [Bird Head Toque]
 
   # ---------------- 朋友：去掉下面每行开头的 "# " 启用，并添加同名 Secret ----------------
   # - name: 朋友A
