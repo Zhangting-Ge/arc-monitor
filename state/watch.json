@@ -87,13 +87,17 @@
   "announced": true,
   "items": {
    "main:mens/cerium-jacket-0579": {
-    "a": [],
+    "a": [
+     "Black|M"
+    ],
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010579-Cerium-Jacket-Black-Sapphire-Front-View.jpg",
-    "low": [],
+    "low": [
+     "Black|M"
+    ],
     "name": "Cerium Jacket Men's",
-    "p": null,
+    "p": 380,
     "pushed_at": "2026-12-14T21:12:32+00:00",
-    "r": null,
+    "r": 380,
     "site": "main",
     "slug": "mens/cerium-jacket-0579"
    }
