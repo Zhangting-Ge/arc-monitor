@@ -842,6 +842,35 @@ def test_skip_types_and_popular_series():
     assert "另有 6 款是短袖、裤子或不在关注系列，没推" in body
 
 
+def test_quick_watch_catches_restock_between_runs():
+    """2026-12-14：Cerium Jacket 黑 M 补货不到 10 分钟就没了。完整检查之间的快速复查要能发现补货并推送，
+    之后的完整检查不重复推。"""
+    from arcmon.config import WatchRule
+    from arcmon.monitor import quick_watch
+    M = "arcteryx.com"
+    slug = "mens/gamma-mx-hoody-8485"
+    cfg, sdir = _no_url_rules()
+    me = next(s for s in cfg.subscribers if s.name == "我")
+    me.watch = [WatchRule(name="快速", sites=["main"], keywords=["Gamma MX Hoody"], gender="mens",
+                          colours=["Black"], sizes=["M"], rid="quick1")]
+    site = FakeSite()
+    site.stock_override[(M, slug, "Black", "M")] = "OutOfStock"
+    cfg, sdir, site, t = _baseline(cfg, sdir, site=site, runs=2)
+    site.stock_override[(M, slug, "Black", "M")] = "LowStock"
+    st = State(sdir)
+    b = Bark(dry_run=True)
+    site.requests.clear()
+    n = quick_watch(cfg, st, site, b, now=t + timedelta(minutes=2))
+    st.save()
+    titles = [p.title for w, p in b.sent if w == "我"]
+    assert n >= 1 and any("补货" in x for x in titles), titles
+    assert "（库存紧张）" in "\n".join(p.body for w, p in b.sent)
+    assert not any("getProductListingPage" in u for u in site.requests)       # 不抓列表，只抓详情
+    assert sum("/_next/data/" in u for u in site.requests) <= 6           # 只有关注清单的几个商品
+    sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=10))
+    assert not any("补货" in p.title for w, p in sent), [p.title for w, p in sent]
+
+
 def test_config_checks():
     from arcmon.config import ConfigError, load_config
     d = tempfile.mkdtemp()

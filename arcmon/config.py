@@ -241,6 +241,7 @@ class Config:
     max_detail_pages: int
     subscribers: list[Subscriber]
     price_checks_per_run: int = 80
+    quick_watch_minutes: float = 0   # >0：每次运行完后，在同一个任务里每隔这么多分钟再单独查一次关注清单
 
     def price_scope(self, site: str) -> list[Feed]:
         """哪些人关心这个站的价格变化（降价 / 全场打折）。"""
@@ -354,4 +355,5 @@ def load_config(path: str = "config.yaml") -> Config:
         max_detail_pages=int(raw.get("max_detail_pages", 40)),
         subscribers=subs,
         price_checks_per_run=max(0, int(raw.get("price_checks_per_run", 80))),
+        quick_watch_minutes=max(0.0, float(raw.get("quick_watch_minutes") or 0)),
     )

@@ -24,7 +24,7 @@ concurrency:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12   # 完整检查约 2 分钟，之后还会在同一个任务里快速复查关注清单到第 8 分钟左右
     steps:
       - uses: actions/checkout@v5
 

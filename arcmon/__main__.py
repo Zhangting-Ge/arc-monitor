@@ -1,5 +1,5 @@
 """用法：
-    python -m arcmon run      # 抓取、对比、推送（GitHub Actions 每 10 分钟跑一次）
+    python -m arcmon run      # 抓取、对比、推送（GitHub Actions 每 10 分钟跑一次；之后按 quick_watch_minutes 复查关注清单）
     python -m arcmon digest   # 发每日汇总
     python -m arcmon test     # 连接测试：确认能抓到数据、Bark 能收到
 加 --dry-run 只打印不推送。
@@ -12,7 +12,7 @@ import sys
 
 from .config import ConfigError, load_config
 from .fetch import Http
-from .monitor import digest, run, selftest
+from .monitor import digest, run_with_quick_watch, selftest
 from .notify import Bark
 from .state import State
 
@@ -40,7 +40,7 @@ def main(argv=None) -> int:
     if a.mode == "digest":
         digest(cfg, state, bark)
         return 0
-    run(cfg, state, Http(), bark)
+    run_with_quick_watch(cfg, state, Http(), bark)
     return 0
 
 

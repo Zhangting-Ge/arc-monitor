@@ -708,6 +708,60 @@ def run(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None
     return summary
 
 
+# ======================= 关注清单快速复查 =======================
+def quick_watch(cfg: Config, state: State, http, bark: Bark, now: datetime | None = None) -> int:
+    """只查关注清单：用上次保存的商品列表找到目标商品，抓详情页，有补货 / 降价就推。
+
+    热门尺码补货常常只有一两件，几分钟就被买走（2026-12-14 Cerium Jacket 黑 M 补货不到 10 分钟就没了），
+    所以在 10 分钟一次的完整检查之间，再穿插几次只看关注清单的轻量检查（每次只抓几个详情页）。
+    """
+    now = now or _now()
+    clients = {s: SiteClient(http, s, cfg.country, cfg.language,
+                             build_id=(state.meta.get("build_id") or {}).get(s)) for s in cfg.sites}
+    catalogs = {s: ((state.get_catalog(s) or {}).get("products")) for s in cfg.sites}
+    failures: dict[str, str] = {}
+    try:
+        events, initial = process_watch(cfg, state, clients, catalogs, set(), now, failures,
+                                        deadline=time.monotonic() + 90, budget=WATCH_MIN_DETAILS)
+    except Exception:  # noqa: BLE001
+        log.exception("快速复查关注清单出错")
+        return 0
+    for sub in cfg.subscribers:
+        if initial.get(sub.name):
+            bark.send(sub, initial_push(initial[sub.name]))
+        mine = [e for e in events if e["sub"] == sub.name and e["type"] != "watch_soldout" and not e.get("quiet")]
+        for p in watch_pushes(mine):
+            bark.send(sub, p)
+    state.meta["build_id"] = {**(state.meta.get("build_id") or {}),
+                              **{s: c.build_id for s, c in clients.items() if c.build_id}}
+    state.log_events(events)
+    log.info("快速复查关注清单：%d 个事件%s", len(events), f"，失败 {failures}" if failures else "")
+    return len(events)
+
+
+def run_with_quick_watch(cfg: Config, state: State, http, bark: Bark, window_minutes: float = 8.0) -> dict:
+    """完整检查一次，然后在同一个任务里每隔 quick_watch_minutes 分钟复查关注清单，
+    到 window_minutes（从开始算）为止，给下一次 10 分钟的完整检查留出空档。"""
+    start = time.monotonic()
+    summary = run(cfg, state, http, bark)
+    step = cfg.quick_watch_minutes * 60
+    if step <= 0 or not any(sub.watch for sub in cfg.subscribers):
+        return summary
+    k = 1
+    while True:
+        at = start + k * step
+        if at > start + window_minutes * 60:
+            break
+        k += 1
+        wait = at - time.monotonic()
+        if wait < 20:          # 完整检查本身已经跑到这个点之后了，跳过这一次
+            continue
+        time.sleep(wait)
+        quick_watch(cfg, state, http, bark)
+    state.save()
+    return summary
+
+
 # ======================= 每日汇总 =======================
 def digest(cfg: Config, state: State, bark: Bark, now: datetime | None = None) -> int:
     now = now or _now()
