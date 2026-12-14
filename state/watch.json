@@ -1,84 +1,26 @@
 {
- "我|3aab18a8ab": {
+ "我|123ed13d51": {
   "announced": true,
   "items": {
-   "outlet:mens/atom-sl-jacket-0282": {
-    "a": [
-     "Cloud|L",
-     "Cloud|M",
-     "Cloud|S",
-     "Cloud|XL",
-     "Cloud|XXL"
-    ],
-    "img": "https://images.arcteryx.com/details/1350x1710/S26-X000010282-Atom-SL-Jacket-Cloud-Front-View.jpg",
-    "low": [
-     "Cloud|XXL"
-    ],
-    "name": "Atom SL Jacket Men's",
-    "p": 192,
-    "r": 240,
-    "site": "outlet",
-    "slug": "mens/atom-sl-jacket-0282"
-   }
-  },
-  "ready_sites": [
-   "outlet"
-  ],
-  "rule": "Atom SL Jacket（已买）",
-  "sub": "我"
- },
- "我|51a38bd134": {
-  "announced": true,
-  "items": {
-   "outlet:bird-word-toque-0065": {
+   "main:grotto-toque-0980": {
     "a": [],
-    "img": "https://images.arcteryx.com/details/1350x1710/S26-X000010065-Bird-Word-Toque-Alpine-Rose-Bliss-Front.jpg",
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Solitude-Void-Front.jpg",
     "low": [],
-    "name": "Bird Word Toque ",
+    "name": "Grotto Toque ",
     "p": null,
-    "pushed_at": "2026-12-07T17:02:33+00:00",
     "r": null,
-    "site": "outlet",
-    "slug": "bird-word-toque-0065"
+    "site": "main",
+    "slug": "grotto-toque-0980"
    }
   },
   "ready_sites": [
+   "main",
    "outlet"
   ],
-  "rule": "Bird Word Toque（奥莱，任何颜色）",
+  "rule": "Grotto Toque（Black / Void、Solitude / Void）",
   "sub": "我"
  },
- "我|588d48a3e8": {
-  "announced": true,
-  "items": {
-   "outlet:mens/solano-jacket-0896": {
-    "a": [
-     "Void|L",
-     "Void|M",
-     "Void|S",
-     "Void|XL",
-     "Void|XS",
-     "Void|XXL"
-    ],
-    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010896-Solano-Jacket-Void-Front-View.jpg",
-    "low": [
-     "Void|XS",
-     "Void|XXL"
-    ],
-    "name": "Solano Jacket Men's",
-    "p": 245,
-    "r": 350,
-    "site": "outlet",
-    "slug": "mens/solano-jacket-0896"
-   }
-  },
-  "ready_sites": [
-   "outlet"
-  ],
-  "rule": "Solano Jacket Void（已买）",
-  "sub": "我"
- },
- "我|816e24401c": {
+ "我|3938d945db": {
   "announced": true,
   "items": {
    "main:mens/cerium-hoody-0521": {
@@ -87,44 +29,79 @@
     "low": [],
     "name": "Cerium Hoody Men's",
     "p": null,
-    "pushed_at": "2026-12-14T10:12:37+00:00",
     "r": null,
     "site": "main",
     "slug": "mens/cerium-hoody-0521"
    }
   },
   "ready_sites": [
-   "main"
+   "main",
+   "outlet"
   ],
-  "rule": "Cerium Hoody Dark Jade M",
+  "rule": "Cerium Hoody M（Dark Jade / 黑 / 蓝黑）",
   "sub": "我"
  },
- "我|ecb3a6471b": {
+ "我|69a6f2e121": {
   "announced": true,
   "items": {
-   "outlet:mens/voronoi-wool-jacket-1088": {
-    "a": [
-     "Black|L",
-     "Black|M",
-     "Black|S",
-     "Black|XL",
-     "Black|XS"
-    ],
-    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011088-Voronoi-Wool-Jacket-Black-Front-View.jpg",
-    "low": [
-     "Black|XS"
-    ],
-    "name": "Voronoi Wool Jacket Men's",
-    "p": 490,
-    "r": 700,
-    "site": "outlet",
-    "slug": "mens/voronoi-wool-jacket-1088"
+   "main:mens/cerium-vest-0531": {
+    "a": [],
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010531-Cerium-Vest-Ultima-Front-View.jpg",
+    "low": [],
+    "name": "Cerium Vest Men's",
+    "p": null,
+    "r": null,
+    "site": "main",
+    "slug": "mens/cerium-vest-0531"
    }
   },
   "ready_sites": [
+   "main",
    "outlet"
   ],
-  "rule": "Voronoi Wool Jacket（已买）",
+  "rule": "Cerium Vest M（黑 / 蓝黑）",
+  "sub": "我"
+ },
+ "我|acb46bc2b7": {
+  "announced": true,
+  "items": {
+   "main:bird-head-toque": {
+    "a": [],
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Front.jpg",
+    "low": [],
+    "name": "Bird Head Toque ",
+    "p": null,
+    "r": null,
+    "site": "main",
+    "slug": "bird-head-toque"
+   }
+  },
+  "ready_sites": [
+   "main",
+   "outlet"
+  ],
+  "rule": "Bird Head Toque（所有颜色）",
+  "sub": "我"
+ },
+ "我|e5de41c8d8": {
+  "announced": true,
+  "items": {
+   "main:mens/cerium-jacket-0579": {
+    "a": [],
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010579-Cerium-Jacket-Black-Sapphire-Front-View.jpg",
+    "low": [],
+    "name": "Cerium Jacket Men's",
+    "p": null,
+    "r": null,
+    "site": "main",
+    "slug": "mens/cerium-jacket-0579"
+   }
+  },
+  "ready_sites": [
+   "main",
+   "outlet"
+  ],
+  "rule": "Cerium Jacket M（黑 / 蓝黑）",
   "sub": "我"
  }
 }
