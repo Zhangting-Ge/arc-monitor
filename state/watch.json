@@ -80,17 +80,13 @@
   "announced": true,
   "items": {
    "main:mens/cerium-hoody-0521": {
-    "a": [
-     "Dark Jade|M"
-    ],
+    "a": [],
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Dark-Jade-Front-View.jpg",
-    "low": [
-     "Dark Jade|M"
-    ],
+    "low": [],
     "name": "Cerium Hoody Men's",
-    "p": 400,
+    "p": null,
     "pushed_at": "2026-12-14T10:12:37+00:00",
-    "r": 400,
+    "r": null,
     "site": "main",
     "slug": "mens/cerium-hoody-0521"
    }
