@@ -330,7 +330,8 @@ class SiteClient:
 
     def _detail_html(self, slug: str) -> dict | None:
         """从商品页 HTML 里的 __NEXT_DATA__ 取详情（和数据接口是两份独立的 CDN 缓存）。"""
-        url = self.product_url(slug)
+        # 加一个每次不同的查询参数：CDN 会当成新地址直接回源，拿到的是当下的库存（不加时实测缓存 30 分钟）
+        url = f"{self.product_url(slug)}?_t={int(time.time() * 1000)}"
         status, text = self.http.get(url, html=True, referer=f"{self.base}/c/mens")
         if status == 404:
             return None
@@ -349,22 +350,19 @@ class SiteClient:
     def detail(self, slug: str, fresh: bool = False) -> dict | None:
         """返回标准化的详情；商品不存在返回 None。
 
-        库存数据走 CDN 缓存（s-maxage=3600），实测会拿到 47 分钟前的旧数据，而且不同缓存副本新旧不一
-        （12-14 同一件 5 秒内一次显示卖完、一次显示有货）。fresh=True 时商品页 HTML 和数据接口各取一份，
-        用 Age 更小（更新）的那份；d["age"] 是这份数据的缓存秒数。
+        数据接口走 CDN 缓存（s-maxage=3600），实测会拿到 47 分钟前的旧数据，而且不同缓存副本新旧不一
+        （12-14 同一件 5 秒内一次显示卖完、一次显示有货）。fresh=True 时改取商品页 HTML 并加随机查询参数，
+        绕过 CDN 直接拿当下的库存（实测 Age=0）；失败才退回数据接口。d["age"] 是这份数据的缓存秒数。
         """
-        d = self._detail_data(slug)
-        if not fresh or d is None:
-            return d
-        try:
-            h = self._detail_html(slug)
-        except (FetchError, ValueError, KeyError) as e:
-            log.debug("商品页 HTML 取详情失败 %s：%r", slug, e)
-            return d
-        use = h if (h is not None and h.get("variants") and h["age"] < d.get("age", 0)) else d
-        log.info("库存 %s：数据接口缓存 %ss，商品页缓存 %ss → 用%s", slug, d.get("age"),
-                 None if h is None else h.get("age"), "商品页" if use is h else "数据接口")
-        return use
+        if fresh:
+            try:
+                h = self._detail_html(slug)
+                if h is not None and h.get("variants"):
+                    log.info("库存 %s：商品页实时数据（缓存 %ss）", slug, h.get("age"))
+                    return h
+            except (FetchError, ValueError, KeyError) as e:
+                log.warning("商品页取实时库存失败 %s：%r，改用数据接口", slug, e)
+        return self._detail_data(slug)
 
     def _detail_data(self, slug: str) -> dict | None:
         if not self.build_id:
