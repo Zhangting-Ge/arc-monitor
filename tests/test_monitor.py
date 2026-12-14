@@ -774,7 +774,8 @@ def test_discount_glitch_is_not_a_promo():
 
 
 def test_restock_flapping_pushed_once():
-    """最后几件库存时状态来回跳（11/27 Cerium SV Vest 的情况）：3 小时内只推一次补货。"""
+    """最后几件库存时状态几分钟内来回跳：20 分钟内只推一次补货；
+    隔了 20 分钟以上再补货要照常推（12-14 Cerium Jacket 黑 M 第二次补货被 3 小时静默压下，没抢到）。"""
     cfg, sdir, site, t = _baseline()
     M = "arcteryx.com"
     slug = "mens/gamma-mx-hoody-8485"
@@ -782,13 +783,13 @@ def test_restock_flapping_pushed_once():
     pushes = []
     for i, st in enumerate(["OutOfStock", "LowStock", "OutOfStock", "LowStock", "OutOfStock", "LowStock"]):
         site.stock_override[(M, slug, black, "M")] = st
-        pushes += [p.title for w, p in _pushes_after(cfg, sdir, site, t + timedelta(minutes=10 * i)) if w == "我"]
+        pushes += [p.title for w, p in _pushes_after(cfg, sdir, site, t + timedelta(minutes=3 * i)) if w == "我"]
     assert sum("补货了" in x for x in pushes) == 1, pushes
     site.stock_override[(M, slug, black, "M")] = "OutOfStock"
-    _pushes_after(cfg, sdir, site, t + timedelta(hours=4))
-    site.stock_override[(M, slug, black, "M")] = "InStock"
-    later = [p.title for w, p in _pushes_after(cfg, sdir, site, t + timedelta(hours=4, minutes=10)) if w == "我"]
-    assert any("补货了" in x for x in later), later        # 过了 3 小时再补货，照常提醒
+    _pushes_after(cfg, sdir, site, t + timedelta(minutes=30))
+    site.stock_override[(M, slug, black, "M")] = "LowStock"
+    later = [p.title for w, p in _pushes_after(cfg, sdir, site, t + timedelta(minutes=33)) if w == "我"]
+    assert any("补货了" in x for x in later), later        # 20 分钟后又补货（22:12 → 22:32 那种），照常提醒
 
 
 def test_price_only_watch_for_bought_items():

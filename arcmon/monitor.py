@@ -31,7 +31,8 @@ PROMO_END_CONFIRM_MIN = 35  # 活动价回升要持续这么久才算结束（�
 PROMO_REANNOUNCE_HOURS = 48 # 活动结束后这么久内又「开始」，视为同一场活动，不再推送
 MISS_TO_REMOVE = 3          # 连续几次不在列表里才算下架
 BRIEF_GONE_HOURS = 6        # 下架不到这么久又回来，多半是数据抖动或短暂售罄，不推「重新上架」
-RESTOCK_QUIET_HOURS = 3     # 同一件关注商品补货提醒后，这么久内又「卖空→补货」不再重复推送
+RESTOCK_QUIET_MINUTES = 20  # 同一件关注商品补货提醒后，这么久内又「卖空→补货」不再重复推送
+                            # （原来是 3 小时：12-14 Cerium Jacket 黑 M 22:12 补货推了，22:32 又补货却被压下，没抢到）
 BANNER_SITES = ("outlet",)  # 监控首页横幅的站点
 # 查尺码时服装优先：这些通常没有 S/M/L 尺码
 NON_APPAREL = re.compile(r"\b(shoe|boot|hat|cap|toque|beanie|glove|mitten|sock|backpack|pack|bag|belt|"
@@ -505,7 +506,7 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
             if gained:
                 # 最后几件库存时，加购/取消会让状态在有货、无货之间来回跳，几小时内只推一次
                 quiet = bool(prev.get("pushed_at")) and prev["pushed_at"] >= (
-                    now - timedelta(hours=RESTOCK_QUIET_HOURS)).isoformat(timespec="seconds")
+                    now - timedelta(minutes=RESTOCK_QUIET_MINUTES)).isoformat(timespec="seconds")
                 if not quiet:
                     cur["pushed_at"] = t
                 events.append({"t": t, "type": "watch_restock", "gained": gained, **base, "quiet": quiet,
