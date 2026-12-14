@@ -306,6 +306,9 @@ def watch_push(ev: dict) -> Push:
     else:
         line1 = f"有货：{sizes_text(ev['avail'])}{low}"
     body = f"{line1}\n{price_text(ev['price'], None, ev.get('regular'))} · 关注：{ev['rule']}"
+    if (ev.get("age") or 0) >= 180:
+        # 官网库存数据有 CDN 缓存，太旧时提醒一下，可能已经卖完
+        body += f"\n（官网数据约 {round(ev['age'] / 60)} 分钟前，可能已售出）"
     return Push(
         title=f"{_WATCH_TITLE[ev['type']]} · {label}",
         subtitle=ev["name"],

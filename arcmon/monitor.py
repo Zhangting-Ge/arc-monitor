@@ -417,7 +417,7 @@ def _plan_details(cfg: Config, state: State, catalogs: dict, new_ids: set, now: 
     return rule_targets, priority[:budget] + rest[:room]
 
 
-def _fetch_details(plan, clients, catalogs, failures, deadline):
+def _fetch_details(plan, clients, catalogs, failures, deadline, fresh: bool = False):
     fetched: dict = {}
     listed = {s: {p["slug"] for p in c.values()} for s, c in catalogs.items() if c is not None}
     tries, errs, consec = defaultdict(int), defaultdict(int), defaultdict(int)
@@ -430,7 +430,7 @@ def _fetch_details(plan, clients, catalogs, failures, deadline):
             break
         tries[site] += 1
         try:
-            d = clients[site].detail(slug)
+            d = clients[site].detail(slug, fresh=fresh) if fresh else clients[site].detail(slug)
         except BlockedError as e:
             stopped.add(site)
             failures.setdefault(site, f"详情页：{e}")
@@ -460,10 +460,11 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
     prefetched = prefetched or {}
     budget = cfg.max_detail_pages if budget is None else budget
     rule_targets, plan = _plan_details(cfg, state, catalogs, new_ids, now, budget, set(prefetched))
-    fetched = {**prefetched, **_fetch_details(plan, clients, catalogs, failures, deadline)}
+    fetched = {**prefetched, **_fetch_details(plan, clients, catalogs, failures, deadline, fresh=True)}
 
     events, initial = [], defaultdict(list)
     t = now.isoformat(timespec="seconds")
+    stale_skipped = 0
     for rkey, (sub, rule, targets) in rule_targets.items():
         entry = state.watch.get(rkey) or {}
         items = dict(entry.get("items") or {})
@@ -476,6 +477,13 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                 continue  # 本次没轮到 / 抓取失败，保持原状态
             d = fetched[(site, slug)]
             prev = items.get(ekey)
+            # 这份数据反映的是什么时候的库存（CDN 缓存了 age 秒）
+            age = int((d or {}).get("age") or 0)
+            obs = (now - timedelta(seconds=age)).isoformat(timespec="seconds")
+            if prev and prev.get("obs") and obs < prev["obs"]:
+                # 比上次记录到变化时还旧的缓存副本：用它会把刚卖完的又当成有货（12-14 Cerium Jacket 误报）
+                stale_skipped += 1
+                continue
             if d is None:
                 cur = {"site": site, "slug": slug, "name": (prev or {}).get("name", slug),
                        "img": (prev or {}).get("img"), "a": [], "low": [], "p": None, "r": None}
@@ -489,10 +497,15 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                     "p": min((v["price"] for v in av if v["price"] is not None), default=None),
                     "r": max((v["regular"] for v in av if v["regular"] is not None), default=None),
                 }
+            same = prev is not None and all(cur.get(k) == prev.get(k) for k in ("a", "low", "p"))
+            if same and prev.get("obs"):
+                cur["obs"] = prev["obs"]                  # 没变化就不改时间，免得每次都改状态文件
+            elif not same:
+                cur["obs"] = obs
             items[ekey] = cur
             base = dict(site=site, slug=slug, name=cur["name"], img=cur["img"], rule=rule.name,
                         sub=sub.name, url=clients[site].product_url(slug), price=cur["p"],
-                        regular=cur["r"], avail=cur["a"], low=bool(cur["low"]))
+                        regular=cur["r"], avail=cur["a"], low=bool(cur["low"]), age=age)
             if prev is None:
                 # 规则在这个站刚建立时静默记录；之后新出现的符合商品才提醒
                 if site in ready_before and cur["a"] and not rule.price_only:
@@ -509,8 +522,10 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                     now - timedelta(minutes=RESTOCK_QUIET_MINUTES)).isoformat(timespec="seconds")
                 if not quiet:
                     cur["pushed_at"] = t
+                colour_img = ((d or {}).get("colour_img") or {}).get(gained[0].split("|", 1)[0])
                 events.append({"t": t, "type": "watch_restock", "gained": gained, **base, "quiet": quiet,
-                               "low": any(g in cur["low"] for g in gained)})
+                               "low": any(g in cur["low"] for g in gained),
+                               "img": colour_img or cur["img"]})
             elif cur["a"] and prev.get("p") and cur["p"] and cur["p"] < prev["p"] - 0.005:
                 events.append({"t": t, "type": "watch_price", "old_price": prev["p"], **base})
             if prev.get("a") and not cur["a"]:
@@ -538,6 +553,8 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
     for k in list(state.watch):
         if k not in rule_targets:
             del state.watch[k]
+    if stale_skipped:
+        log.info("关注清单：%d 份缓存旧数据已忽略", stale_skipped)
     return events, initial
 
 

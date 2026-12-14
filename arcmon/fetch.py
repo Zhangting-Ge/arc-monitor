@@ -82,6 +82,10 @@ class Http:
                 err = FetchError(f"HTTP {r.status_code}")
                 time.sleep(5 * (attempt + 1))
                 continue
+            try:
+                self.last_headers = {k.lower(): v for k, v in r.headers.items()}
+            except Exception:  # noqa: BLE001
+                self.last_headers = {}
             return r.status_code, r.text
         raise FetchError(f"请求失败：{err}")
 
@@ -171,11 +175,18 @@ def norm_detail(page: dict) -> dict | None:
             else _price(v.get("price")),
             "regular": _price(v.get("price")),
         })
+    colour_img: dict[str, str] = {}
+    for v in p.get("variants") or []:
+        for view in v.get("colourAlternateViews") or []:
+            lab, url = view.get("colourLabel"), view.get("url")
+            if lab and url and lab not in colour_img:
+                colour_img[lab] = url
     return {
         "id": p.get("id"),
         "name": p.get("marketingName") or p.get("name"),
         "slug": p.get("slug"),
         "img": (p.get("mainImage") or {}).get("url"),
+        "colour_img": colour_img,
         "has_sizes": bool(sizes),
         "variants": variants,
     }
@@ -311,8 +322,51 @@ class SiteClient:
         log.info("%s buildId = %s", self.site, self.build_id)
         return self.build_id
 
-    def detail(self, slug: str) -> dict | None:
-        """返回标准化的详情；商品不存在返回 None。"""
+    def _age(self) -> int:
+        try:
+            return int((getattr(self.http, "last_headers", None) or {}).get("age") or 0)
+        except ValueError:
+            return 0
+
+    def _detail_html(self, slug: str) -> dict | None:
+        """从商品页 HTML 里的 __NEXT_DATA__ 取详情（和数据接口是两份独立的 CDN 缓存）。"""
+        url = self.product_url(slug)
+        status, text = self.http.get(url, html=True, referer=f"{self.base}/c/mens")
+        if status == 404:
+            return None
+        if status in (401, 403, 429):
+            raise BlockedError(f"HTTP {status} {url}")
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', text, re.S)
+        if not m:
+            raise FetchError(f"商品页里没有 __NEXT_DATA__：{url}")
+        nd = json.loads(m.group(1))
+        d = norm_detail({"pageProps": (nd.get("props") or {}).get("pageProps") or {}})
+        if d is not None:
+            d["age"] = self._age()
+            d["src"] = "html"
+        return d
+
+    def detail(self, slug: str, fresh: bool = False) -> dict | None:
+        """返回标准化的详情；商品不存在返回 None。
+
+        库存数据走 CDN 缓存（s-maxage=3600），实测会拿到 47 分钟前的旧数据，而且不同缓存副本新旧不一
+        （12-14 同一件 5 秒内一次显示卖完、一次显示有货）。fresh=True 时商品页 HTML 和数据接口各取一份，
+        用 Age 更小（更新）的那份；d["age"] 是这份数据的缓存秒数。
+        """
+        d = self._detail_data(slug)
+        if not fresh or d is None:
+            return d
+        try:
+            h = self._detail_html(slug)
+        except (FetchError, ValueError, KeyError) as e:
+            log.debug("商品页 HTML 取详情失败 %s：%r", slug, e)
+            return d
+        use = h if (h is not None and h.get("variants") and h["age"] < d.get("age", 0)) else d
+        log.info("库存 %s：数据接口缓存 %ss，商品页缓存 %ss → 用%s", slug, d.get("age"),
+                 None if h is None else h.get("age"), "商品页" if use is h else "数据接口")
+        return use
+
+    def _detail_data(self, slug: str) -> dict | None:
         if not self.build_id:
             self.refresh_build_id()
         for _ in range(2):
@@ -325,5 +379,9 @@ class SiteClient:
                 continue
             if status == 404:
                 return None
-            return norm_detail(_parse_json(status, text, url))
+            d = norm_detail(_parse_json(status, text, url))
+            if d is not None:
+                d["age"] = self._age()
+                d["src"] = "data"
+            return d
         return None

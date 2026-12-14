@@ -37,6 +37,7 @@ class FakeSite:
         self.blocked = set()
         self.requests = []
         self.banner = "Just landed"
+        self.data_age = 0       # 详情数据接口返回的 Age（CDN 缓存秒数）
         self.colour_price = {}  # (host, slug, colour) -> 详情页里这个颜色的折后价
         self.real_price = {}  # (host, id) -> {"regularPrice", "minDiscountPrice", "maxDiscountPrice"}；不设就和列表一致
 
@@ -109,6 +110,7 @@ class FakeSite:
 
     def get(self, url, *, html=False, referer=None, fast=False):
         self.requests.append(url)
+        self.last_headers = {"age": str(self.data_age)} if "/_next/data/" in url else {}
         u = urlparse(url)
         host = u.netloc
         if host in self.blocked:
@@ -870,6 +872,29 @@ def test_quick_watch_catches_restock_between_runs():
     assert sum("/_next/data/" in u for u in site.requests) <= 6           # 只有关注清单的几个商品
     sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=10))
     assert not any("补货" in p.title for w, p in sent), [p.title for w, p in sent]
+
+
+def test_stale_cached_copy_does_not_fake_a_restock():
+    """12-14 23:42：同一件 5 秒内一次拿到新数据（卖完），一次拿到 47 分钟前的缓存（库存紧张），
+    结果推了一条假的补货。比上次记录到变化时还旧的缓存副本要忽略。"""
+    from arcmon.config import WatchRule
+    M = "arcteryx.com"
+    slug = "mens/gamma-mx-hoody-8485"
+    cfg, sdir = _no_url_rules()
+    me = next(s for s in cfg.subscribers if s.name == "我")
+    me.watch = [WatchRule(name="假补货", sites=["main"], slug=slug, colours=["Black"], sizes=["M"], rid="stale1")]
+    site = FakeSite()
+    site.stock_override[(M, slug, "Black", "M")] = "LowStock"
+    cfg, sdir, site, t = _baseline(cfg, sdir, site=site, runs=2)
+    site.stock_override[(M, slug, "Black", "M")] = "OutOfStock"        # 新数据：卖完了
+    _pushes_after(cfg, sdir, site, t)
+    site.stock_override[(M, slug, "Black", "M")] = "LowStock"          # 47 分钟前的缓存：还显示有货
+    site.data_age = 2851
+    sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=3))
+    assert not any("补货" in p.title for w, p in sent), [p.title for w, p in sent]
+    site.data_age = 30                                                 # 真的补货了，新数据
+    sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=40))
+    assert any("补货" in p.title for w, p in sent), [p.title for w, p in sent]
 
 
 def test_config_checks():
