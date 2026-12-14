@@ -743,10 +743,12 @@ def run_with_quick_watch(cfg: Config, state: State, http, bark: Bark, window_min
     """完整检查一次，然后在同一个任务里每隔 quick_watch_minutes 分钟复查关注清单，
     到 window_minutes（从开始算）为止，给下一次 10 分钟的完整检查留出空档。"""
     start = time.monotonic()
-    summary = run(cfg, state, http, bark)
     step = cfg.quick_watch_minutes * 60
     if step <= 0 or not any(sub.watch for sub in cfg.subscribers):
-        return summary
+        return run(cfg, state, http, bark)
+    # 完整检查要先抓列表、校正价格，跑到关注清单要两分钟左右；先用上次的列表快速查一遍关注清单
+    quick_watch(cfg, state, http, bark)
+    summary = run(cfg, state, http, bark)
     k = 1
     while True:
         at = start + k * step
