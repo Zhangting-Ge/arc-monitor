@@ -869,6 +869,7 @@ def test_quick_watch_catches_restock_between_runs():
     assert n >= 1 and any("补货" in x for x in titles), titles
     assert "（库存紧张）" in "\n".join(p.body for w, p in b.sent)
     restock = next(p for w, p in b.sent if "补货" in p.title)
+    assert restock.level == "timeSensitive" and not restock.call            # 只是「库存紧张」：普通提醒
     assert "?colour=" in restock.url, restock.url                           # 点开推送直接是补货的颜色
     assert "已选好颜色 Black" in restock.body or "已选好 Black" in restock.body, restock.body
     assert not any("getProductListingPage" in u for u in site.requests)       # 不抓列表，只抓详情
@@ -930,3 +931,54 @@ if __name__ == "__main__":
             fn()
             print(f"✓ {name}")
     print("\n全部通过")
+
+
+def test_continuous_loop_schedule():
+    """2026-12-15：原来 10 分钟一个任务、每个只跑 8 分钟，只有 56% 的时间在监控。
+    持续运行 50 分钟：每 10 分钟完整检查一次，其间关注清单每分钟查一次，最后 3 分钟不再开新的完整检查。"""
+    import arcmon.monitor as m
+    cfg, sdir = _no_url_rules()
+    cfg.quick_watch_minutes = 1
+    assert any(s.watch for s in cfg.subscribers)
+    now = [0.0]
+    calls = []
+    orig_run, orig_quick = m.run, m.quick_watch
+    # 完整检查约 2 分钟，其中关注清单在抓完列表后（约第 110 秒）检查
+    m.run = lambda *a, **k: (calls.append(("full", now[0])), calls.append(("watch", now[0] + 110)),
+                             now.__setitem__(0, now[0] + 120))[0]
+    m.quick_watch = lambda *a, **k: (calls.append(("watch", now[0])), now.__setitem__(0, now[0] + 5), 0)[2]
+    try:
+        m.run_loop(cfg, State(sdir), None, Bark(dry_run=True), minutes=50,
+                   clock=lambda: now[0], sleep=lambda s: now.__setitem__(0, now[0] + s))
+    finally:
+        m.run, m.quick_watch = orig_run, orig_quick
+    fulls = [t for k, t in calls if k == "full"]
+    watches = [t for k, t in calls if k == "watch"]
+    assert len(fulls) == 5, fulls                                   # 0、10、20、30、40 分钟
+    assert all(t <= 47 * 60 for t in fulls)
+    times = sorted(watches)
+    gaps = [b - a for a, b in zip(times, times[1:])]
+    assert max(gaps) <= 120, max(gaps)                               # 关注清单任何时候都不会超过 2 分钟没人查
+    assert len(watches) >= 35, len(watches)
+    assert now[0] <= 50 * 60 + 70
+
+
+def test_real_restock_is_critical_alert():
+    """关注的商品正常有货（不只是库存紧张）：Bark 重要警告 + 铃声连响，静音也能听到。"""
+    from arcmon.config import WatchRule
+    from arcmon.monitor import quick_watch
+    M = "arcteryx.com"
+    slug = "mens/gamma-mx-hoody-8485"
+    cfg, sdir = _no_url_rules()
+    me = next(s for s in cfg.subscribers if s.name == "我")
+    me.watch = [WatchRule(name="快速", sites=["main"], keywords=["Gamma MX Hoody"], gender="mens",
+                          colours=["Black"], sizes=["M"], rid="quick2")]
+    site = FakeSite()
+    site.stock_override[(M, slug, "Black", "M")] = "OutOfStock"
+    cfg, sdir, site, t = _baseline(cfg, sdir, site=site, runs=2)
+    site.stock_override[(M, slug, "Black", "M")] = "InStock"
+    b = Bark(dry_run=True)
+    quick_watch(cfg, State(sdir), site, b, now=t + timedelta(minutes=2))
+    restock = next(p for w, p in b.sent if w == "我" and "补货" in p.title)
+    assert restock.level == "critical" and restock.call, (restock.level, restock.call)
+    assert "库存紧张" not in restock.body

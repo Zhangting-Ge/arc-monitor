@@ -17,16 +17,21 @@ permissions:
   contents: write   # 需要把 state/ 提交回仓库
 
 concurrency:
-  # 日报单独一组，避免被排队中的 10 分钟检查顶掉
+  # 日报单独一组，避免被排队中的检查顶掉。
+  # 检查任务一次持续跑 50 分钟；期间 Google 每 10 分钟触发的新任务会排队（只保留最新一个，旧的显示「已取消」，正常），
+  # 当前任务一结束，排队的那个马上接班，中间只空出任务启动的一分钟左右。
   group: arcmon-${{ (github.event.schedule == '7 19 * * *' || inputs.mode == 'digest') && 'digest' || 'check' }}
   cancel-in-progress: false
 
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 12   # 完整检查约 2 分钟，之后还会在同一个任务里快速复查关注清单到第 8 分钟左右
+    timeout-minutes: 62   # 持续监控 50 分钟（ARCMON_LOOP_MINUTES），留出余量
     steps:
       - uses: actions/checkout@v5
+        with:
+          # 排队等了几十分钟的任务也要拿到最新的状态，而不是触发那一刻的旧状态（否则会重复推送）
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
@@ -43,6 +48,8 @@ jobs:
           BARK_FRIEND_B: ${{ secrets.BARK_FRIEND_B }}
           BARK_FRIEND_C: ${{ secrets.BARK_FRIEND_C }}
           MONITOR_CONFIG: ${{ secrets.MONITOR_CONFIG }}   # 可选：不想公开配置时把整个 config.yaml 放进这个 Secret
+          ARCMON_LOOP_MINUTES: "50"   # run 模式持续运行的分钟数：每 10 分钟完整检查，关注清单每分钟查一次
+          ARCMON_GIT_COMMIT: "1"      # 运行中途就把状态提交回仓库
           INPUT_MODE: ${{ github.event.inputs.mode }}
           SCHEDULE: ${{ github.event.schedule }}
         run: |

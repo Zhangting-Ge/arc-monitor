@@ -528,6 +528,7 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                 n_colours = len({v["colour"] for v in (d or {}).get("variants") or []})
                 ev = {"t": t, "type": "watch_restock", "gained": gained, **base, "quiet": quiet,
                       "low": any(g in cur["low"] for g in gained),
+                      "solid": any(g not in cur["low"] for g in gained),   # 至少有一个是正常有货
                       "img": colour_img or cur["img"], "multi_colour": n_colours > 1}
                 if colour_id:
                     ev["url"] = f"{base['url']}?colour={colour_id}"   # 点开推送直接是补货的颜色
@@ -764,29 +765,75 @@ def quick_watch(cfg: Config, state: State, http, bark: Bark, now: datetime | Non
     return len(events)
 
 
-def run_with_quick_watch(cfg: Config, state: State, http, bark: Bark, window_minutes: float = 8.0) -> dict:
-    """完整检查一次，然后在同一个任务里每隔 quick_watch_minutes 分钟复查关注清单，
-    到 window_minutes（从开始算）为止，给下一次 10 分钟的完整检查留出空档。"""
-    start = time.monotonic()
-    step = cfg.quick_watch_minutes * 60
-    if step <= 0 or not any(sub.watch for sub in cfg.subscribers):
-        return run(cfg, state, http, bark)
-    # 完整检查要先抓列表、校正价格，跑到关注清单要两分钟左右；先用上次的列表快速查一遍关注清单
-    quick_watch(cfg, state, http, bark)
-    summary = run(cfg, state, http, bark)
-    k = 1
+def commit_state(path: str = "state") -> None:
+    """持续运行时把状态及时提交回仓库：任务中途被 GitHub 停掉，下一个任务也能接着用最新状态，不会重复推送。
+    只在 GitHub Actions 里（设置了 ARCMON_GIT_COMMIT=1）才提交。"""
+    if os.environ.get("ARCMON_GIT_COMMIT") != "1":
+        return
+    import subprocess
+
+    def git(*args: str) -> bool:
+        return subprocess.run(["git", *args], capture_output=True, text=True).returncode == 0
+
+    try:
+        git("add", "-A", path)
+        if git("diff", "--cached", "--quiet"):
+            return
+        stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+        git("-c", "user.name=github-actions[bot]",
+            "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
+            "commit", "-m", f"state: {stamp} [skip ci]")
+        branch = os.environ.get("GITHUB_REF_NAME", "main")
+        for _ in range(3):
+            if git("pull", "--rebase", "-X", "theirs", "origin", branch) and git("push"):
+                return
+            time.sleep(5)
+        log.warning("状态提交失败，任务结束时会再试")
+    except Exception:  # noqa: BLE001
+        log.exception("状态提交出错")
+
+
+def run_loop(cfg: Config, state: State, http, bark: Bark, minutes: float = 0,
+             full_every: float = 10, clock=time.monotonic, sleep=time.sleep) -> int:
+    """持续运行 minutes 分钟：每 full_every 分钟完整检查一次（上新、降价、活动），
+    其间每 quick_watch_minutes 分钟查一次关注清单。minutes=0 时只完整检查一次。
+
+    2026-12-15 统计：原来每次任务只跑约 8 分钟，两次任务之间常有 2～18 分钟没人查，只有 56% 的时间在监控。
+    现在一个任务连续跑 50 分钟，下一个任务排队等着接班，空档只剩任务启动的一分钟左右。
+    """
+    start = clock()
+    if minutes <= 0:
+        run(cfg, state, http, bark)
+        return 1
+    end = start + minutes * 60
+    step = cfg.quick_watch_minutes * 60 if any(sub.watch for sub in cfg.subscribers) else 0
+    full_step = full_every * 60
+    next_full, next_watch, fulls = start, start + step, 0
     while True:
-        at = start + k * step
-        if at > start + window_minutes * 60:
+        t = clock()
+        if t >= end:
             break
-        k += 1
-        wait = at - time.monotonic()
-        if wait < 20:          # 完整检查本身已经跑到这个点之后了，跳过这一次
+        if t >= next_full and end - t > 3 * 60:      # 剩下不到 3 分钟就不开始新的完整检查，留给下一个任务
+            # 完整检查要先抓列表、校正价格，两分钟左右才轮到关注清单；先用上次的列表快速查一遍关注清单
+            if step:
+                quick_watch(cfg, state, http, bark)
+            run(cfg, state, http, bark)
+            commit_state()
+            fulls += 1
+            next_full = max(next_full + full_step, clock() + 60)
+            next_watch = clock() + step if step else end
             continue
-        time.sleep(wait)
-        quick_watch(cfg, state, http, bark)
+        if step and t >= next_watch:
+            if quick_watch(cfg, state, http, bark):
+                state.save()
+                commit_state()
+            next_watch = max(next_watch + step, clock() + 20)
+            continue
+        wake = min(next_watch if step else end, next_full if end - next_full > 3 * 60 else end, end)
+        sleep(max(1.0, wake - clock()))
     state.save()
-    return summary
+    log.info("持续监控结束：%.1f 分钟，完整检查 %d 次", (clock() - start) / 60, fulls)
+    return fulls
 
 
 # ======================= 每日汇总 =======================

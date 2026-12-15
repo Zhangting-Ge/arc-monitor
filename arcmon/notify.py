@@ -26,7 +26,8 @@ class Push:
     url: str | None = None
     icon: str | None = None
     group: str = "始祖鸟"
-    level: str = "active"  # active / timeSensitive / passive
+    level: str = "active"  # active / timeSensitive / passive / critical（重要警告：静音、勿扰也会响）
+    call: bool = False     # 铃声连续响 30 秒
 
 
 def eur(x) -> str:
@@ -320,6 +321,7 @@ def watch_push(ev: dict) -> Push:
             body += f"\n👉 点开已选好 {preset}，另外有货：{'、'.join(c for c in cols if c != preset)}"
         else:
             body += f"\n👉 页面默认显示别的颜色，打开后要点选：{'、'.join(cols)}"
+    loud = ev["type"] == "watch_restock" and bool(ev.get("solid"))
     if (ev.get("age") or 0) >= 180:
         # 官网库存数据有 CDN 缓存，太旧时提醒一下，可能已经卖完
         body += f"\n（官网数据约 {round(ev['age'] / 60)} 分钟前，可能已售出）"
@@ -330,7 +332,9 @@ def watch_push(ev: dict) -> Push:
         url=ev["url"],
         icon=ev.get("img"),
         group="始祖鸟·关注",
-        level="timeSensitive",
+        # 关注的商品真有货（不只是「库存紧张」）：重要警告，静音也响、铃声连响 30 秒，抢的就是这几分钟
+        level="critical" if loud else "timeSensitive",
+        call=loud,
     )
 
 
@@ -382,6 +386,10 @@ class Bark:
         for k in ("subtitle", "url", "icon"):
             if getattr(push, k):
                 payload[k] = getattr(push, k)
+        if push.call:
+            payload["call"] = "1"
+        if push.level == "critical":
+            payload["volume"] = 8
         for attempt in range(2):
             try:
                 r = requests.post(f"{target.server}/push", json=payload, timeout=15)

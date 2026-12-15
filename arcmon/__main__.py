@@ -1,5 +1,6 @@
 """用法：
-    python -m arcmon run      # 抓取、对比、推送（GitHub Actions 每 10 分钟跑一次；之后按 quick_watch_minutes 复查关注清单）
+    python -m arcmon run      # 抓取、对比、推送。设置 ARCMON_LOOP_MINUTES=50 时持续运行 50 分钟：
+                              # 每 10 分钟完整检查，其间每 quick_watch_minutes 分钟查一次关注清单
     python -m arcmon digest   # 发每日汇总
     python -m arcmon test     # 连接测试：确认能抓到数据、Bark 能收到
 加 --dry-run 只打印不推送。
@@ -8,11 +9,12 @@ from __future__ import annotations
 
 import argparse
 import logging
+import os
 import sys
 
 from .config import ConfigError, load_config
 from .fetch import Http
-from .monitor import digest, run_with_quick_watch, selftest
+from .monitor import commit_state, digest, run_loop, selftest
 from .notify import Bark
 from .state import State
 
@@ -40,7 +42,8 @@ def main(argv=None) -> int:
     if a.mode == "digest":
         digest(cfg, state, bark)
         return 0
-    run_with_quick_watch(cfg, state, Http(), bark)
+    run_loop(cfg, state, Http(), bark, minutes=float(os.environ.get("ARCMON_LOOP_MINUTES") or 0))
+    commit_state()
     return 0
 
 
