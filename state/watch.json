@@ -66,12 +66,18 @@
   "announced": true,
   "items": {
    "main:bird-head-toque": {
-    "a": [],
+    "a": [
+     "Mongoose / Rune|NA"
+    ],
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Front.jpg",
-    "low": [],
+    "low": [
+     "Mongoose / Rune|NA"
+    ],
     "name": "Bird Head Toque ",
-    "p": null,
-    "r": null,
+    "obs": "2026-12-15T14:55:01+00:00",
+    "p": 60,
+    "pushed_at": "2026-12-15T14:55:01+00:00",
+    "r": 60,
     "site": "main",
     "slug": "bird-head-toque"
    }
