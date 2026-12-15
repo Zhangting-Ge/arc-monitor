@@ -817,17 +817,23 @@ def commit_state(path: str = "state") -> None:
         return
     import subprocess
 
+    # 提交和 rebase 都要有作者信息（12-15 第一次持续运行时 rebase 因为没设身份失败，状态拖到任务结束才保存）
+    bot = "github-actions[bot]", "41898282+github-actions[bot]@users.noreply.github.com"
+    env = {**os.environ, "GIT_AUTHOR_NAME": bot[0], "GIT_AUTHOR_EMAIL": bot[1],
+           "GIT_COMMITTER_NAME": bot[0], "GIT_COMMITTER_EMAIL": bot[1]}
+
     def git(*args: str) -> bool:
-        return subprocess.run(["git", *args], capture_output=True, text=True).returncode == 0
+        r = subprocess.run(["git", *args], capture_output=True, text=True, env=env)
+        if r.returncode != 0 and args[0] not in ("diff",):
+            log.warning("git %s 失败：%s", args[0], (r.stderr or r.stdout).strip()[:300])
+        return r.returncode == 0
 
     try:
         git("add", "-A", path)
         if git("diff", "--cached", "--quiet"):
             return
         stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-        git("-c", "user.name=github-actions[bot]",
-            "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
-            "commit", "-m", f"state: {stamp} [skip ci]")
+        git("commit", "-m", f"state: {stamp} [skip ci]")
         branch = os.environ.get("GITHUB_REF_NAME", "main")
         for _ in range(3):
             if git("pull", "--rebase", "-X", "theirs", "origin", branch) and git("push"):
