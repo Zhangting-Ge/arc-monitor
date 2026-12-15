@@ -307,6 +307,9 @@ def watch_push(ev: dict) -> Push:
     else:
         line1 = f"有货：{sizes_text(ev['avail'])}{low}"
     body = f"{line1}\n{price_text(ev['price'], None, ev.get('regular'))} · 关注：{ev['rule']}"
+    if ev["type"] == "watch_restock" and ev.get("low"):
+        # 商品数据里的「库存紧张」常常只有 1 件，而且官网页面打开后会再按实时库存显示，可能已经没了
+        body += "\n⚠️ 库存紧张通常只剩 1 件，官网实时库存可能已售出"
     if ev["type"] == "watch_restock" and ev.get("multi_colour"):
         # 商品页打开时默认是另一个颜色（往往卖完了），12-15 Bird Head Toque 就因此以为「又没了」
         cols = "、".join(dict.fromkeys(g.split("|", 1)[0] for g in ev["gained"]))
