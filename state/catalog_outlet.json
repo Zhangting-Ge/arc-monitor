@@ -466,8 +466,8 @@
    "low_d": "2026-11-23",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 72,
-   "min": 72,
+   "max": 120,
+   "min": 120,
    "name": "Satoro Merino Wool Crew Neck LS Women's",
    "price": 120,
    "seen": [
@@ -475,7 +475,8 @@
     "Dynasty"
    ],
    "since": "2026-11-20",
-   "slug": "womens/satoro-merino-wool-crew-neck-ls-8474"
+   "slug": "womens/satoro-merino-wool-crew-neck-ls-8474",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000008485": {
    "colours": [
@@ -945,8 +946,8 @@
    "low_d": "2026-11-23",
    "low_max": 67.2,
    "low_max_d": "2026-11-27",
-   "max": 84,
-   "min": 84,
+   "max": 120,
+   "min": 120,
    "name": "Satoro Merino Wool Bottom Women's",
    "price": 120,
    "seen": [
@@ -954,7 +955,8 @@
     "Tatsu"
    ],
    "since": "2026-11-20",
-   "slug": "womens/satoro-merino-wool-bottom-9321"
+   "slug": "womens/satoro-merino-wool-bottom-9321",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000009463": {
    "colours": [
@@ -1306,15 +1308,16 @@
    "low_d": "2026-12-03",
    "low_max": 72,
    "low_max_d": "2026-12-03",
-   "max": 72,
-   "min": 72,
+   "max": 120,
+   "min": 120,
    "name": "Kragg Cotton Short 9\" Women's",
    "price": 120,
    "seen": [
     "Black"
    ],
    "since": "2026-12-03",
-   "slug": "womens/kragg-cotton-short-9-9519"
+   "slug": "womens/kragg-cotton-short-9-9519",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000009527": {
    "colours": [
@@ -1967,8 +1970,8 @@
    "low_d": "2026-11-23",
    "low_max": 89.6,
    "low_max_d": "2026-11-27",
-   "max": 96,
-   "min": 96,
+   "max": 160,
+   "min": 160,
    "name": "Mantis 26 Backpack",
    "price": 160,
    "seen": [
@@ -1976,7 +1979,8 @@
     "Stone Red"
    ],
    "since": "2026-11-20",
-   "slug": "mantis-26-backpack-9825"
+   "slug": "mantis-26-backpack-9825",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000009833": {
    "colours": [
@@ -2194,15 +2198,16 @@
    "low_d": "2026-12-03",
    "low_max": 240,
    "low_max_d": "2026-12-03",
-   "max": 240,
-   "min": 240,
+   "max": 300,
+   "min": 300,
    "name": "Gamma Hoody Men's",
    "price": 300,
    "seen": [
     "Sea Salt"
    ],
    "since": "2026-12-03",
-   "slug": "mens/gamma-hoody-9905"
+   "slug": "mens/gamma-hoody-9905",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000009926": {
    "colours": [
@@ -2600,15 +2605,16 @@
    "low_d": "2026-12-03",
    "low_max": 36,
    "low_max_d": "2026-12-03",
-   "max": 36,
-   "min": 36,
+   "max": 60,
+   "min": 60,
    "name": "Bird Word Toque",
    "price": 60,
    "seen": [
     "Alpine Rose / Bliss"
    ],
    "since": "2026-12-03",
-   "slug": "bird-word-toque-0065"
+   "slug": "bird-word-toque-0065",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000010078": {
    "colours": [
@@ -2794,15 +2800,16 @@
    "low_d": "2026-12-03",
    "low_max": 196,
    "low_max_d": "2026-12-03",
-   "max": 196,
-   "min": 196,
+   "max": 280,
+   "min": 280,
    "name": "Spere SL Short Men's",
    "price": 280,
    "seen": [
     "Passport"
    ],
    "since": "2026-12-03",
-   "slug": "mens/spere-sl-short-0127"
+   "slug": "mens/spere-sl-short-0127",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000010153": {
    "colours": [
@@ -3303,15 +3310,16 @@
    "low_d": "2026-12-03",
    "low_max": 98,
    "low_max_d": "2026-12-03",
-   "max": 98,
-   "min": 98,
+   "max": 140,
+   "min": 140,
    "name": "Emblem Fleece Full Zip Crop Hoody Women's",
    "price": 140,
    "seen": [
     "Arctic Silk"
    ],
    "since": "2026-12-03",
-   "slug": "womens/emblem-fleece-full-zip-crop-hoody-0261"
+   "slug": "womens/emblem-fleece-full-zip-crop-hoody-0261",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000010265": {
    "colours": [
@@ -3593,15 +3601,16 @@
    "low_d": "2026-12-03",
    "low_max": 140,
    "low_max_d": "2026-12-03",
-   "max": 140,
-   "min": 140,
+   "max": 200,
+   "min": 200,
    "name": "Konseal Pant Men's",
    "price": 200,
    "seen": [
     "Dk Stratus"
    ],
    "since": "2026-12-03",
-   "slug": "mens/konseal-pant-0299"
+   "slug": "mens/konseal-pant-0299",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000010311": {
    "colours": [
@@ -4313,15 +4322,16 @@
    "low_d": "2026-12-03",
    "low_max": 450,
    "low_max_d": "2026-12-03",
-   "max": 450,
-   "min": 450,
+   "max": 750,
+   "min": 750,
    "name": "Sentinel Jacket Women's",
    "price": 750,
    "seen": [
     "Midnight Frost"
    ],
    "since": "2026-12-03",
-   "slug": "womens/sentinel-jacket-0539"
+   "slug": "womens/sentinel-jacket-0539",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000010551": {
    "colours": [
@@ -4599,15 +4609,16 @@
    "low_d": "2026-12-03",
    "low_max": 245,
    "low_max_d": "2026-12-03",
-   "max": 245,
-   "min": 245,
+   "max": 350,
+   "min": 350,
    "name": "Solano Jacket Men's",
    "price": 350,
    "seen": [
     "Void"
    ],
    "since": "2026-12-03",
-   "slug": "mens/solano-jacket-0896"
+   "slug": "mens/solano-jacket-0896",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000010924": {
    "colours": [
@@ -4644,8 +4655,8 @@
    "low_d": "2026-12-03",
    "low_max": 560,
    "low_max_d": "2026-12-03",
-   "max": 560,
-   "min": 560,
+   "max": 700,
+   "min": 700,
    "name": "Alpha Jacket Men's",
    "price": 700,
    "seen": [
@@ -4653,7 +4664,8 @@
     "Larch / Dk Grey"
    ],
    "since": "2026-12-03",
-   "slug": "mens/alpha-jacket-0932"
+   "slug": "mens/alpha-jacket-0932",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000010939": {
    "colours": [
@@ -4668,8 +4680,8 @@
    "low_d": "2026-12-03",
    "low_max": 168,
    "low_max_d": "2026-12-03",
-   "max": 168,
-   "min": 168,
+   "max": 240,
+   "min": 240,
    "name": "Serratus Pant Men's",
    "price": 240,
    "seen": [
@@ -4677,7 +4689,8 @@
     "Void"
    ],
    "since": "2026-12-03",
-   "slug": "mens/serratous-pant-0939"
+   "slug": "mens/serratous-pant-0939",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000010941": {
    "colours": [
@@ -4713,15 +4726,16 @@
    "low_d": "2026-12-03",
    "low_max": 455,
    "low_max_d": "2026-12-03",
-   "max": 455,
-   "min": 455,
+   "max": 650,
+   "min": 650,
    "name": "Ralle Insulated Jacket Men's",
    "price": 650,
    "seen": [
     "Vitality"
    ],
    "since": "2026-12-03",
-   "slug": "mens/ralle-insulated-jacket-0952"
+   "slug": "mens/ralle-insulated-jacket-0952",
+   "up_since": "2026-12-15T17:43:41+00:00"
   },
   "X000011088": {
    "colours": [
