@@ -523,9 +523,10 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                 if not quiet:
                     cur["pushed_at"] = t
                 colour_img = ((d or {}).get("colour_img") or {}).get(gained[0].split("|", 1)[0])
+                n_colours = len({v["colour"] for v in (d or {}).get("variants") or []})
                 events.append({"t": t, "type": "watch_restock", "gained": gained, **base, "quiet": quiet,
                                "low": any(g in cur["low"] for g in gained),
-                               "img": colour_img or cur["img"]})
+                               "img": colour_img or cur["img"], "multi_colour": n_colours > 1})
             elif cur["a"] and prev.get("p") and cur["p"] and cur["p"] < prev["p"] - 0.005:
                 events.append({"t": t, "type": "watch_price", "old_price": prev["p"], **base})
             if prev.get("a") and not cur["a"]:

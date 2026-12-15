@@ -96,10 +96,11 @@ def sizes_text(keys: list[str]) -> str:
     for k in keys:
         colour, _, size = k.partition("|")
         by_colour[colour].append(size)
+    one_size = {"均码", "NA", "N/A", "OS", "O/S", "One Size", "ONE SIZE"}
+    if all(set(s) <= one_size for s in by_colour.values()):
+        return "、".join(by_colour)                     # 帽子等均码商品只写颜色（官网均码标成 NA）
     if len(by_colour) == 1:
         (colour, sizes), = by_colour.items()
-        if sizes == ["均码"]:
-            return colour
         return f"{'、'.join(sizes)}（{colour}）"
     return "；".join(f"{c}：{'、'.join(s)}" for c, s in by_colour.items())
 
@@ -306,6 +307,10 @@ def watch_push(ev: dict) -> Push:
     else:
         line1 = f"有货：{sizes_text(ev['avail'])}{low}"
     body = f"{line1}\n{price_text(ev['price'], None, ev.get('regular'))} · 关注：{ev['rule']}"
+    if ev["type"] == "watch_restock" and ev.get("multi_colour"):
+        # 商品页打开时默认是另一个颜色（往往卖完了），12-15 Bird Head Toque 就因此以为「又没了」
+        cols = "、".join(dict.fromkeys(g.split("|", 1)[0] for g in ev["gained"]))
+        body += f"\n👉 页面默认显示别的颜色，打开后要点选：{cols}"
     if (ev.get("age") or 0) >= 180:
         # 官网库存数据有 CDN 缓存，太旧时提醒一下，可能已经卖完
         body += f"\n（官网数据约 {round(ev['age'] / 60)} 分钟前，可能已售出）"
