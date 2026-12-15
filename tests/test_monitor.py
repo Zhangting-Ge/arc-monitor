@@ -982,3 +982,40 @@ def test_real_restock_is_critical_alert():
     restock = next(p for w, p in b.sent if w == "我" and "补货" in p.title)
     assert restock.level == "critical" and restock.call, (restock.level, restock.call)
     assert "库存紧张" not in restock.body
+
+
+def test_ghost_low_stock_not_pushed_again():
+    """12-15 Bird Head Toque Mongoose / Rune：官网显示「库存紧张」挂了一小时都没卖掉，加购物车提示
+    low inventory 买不了。这种假库存 24 小时内再冒出来不推；几分钟就卖掉的真库存（12-14 Cerium Jacket
+    22:12、22:32 两次）照推；多件有货照推。"""
+    from arcmon.config import WatchRule
+    from arcmon.monitor import quick_watch
+    M = "arcteryx.com"
+    slug = "mens/gamma-mx-hoody-8485"
+    key = (M, slug, "Black", "M")
+    cfg, sdir = _no_url_rules()
+    me = next(s for s in cfg.subscribers if s.name == "我")
+    me.watch = [WatchRule(name="假库存", sites=["main"], keywords=["Gamma MX Hoody"], gender="mens",
+                          colours=["Black"], sizes=["M"], rid="ghost")]
+    site = FakeSite()
+    site.stock_override[key] = "OutOfStock"
+    cfg, sdir, site, t = _baseline(cfg, sdir, site=site, runs=2)
+
+    def step(status, minutes):
+        site.stock_override[key] = status
+        st, b = State(sdir), Bark(dry_run=True)
+        quick_watch(cfg, st, site, b, now=t + timedelta(minutes=minutes))
+        st.save()
+        return [p for w, p in b.sent if w == "我" and "补货" in p.title]
+
+    assert len(step("LowStock", 2)) == 1           # 真库存：推
+    assert step("OutOfStock", 6) == []             # 4 分钟就卖掉了
+    assert len(step("LowStock", 30)) == 1          # 再补一件：照推（22:32 那种）
+    assert step("LowStock", 60) == []
+    assert step("OutOfStock", 90) == []            # 挂了一个小时才消失：假库存
+    assert step("LowStock", 120) == []             # 假库存又冒出来：不推
+    assert step("OutOfStock", 125) == []
+    loud = step("InStock", 150)                    # 真的多件有货：照推，而且是重要警告
+    assert len(loud) == 1 and loud[0].level == "critical", loud
+    assert step("OutOfStock", 200) == []
+    assert len(step("LowStock", 26 * 60)) == 1     # 过了 24 小时：再推

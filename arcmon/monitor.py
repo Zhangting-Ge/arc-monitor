@@ -31,6 +31,8 @@ PROMO_END_CONFIRM_MIN = 35  # 活动价回升要持续这么久才算结束（�
 PROMO_REANNOUNCE_HOURS = 48 # 活动结束后这么久内又「开始」，视为同一场活动，不再推送
 MISS_TO_REMOVE = 3          # 连续几次不在列表里才算下架
 BRIEF_GONE_HOURS = 6        # 下架不到这么久又回来，多半是数据抖动或短暂售罄，不推「重新上架」
+GHOST_MINUTES = 45           # 「库存紧张」挂了这么久才消失 → 判定为买不了的假库存
+GHOST_HOURS = 24             # 假库存在这么久内再冒出来不推送
 RESTOCK_QUIET_MINUTES = 20  # 同一件关注商品补货提醒后，这么久内又「卖空→补货」不再重复推送
                             # （原来是 3 小时：12-14 Cerium Jacket 黑 M 22:12 补货推了，22:32 又补货却被压下，没抢到）
 BANNER_SITES = ("outlet",)  # 监控首页横幅的站点
@@ -454,6 +456,27 @@ def _fetch_details(plan, clients, catalogs, failures, deadline, fresh: bool = Fa
     return fetched
 
 
+def _seed_low_history(state: State, site: str, slug: str, prev: dict, now: datetime, cache: dict) -> dict:
+    """旧状态没有假库存记录：从最近 24 小时的推送记录推算（只在升级后第一次用到）。"""
+    if "events" not in cache:
+        cache["events"] = [e for e in state.read_events(now - timedelta(hours=GHOST_HOURS))
+                           if e.get("type") in ("watch_restock", "watch_soldout")]
+    lows, ghost, since = {}, {}, {}
+    for e in cache["events"]:
+        if e.get("site") != site or e.get("slug") != slug:
+            continue
+        if e["type"] == "watch_restock" and e.get("low") and len(e.get("gained") or []) == 1:
+            since[e["gained"][0]] = e["t"]
+        elif e["type"] == "watch_soldout":
+            for g, t0 in since.items():
+                if datetime.fromisoformat(e["t"]) - datetime.fromisoformat(t0) >= timedelta(minutes=GHOST_MINUTES):
+                    ghost[g] = e["t"]
+            since = {}
+    for g in prev.get("low") or []:
+        lows[g] = since.get(g) or prev.get("obs") or now.isoformat(timespec="seconds")
+    return {"lows": lows, "ghost": ghost}
+
+
 def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                   new_ids: set, now: datetime, failures: dict, deadline: float,
                   prefetched: dict | None = None, budget: int | None = None):
@@ -465,6 +488,7 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
     events, initial = [], defaultdict(list)
     t = now.isoformat(timespec="seconds")
     stale_skipped = 0
+    seed_cache: dict = {}         # 旧状态里没有假库存记录时，从最近 24 小时的推送记录补上（只读一次）
     for rkey, (sub, rule, targets) in rule_targets.items():
         entry = state.watch.get(rkey) or {}
         items = dict(entry.get("items") or {})
@@ -497,6 +521,24 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                     "p": min((v["price"] for v in av if v["price"] is not None), default=None),
                     "r": max((v["regular"] for v in av if v["regular"] is not None), default=None),
                 }
+            # 假库存识别：「库存紧张」的颜色尺码从出现到消失的时长。真能买的最后一件几分钟就被抢走；
+            # 挂了很久都没人买走的（12-15 Bird Head Toque Mongoose / Rune 挂了一小时，加购物车提示
+            # 「due to low inventory」）是买不了的假库存，24 小时内它再冒出来就不推。
+            if prev is not None and "lows" not in prev:
+                prev = {**prev, **_seed_low_history(state, site, slug, prev, now, cache=seed_cache)}
+            lows = dict((prev or {}).get("lows") or {})        # 正在「库存紧张」的颜色尺码 → 出现时间
+            ghost_cut = (now - timedelta(hours=GHOST_HOURS)).isoformat(timespec="seconds")
+            ghost = {k: v for k, v in ((prev or {}).get("ghost") or {}).items() if v >= ghost_cut}
+            for g in list(lows):
+                if g not in cur["a"]:
+                    if now - datetime.fromisoformat(lows[g]) >= timedelta(minutes=GHOST_MINUTES):
+                        ghost[g] = t
+                    del lows[g]
+                elif g not in cur["low"]:
+                    del lows[g]                               # 变成正常有货了：是真库存
+            for g in cur["low"]:
+                lows.setdefault(g, t)
+            cur["lows"], cur["ghost"] = lows, ghost
             same = prev is not None and all(cur.get(k) == prev.get(k) for k in ("a", "low", "p"))
             if same and prev.get("obs"):
                 cur["obs"] = prev["obs"]                  # 没变化就不改时间，免得每次都改状态文件
@@ -520,6 +562,9 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                 # 最后几件库存时，加购/取消会让状态在有货、无货之间来回跳，几小时内只推一次
                 quiet = bool(prev.get("pushed_at")) and prev["pushed_at"] >= (
                     now - timedelta(minutes=RESTOCK_QUIET_MINUTES)).isoformat(timespec="seconds")
+                solid = any(g not in cur["low"] for g in gained)
+                if not solid and all(g in ghost for g in gained):
+                    quiet = True                              # 之前挂了很久都没卖掉的假库存又冒出来
                 if not quiet:
                     cur["pushed_at"] = t
                 first_colour = gained[0].split("|", 1)[0]
@@ -528,7 +573,7 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                 n_colours = len({v["colour"] for v in (d or {}).get("variants") or []})
                 ev = {"t": t, "type": "watch_restock", "gained": gained, **base, "quiet": quiet,
                       "low": any(g in cur["low"] for g in gained),
-                      "solid": any(g not in cur["low"] for g in gained),   # 至少有一个是正常有货
+                      "solid": solid,   # 至少有一个是正常有货
                       "img": colour_img or cur["img"], "multi_colour": n_colours > 1}
                 if colour_id:
                     ev["url"] = f"{base['url']}?colour={colour_id}"   # 点开推送直接是补货的颜色
