@@ -4,8 +4,10 @@
   "items": {
    "main:grotto-toque-0980": {
     "a": [],
+    "ghost": {},
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Solitude-Void-Front.jpg",
     "low": [],
+    "lows": {},
     "name": "Grotto Toque ",
     "p": null,
     "r": null,
@@ -25,8 +27,10 @@
   "items": {
    "main:mens/cerium-hoody-0521": {
     "a": [],
+    "ghost": {},
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Dark-Jade-Front-View.jpg",
     "low": [],
+    "lows": {},
     "name": "Cerium Hoody Men's",
     "p": null,
     "r": null,
@@ -46,8 +50,10 @@
   "items": {
    "main:mens/cerium-vest-0531": {
     "a": [],
+    "ghost": {},
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010531-Cerium-Vest-Ultima-Front-View.jpg",
     "low": [],
+    "lows": {},
     "name": "Cerium Vest Men's",
     "p": null,
     "r": null,
@@ -66,14 +72,24 @@
   "announced": true,
   "items": {
    "main:bird-head-toque": {
-    "a": [],
+    "a": [
+     "24K Black|NA"
+    ],
+    "ghost": {
+     "Mongoose / Rune|NA": "2026-12-15T15:55:12+00:00"
+    },
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Front.jpg",
-    "low": [],
+    "low": [
+     "24K Black|NA"
+    ],
+    "lows": {
+     "24K Black|NA": "2026-12-15T16:53:03+00:00"
+    },
     "name": "Bird Head Toque ",
-    "obs": "2026-12-15T15:55:12+00:00",
-    "p": null,
-    "pushed_at": "2026-12-15T14:55:01+00:00",
-    "r": null,
+    "obs": "2026-12-15T16:53:03+00:00",
+    "p": 60,
+    "pushed_at": "2026-12-15T16:53:03+00:00",
+    "r": 60,
     "site": "main",
     "slug": "bird-head-toque"
    }
@@ -90,8 +106,12 @@
   "items": {
    "main:mens/cerium-jacket-0579": {
     "a": [],
+    "ghost": {
+     "Black|M": "2026-12-14T22:42:32+00:00"
+    },
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010579-Cerium-Jacket-Black-Sapphire-Front-View.jpg",
     "low": [],
+    "lows": {},
     "name": "Cerium Jacket Men's",
     "p": null,
     "pushed_at": "2026-12-14T23:07:33+00:00",
