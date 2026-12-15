@@ -62,11 +62,6 @@ subscribers:
         gender: mens
         colours: [Black, Black Sapphire]
         sizes: [M]
-      - name: Cerium Vest M（黑 / 蓝黑）
-        keywords: [Cerium Vest]
-        gender: mens
-        colours: [Black, Black Sapphire]
-        sizes: [M]
       - name: Grotto Toque（Black / Void、Solitude / Void）
         keywords: [Grotto Toque]
         colours: [Black / Void, Solitude / Void]
