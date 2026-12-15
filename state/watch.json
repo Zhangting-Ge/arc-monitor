@@ -45,29 +45,6 @@
   "rule": "Cerium Hoody M（Dark Jade / 黑 / 蓝黑）",
   "sub": "我"
  },
- "我|69a6f2e121": {
-  "announced": true,
-  "items": {
-   "main:mens/cerium-vest-0531": {
-    "a": [],
-    "ghost": {},
-    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010531-Cerium-Vest-Ultima-Front-View.jpg",
-    "low": [],
-    "lows": {},
-    "name": "Cerium Vest Men's",
-    "p": null,
-    "r": null,
-    "site": "main",
-    "slug": "mens/cerium-vest-0531"
-   }
-  },
-  "ready_sites": [
-   "main",
-   "outlet"
-  ],
-  "rule": "Cerium Vest M（黑 / 蓝黑）",
-  "sub": "我"
- },
  "我|acb46bc2b7": {
   "announced": true,
   "items": {
