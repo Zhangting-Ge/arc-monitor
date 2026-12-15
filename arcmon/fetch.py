@@ -187,6 +187,8 @@ def norm_detail(page: dict) -> dict | None:
         "slug": p.get("slug"),
         "img": (p.get("mainImage") or {}).get("url"),
         "colour_img": colour_img,
+        # 商品页网址加 ?colour=<id> 打开时就选好这个颜色
+        "colour_ids": {lab: cid for cid, lab in colours.items() if lab and cid not in ("", "None")},
         "has_sizes": bool(sizes),
         "variants": variants,
     }

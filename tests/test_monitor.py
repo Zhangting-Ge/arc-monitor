@@ -280,7 +280,7 @@ def test_full_cycle():
     restock = [p for n, p in b4.sent if n == "我" and "补货了" in p.title]
     assert restock and restock[0].subtitle == "Gamma MX Hoody Men's", [p.title for _, p in b4.sent]
     assert restock[0].level == "timeSensitive" and "M（Black） 有货了（库存紧张）" in restock[0].body, restock[0].body
-    assert restock[0].url == "https://arcteryx.com/de/en/shop/mens/gamma-mx-hoody-8485"
+    assert restock[0].url.startswith("https://arcteryx.com/de/en/shop/mens/gamma-mx-hoody-8485?colour=")
 
     # ---- 第 5 次：连续第三次不在列表 → 确认下架 ----
     run(cfg, State(sdir), site, Bark(dry_run=True), now=t0 + timedelta(minutes=40))
@@ -868,6 +868,9 @@ def test_quick_watch_catches_restock_between_runs():
     titles = [p.title for w, p in b.sent if w == "我"]
     assert n >= 1 and any("补货" in x for x in titles), titles
     assert "（库存紧张）" in "\n".join(p.body for w, p in b.sent)
+    restock = next(p for w, p in b.sent if "补货" in p.title)
+    assert "?colour=" in restock.url, restock.url                           # 点开推送直接是补货的颜色
+    assert "已选好颜色 Black" in restock.body or "已选好 Black" in restock.body, restock.body
     assert not any("getProductListingPage" in u for u in site.requests)       # 不抓列表，只抓详情
     assert sum("/_next/data/" in u for u in site.requests) <= 6           # 只有关注清单的几个商品
     sent = _pushes_after(cfg, sdir, site, t + timedelta(minutes=10))

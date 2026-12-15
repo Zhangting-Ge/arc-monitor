@@ -312,8 +312,14 @@ def watch_push(ev: dict) -> Push:
         body += "\n⚠️ 库存紧张通常只剩 1 件，官网实时库存可能已售出"
     if ev["type"] == "watch_restock" and ev.get("multi_colour"):
         # 商品页打开时默认是另一个颜色（往往卖完了），12-15 Bird Head Toque 就因此以为「又没了」
-        cols = "、".join(dict.fromkeys(g.split("|", 1)[0] for g in ev["gained"]))
-        body += f"\n👉 页面默认显示别的颜色，打开后要点选：{cols}"
+        cols = list(dict.fromkeys(g.split("|", 1)[0] for g in ev["gained"]))
+        preset = ev.get("colour_preset")
+        if preset and cols == [preset]:
+            body += f"\n👉 点开已选好颜色 {preset}，直接选尺码下单"
+        elif preset:
+            body += f"\n👉 点开已选好 {preset}，另外有货：{'、'.join(c for c in cols if c != preset)}"
+        else:
+            body += f"\n👉 页面默认显示别的颜色，打开后要点选：{'、'.join(cols)}"
     if (ev.get("age") or 0) >= 180:
         # 官网库存数据有 CDN 缓存，太旧时提醒一下，可能已经卖完
         body += f"\n（官网数据约 {round(ev['age'] / 60)} 分钟前，可能已售出）"

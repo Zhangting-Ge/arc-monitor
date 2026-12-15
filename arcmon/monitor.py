@@ -522,11 +522,17 @@ def process_watch(cfg: Config, state: State, clients: dict, catalogs: dict,
                     now - timedelta(minutes=RESTOCK_QUIET_MINUTES)).isoformat(timespec="seconds")
                 if not quiet:
                     cur["pushed_at"] = t
-                colour_img = ((d or {}).get("colour_img") or {}).get(gained[0].split("|", 1)[0])
+                first_colour = gained[0].split("|", 1)[0]
+                colour_img = ((d or {}).get("colour_img") or {}).get(first_colour)
+                colour_id = ((d or {}).get("colour_ids") or {}).get(first_colour)
                 n_colours = len({v["colour"] for v in (d or {}).get("variants") or []})
-                events.append({"t": t, "type": "watch_restock", "gained": gained, **base, "quiet": quiet,
-                               "low": any(g in cur["low"] for g in gained),
-                               "img": colour_img or cur["img"], "multi_colour": n_colours > 1})
+                ev = {"t": t, "type": "watch_restock", "gained": gained, **base, "quiet": quiet,
+                      "low": any(g in cur["low"] for g in gained),
+                      "img": colour_img or cur["img"], "multi_colour": n_colours > 1}
+                if colour_id:
+                    ev["url"] = f"{base['url']}?colour={colour_id}"   # 点开推送直接是补货的颜色
+                    ev["colour_preset"] = first_colour
+                events.append(ev)
             elif cur["a"] and prev.get("p") and cur["p"] and cur["p"] < prev["p"] - 0.005:
                 events.append({"t": t, "type": "watch_price", "old_price": prev["p"], **base})
             if prev.get("a") and not cur["a"]:
