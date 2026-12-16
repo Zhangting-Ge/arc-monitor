@@ -26,15 +26,22 @@
   "announced": true,
   "items": {
    "main:mens/cerium-hoody-0521": {
-    "a": [],
+    "a": [
+     "Mongoose|M"
+    ],
     "ghost": {},
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Dark-Jade-Front-View.jpg",
-    "low": [],
-    "lows": {},
+    "low": [
+     "Mongoose|M"
+    ],
+    "lows": {
+     "Mongoose|M": "2026-12-16T15:55:18+00:00"
+    },
     "name": "Cerium Hoody Men's",
-    "obs": "2026-12-15T21:54:42+00:00",
-    "p": null,
-    "r": null,
+    "obs": "2026-12-16T15:55:18+00:00",
+    "p": 400,
+    "pushed_at": "2026-12-16T15:55:18+00:00",
+    "r": 400,
     "site": "main",
     "slug": "mens/cerium-hoody-0521"
    }
@@ -52,8 +59,7 @@
    "main:bird-head-toque": {
     "a": [],
     "ghost": {
-     "24K Black|NA": "2026-12-15T17:46:47+00:00",
-     "Mongoose / Rune|NA": "2026-12-15T15:55:12+00:00"
+     "24K Black|NA": "2026-12-15T17:46:47+00:00"
     },
     "img": "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Front.jpg",
     "low": [],
