@@ -1019,3 +1019,20 @@ def test_ghost_low_stock_not_pushed_again():
     assert len(loud) == 1 and loud[0].level == "critical", loud
     assert step("OutOfStock", 200) == []
     assert len(step("LowStock", 26 * 60)) == 1     # 过了 24 小时：再推
+
+
+def test_loop_runs_once_without_watch_list():
+    """关注清单为空时不持续运行，只完整检查一次。"""
+    import arcmon.monitor as m
+    cfg, sdir = _no_url_rules()
+    for sub in cfg.subscribers:
+        sub.watch = []
+    calls = []
+    orig = m.run
+    m.run = lambda *a, **k: calls.append("full")
+    try:
+        n = m.run_loop(cfg, State(sdir), None, Bark(dry_run=True), minutes=50,
+                       clock=lambda: 0.0, sleep=lambda s: (_ for _ in ()).throw(AssertionError("不应等待")))
+    finally:
+        m.run = orig
+    assert n == 1 and calls == ["full"]

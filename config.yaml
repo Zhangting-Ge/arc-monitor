@@ -51,22 +51,9 @@ subscribers:
     #     colours: [Black]
     #     sizes: [S]
     # 正价站和奥莱都盯；有货（新出现）、补货、降价都推送，专注模式下也会弹
-    watch:
-      - name: Cerium Hoody M（Dark Jade 最想要 / Mongoose / 黑 / 蓝黑）
-        keywords: [Cerium Hoody]
-        gender: mens
-        colours: [Dark Jade, Mongoose, Black, Black Sapphire]
-        sizes: [M]
-      - name: Cerium Jacket M（黑 / 蓝黑）
-        keywords: [Cerium Jacket]
-        gender: mens
-        colours: [Black, Black Sapphire]
-        sizes: [M]
-      - name: Grotto Toque（Black / Void、Solitude / Void）
-        keywords: [Grotto Toque]
-        colours: [Black / Void, Solitude / Void]
-      - name: Bird Head Toque（所有颜色）
-        keywords: [Bird Head Toque]
+    # 关注清单（12-16 清空：这一轮已经买好了）。以后要盯某件，照下面「规则字段说明」加回来，
+    # 有关注清单时任务会自动持续运行、每分钟查一次；清单为空时每 10 分钟完整检查一次就结束。
+    watch: []
 
   # ---------------- 朋友：去掉下面每行开头的 "# " 启用，并添加同名 Secret ----------------
   # - name: 朋友A

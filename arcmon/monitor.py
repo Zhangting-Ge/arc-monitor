@@ -853,11 +853,12 @@ def run_loop(cfg: Config, state: State, http, bark: Bark, minutes: float = 0,
     现在一个任务连续跑 50 分钟，下一个任务排队等着接班，空档只剩任务启动的一分钟左右。
     """
     start = clock()
-    if minutes <= 0:
+    step = cfg.quick_watch_minutes * 60 if any(sub.watch for sub in cfg.subscribers) else 0
+    if minutes <= 0 or not step:
+        # 没有关注清单就不需要持续运行：上新、降价每 10 分钟由新任务完整检查一次就够了，也少占 GitHub 资源
         run(cfg, state, http, bark)
         return 1
     end = start + minutes * 60
-    step = cfg.quick_watch_minutes * 60 if any(sub.watch for sub in cfg.subscribers) else 0
     full_step = full_every * 60
     next_full, next_watch, fulls = start, start + step, 0
     while True:
