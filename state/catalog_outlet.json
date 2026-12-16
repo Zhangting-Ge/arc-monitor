@@ -1588,8 +1588,8 @@
    "low_d": "2026-12-03",
    "low_max": 125,
    "low_max_d": "2026-12-16",
-   "max": 175,
-   "min": 175,
+   "max": 125,
+   "min": 125,
    "name": "Vertex Alpine GTX Shoe Men's",
    "price": 250,
    "seen": [
@@ -1896,8 +1896,8 @@
    "low_d": "2026-12-16",
    "low_max": 110,
    "low_max_d": "2026-12-16",
-   "max": 154,
-   "min": 154,
+   "max": 110,
+   "min": 110,
    "name": "Konseal GTX Shoe Men's",
    "price": 220,
    "seen": [
@@ -2488,8 +2488,8 @@
    "low_d": "2026-12-16",
    "low_max": 70,
    "low_max_d": "2026-12-16",
-   "max": 98,
-   "min": 84,
+   "max": 70,
+   "min": 70,
    "name": "Kragg Shoe Men's",
    "price": 140,
    "seen": [
