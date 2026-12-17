@@ -1826,8 +1826,8 @@
    "low_d": "2026-11-23",
    "low_max": 86.4,
    "low_max_d": "2026-11-27",
-   "max": 108,
-   "min": 108,
+   "max": 90,
+   "min": 90,
    "name": "Vertex Speed Low Shoe Women's",
    "price": 180,
    "seen": [
@@ -1930,6 +1930,8 @@
   },
   "X000009835": {
    "colours": [
+    "Black/Arctic Silk",
+    "Black/Black",
     "Dynasty/Dynasty",
     "Lt Forage/Lt Forage"
    ],
@@ -2286,12 +2288,14 @@
   },
   "X000009967": {
    "colours": [
+    "Black/Arctic Silk",
+    "Black/Black",
     "Mars/Mars",
     "Sour Cherry/Sour Cherry"
    ],
    "gender": "womens",
    "id": "X000009967",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Norvan-4-Nivalis-Shoe-W-Mars-Mars.jpg",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Norvan-4-Nivalis-Shoe-W-Black-Arctic-Silk.jpg",
    "is_new": false,
    "low": 100,
    "low_d": "2026-11-23",
@@ -2323,8 +2327,8 @@
    "low_d": "2026-12-17",
    "low_max": 95,
    "low_max_d": "2026-12-17",
-   "max": 133,
-   "min": 133,
+   "max": 95,
+   "min": 95,
    "name": "Konseal Shoe Women's",
    "price": 190,
    "seen": [
@@ -2347,8 +2351,8 @@
    "low_d": "2026-12-17",
    "low_max": 110,
    "low_max_d": "2026-12-17",
-   "max": 154,
-   "min": 154,
+   "max": 110,
+   "min": 110,
    "name": "Konseal GTX Shoe Women's",
    "price": 220,
    "seen": [
@@ -2393,8 +2397,8 @@
    "low_d": "2026-11-23",
    "low_max": 96,
    "low_max_d": "2026-11-27",
-   "max": 120,
-   "min": 120,
+   "max": 100,
+   "min": 100,
    "name": "Kopec Mid GTX Boot Women's",
    "price": 200,
    "seen": [
@@ -2523,8 +2527,8 @@
    "low_d": "2026-12-17",
    "low_max": 70,
    "low_max_d": "2026-12-17",
-   "max": 98,
-   "min": 98,
+   "max": 70,
+   "min": 70,
    "name": "Kragg Shoe Women's",
    "price": 140,
    "seen": [
@@ -2660,8 +2664,8 @@
    "low_d": "2026-12-17",
    "low_max": 110,
    "low_max_d": "2026-12-17",
-   "max": 154,
-   "min": 154,
+   "max": 110,
+   "min": 110,
    "name": "Sylan 2 Shoe Women's",
    "price": 220,
    "seen": [
@@ -3836,9 +3840,18 @@
   },
   "X000010398": {
    "colours": [
+    "Atmos/Solitude",
     "Black/Arctic Silk",
+    "Black/Graphite",
+    "Dk Mongoose/Tatsu",
+    "Dk Stratus/Lt Stratus",
+    "Fogstone/Neptune",
+    "Lt Bracken/Oakmoss",
     "Lt Mantis/Mid Mantis",
-    "Moondrop CT/Moondrop DL"
+    "Luminary/Carotene",
+    "Moondrop CT/Moondrop DL",
+    "Rune/Void LT",
+    "Solaris/Dynasty"
    ],
    "gender": "mens",
    "id": "X000010398",
@@ -3904,20 +3917,28 @@
   },
   "X000010400": {
    "colours": [
+    "Atmos/Solitude",
+    "Black/Graphite",
     "Dk Stratus/Lt Stratus",
+    "Flicker/Lumos",
+    "Kasumi/Moondrop Grey",
     "Mallow/Moondrop CT",
+    "Pink Aura/Fruit Punch",
+    "Rune/Void LT",
+    "SL Forage/Fogstone",
+    "SL Larch/Lt Bracken",
     "Shincha/Habitat"
    ],
    "gender": "womens",
    "id": "X000010400",
-   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-LD-4-Shoe-W-Dk-Stratus-Lt-Stratus.jpg",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Norvan-LD-4-Shoe-W-Rune-Void-LT.jpg",
    "is_new": false,
    "low": 85,
    "low_d": "2026-12-17",
    "low_max": 85,
    "low_max_d": "2026-12-17",
-   "max": 119,
-   "min": 119,
+   "max": 85,
+   "min": 85,
    "name": "Norvan LD 4 Shoe Women's",
    "price": 170,
    "seen": [
@@ -4097,8 +4118,8 @@
    "low_d": "2026-12-17",
    "low_max": 70,
    "low_max_d": "2026-12-17",
-   "max": 98,
-   "min": 98,
+   "max": 70,
+   "min": 70,
    "name": "Kragg Aura Shoe Women's",
    "price": 140,
    "seen": [
