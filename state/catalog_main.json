@@ -4166,6 +4166,7 @@
    "low_max_d": "2026-12-04",
    "max": 500,
    "min": 500,
+   "miss": 1,
    "name": "Alpha SL Jacket Men's",
    "price": 500,
    "seen": [
