@@ -3741,7 +3741,6 @@
    "low_max_d": "2026-12-04",
    "max": 70,
    "min": 70,
-   "miss": 1,
    "name": "Norvan Tank Women's",
    "price": 70,
    "seen": [
@@ -4088,7 +4087,7 @@
    ],
    "gender": "mens",
    "id": "X000010282",
-   "img": "https://images.arcteryx.com/S27/1350x1710/Atom-SL-Jacket-Black.jpg",
+   "img": "https://images.arcteryx.com/S26/1350x1710/Atom-SL-Jacket-Black.jpg",
    "is_new": false,
    "low": 240,
    "low_d": "2026-12-04",
