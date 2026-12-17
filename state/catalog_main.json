@@ -3058,7 +3058,7 @@
    "low_max_d": "2026-12-04",
    "max": 1500,
    "min": 1500,
-   "miss": 1,
+   "miss": 2,
    "name": "Micon LiTRIC™ 16 Avalanche Airbag",
    "price": 1500,
    "seen": [
@@ -3107,7 +3107,7 @@
    "low_max_d": "2026-12-04",
    "max": 1600,
    "min": 1600,
-   "miss": 1,
+   "miss": 2,
    "name": "Micon LiTRIC™ 32 Avalanche Airbag",
    "price": 1600,
    "seen": [
@@ -3133,7 +3133,7 @@
    "low_max_d": "2026-12-04",
    "max": 1650,
    "min": 1650,
-   "miss": 1,
+   "miss": 2,
    "name": "Micon LiTRIC™ 42 Avalanche Airbag",
    "price": 1650,
    "seen": [
