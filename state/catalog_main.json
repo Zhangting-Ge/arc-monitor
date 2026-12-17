@@ -3043,32 +3043,6 @@
    "slug": "womens/konseal-gtx-shoe-9972",
    "up_since": "2026-12-04T18:02:33+00:00"
   },
-  "X000009977": {
-   "colours": [
-    "Black",
-    "Euphoria"
-   ],
-   "gender": "unisex",
-   "id": "X000009977",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Micon-LiTRIC-16-Backpack-Euphoria.jpg",
-   "is_new": false,
-   "low": 1500,
-   "low_d": "2026-12-04",
-   "low_max": 1500,
-   "low_max_d": "2026-12-04",
-   "max": 1500,
-   "min": 1500,
-   "miss": 2,
-   "name": "Micon LiTRIC™ 16 Avalanche Airbag",
-   "price": 1500,
-   "seen": [
-    "Black",
-    "Euphoria"
-   ],
-   "since": "2026-12-04",
-   "slug": "micon-litric-16-avalanche-airbag-9977",
-   "up_since": "2026-12-04T18:02:33+00:00"
-  },
   "X000009982": {
    "colours": [
     "Black / Mantis"
@@ -3090,58 +3064,6 @@
    ],
    "since": "2026-12-04",
    "slug": "lithos-sl-harness-9982",
-   "up_since": "2026-12-04T18:02:33+00:00"
-  },
-  "X000009987": {
-   "colours": [
-    "Black",
-    "Euphoria"
-   ],
-   "gender": "unisex",
-   "id": "X000009987",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Micon-LiTRIC-32-Backpack-Euphoria.jpg",
-   "is_new": false,
-   "low": 1600,
-   "low_d": "2026-12-04",
-   "low_max": 1600,
-   "low_max_d": "2026-12-04",
-   "max": 1600,
-   "min": 1600,
-   "miss": 2,
-   "name": "Micon LiTRIC™ 32 Avalanche Airbag",
-   "price": 1600,
-   "seen": [
-    "Black",
-    "Euphoria"
-   ],
-   "since": "2026-12-04",
-   "slug": "micon-litric-32-avalanche-airbag-9987",
-   "up_since": "2026-12-04T18:02:33+00:00"
-  },
-  "X000009988": {
-   "colours": [
-    "Black",
-    "Euphoria"
-   ],
-   "gender": "unisex",
-   "id": "X000009988",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Micon-LiTRIC-42-Backpack-Black.jpg",
-   "is_new": false,
-   "low": 1650,
-   "low_d": "2026-12-04",
-   "low_max": 1650,
-   "low_max_d": "2026-12-04",
-   "max": 1650,
-   "min": 1650,
-   "miss": 2,
-   "name": "Micon LiTRIC™ 42 Avalanche Airbag",
-   "price": 1650,
-   "seen": [
-    "Black",
-    "Euphoria"
-   ],
-   "since": "2026-12-04",
-   "slug": "micon-litric-42-avalanche-airbag-9988",
    "up_since": "2026-12-04T18:02:33+00:00"
   },
   "X000009990": {
@@ -9174,5 +9096,87 @@
    "up_since": "2026-12-04T18:02:33+00:00"
   }
  },
- "removed": {}
+ "removed": {
+  "X000009977": {
+   "colours": [
+    "Black",
+    "Euphoria"
+   ],
+   "gender": "unisex",
+   "id": "X000009977",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Micon-LiTRIC-16-Backpack-Euphoria.jpg",
+   "is_new": false,
+   "low": 1500,
+   "low_d": "2026-12-04",
+   "low_max": 1500,
+   "low_max_d": "2026-12-04",
+   "max": 1500,
+   "min": 1500,
+   "name": "Micon LiTRIC™ 16 Avalanche Airbag",
+   "price": 1500,
+   "removed": "2026-12-17",
+   "removed_at": "2026-12-17T18:02:33+00:00",
+   "seen": [
+    "Black",
+    "Euphoria"
+   ],
+   "since": "2026-12-04",
+   "slug": "micon-litric-16-avalanche-airbag-9977",
+   "up_since": "2026-12-04T18:02:33+00:00"
+  },
+  "X000009987": {
+   "colours": [
+    "Black",
+    "Euphoria"
+   ],
+   "gender": "unisex",
+   "id": "X000009987",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Micon-LiTRIC-32-Backpack-Euphoria.jpg",
+   "is_new": false,
+   "low": 1600,
+   "low_d": "2026-12-04",
+   "low_max": 1600,
+   "low_max_d": "2026-12-04",
+   "max": 1600,
+   "min": 1600,
+   "name": "Micon LiTRIC™ 32 Avalanche Airbag",
+   "price": 1600,
+   "removed": "2026-12-17",
+   "removed_at": "2026-12-17T18:02:33+00:00",
+   "seen": [
+    "Black",
+    "Euphoria"
+   ],
+   "since": "2026-12-04",
+   "slug": "micon-litric-32-avalanche-airbag-9987",
+   "up_since": "2026-12-04T18:02:33+00:00"
+  },
+  "X000009988": {
+   "colours": [
+    "Black",
+    "Euphoria"
+   ],
+   "gender": "unisex",
+   "id": "X000009988",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Micon-LiTRIC-42-Backpack-Black.jpg",
+   "is_new": false,
+   "low": 1650,
+   "low_d": "2026-12-04",
+   "low_max": 1650,
+   "low_max_d": "2026-12-04",
+   "max": 1650,
+   "min": 1650,
+   "name": "Micon LiTRIC™ 42 Avalanche Airbag",
+   "price": 1650,
+   "removed": "2026-12-17",
+   "removed_at": "2026-12-17T18:02:33+00:00",
+   "seen": [
+    "Black",
+    "Euphoria"
+   ],
+   "since": "2026-12-04",
+   "slug": "micon-litric-42-avalanche-airbag-9988",
+   "up_since": "2026-12-04T18:02:33+00:00"
+  }
+ }
 }
