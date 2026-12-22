@@ -3066,32 +3066,6 @@
    "slug": "lithos-sl-harness-9982",
    "up_since": "2026-12-04T18:02:33+00:00"
   },
-  "X000009990": {
-   "colours": [
-    "Black",
-    "Lt Renegade"
-   ],
-   "gender": "womens",
-   "id": "X000009990",
-   "img": "https://images.arcteryx.com/F26/1350x1710/Alpha-SV-Jacket-W-Black.jpg",
-   "is_new": false,
-   "low": 900,
-   "low_d": "2026-12-22",
-   "low_max": 900,
-   "low_max_d": "2026-12-22",
-   "max": 900,
-   "min": 900,
-   "miss": 2,
-   "name": "Alpha SV Jacket Women's",
-   "price": 900,
-   "seen": [
-    "Black",
-    "Lt Renegade"
-   ],
-   "since": "2026-12-04",
-   "slug": "womens/alpha-sv-jacket-9990",
-   "up_since": "2026-12-21T23:42:36+00:00"
-  },
   "X000010023": {
    "colours": [
     "Atmos/Lt Rune",
@@ -9178,6 +9152,33 @@
    "since": "2026-12-04",
    "slug": "micon-litric-42-avalanche-airbag-9988",
    "up_since": "2026-12-04T18:02:33+00:00"
+  },
+  "X000009990": {
+   "colours": [
+    "Black",
+    "Lt Renegade"
+   ],
+   "gender": "womens",
+   "id": "X000009990",
+   "img": "https://images.arcteryx.com/F26/1350x1710/Alpha-SV-Jacket-W-Black.jpg",
+   "is_new": false,
+   "low": 900,
+   "low_d": "2026-12-22",
+   "low_max": 900,
+   "low_max_d": "2026-12-22",
+   "max": 900,
+   "min": 900,
+   "name": "Alpha SV Jacket Women's",
+   "price": 900,
+   "removed": "2026-12-22",
+   "removed_at": "2026-12-22T15:02:39+00:00",
+   "seen": [
+    "Black",
+    "Lt Renegade"
+   ],
+   "since": "2026-12-04",
+   "slug": "womens/alpha-sv-jacket-9990",
+   "up_since": "2026-12-21T23:42:36+00:00"
   }
  }
 }
