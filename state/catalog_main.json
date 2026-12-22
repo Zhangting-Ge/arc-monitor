@@ -3081,6 +3081,7 @@
    "low_max_d": "2026-12-22",
    "max": 900,
    "min": 900,
+   "miss": 1,
    "name": "Alpha SV Jacket Women's",
    "price": 900,
    "seen": [
