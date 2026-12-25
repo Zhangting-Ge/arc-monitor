@@ -679,6 +679,7 @@
    "low_max_d": "2026-12-04",
    "max": 180,
    "min": 180,
+   "miss": 1,
    "name": "Cronin Cotton Overshirt Men's",
    "price": 180,
    "seen": [
