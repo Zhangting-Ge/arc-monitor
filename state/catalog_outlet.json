@@ -689,6 +689,7 @@
    "low_max_d": "2026-12-03",
    "max": 375,
    "min": 375,
+   "miss": 1,
    "name": "Liatris Long Coat Women's",
    "price": 750,
    "seen": [
@@ -2084,6 +2085,7 @@
    "low_max_d": "2026-12-03",
    "max": 375,
    "min": 375,
+   "miss": 1,
    "name": "Alpha SV Bib Pant Men's",
    "price": 750,
    "seen": [
@@ -3573,7 +3575,6 @@
   },
   "X000010344": {
    "colours": [
-    "Alpine Blue / Dk Strat",
     "Black"
    ],
    "gender": "mens",
@@ -4190,6 +4191,7 @@
    "low_max_d": "2026-12-15",
    "max": 375,
    "min": 375,
+   "miss": 1,
    "name": "Sabre Jacket Men's",
    "price": 750,
    "seen": [
