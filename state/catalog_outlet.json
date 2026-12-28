@@ -675,29 +675,6 @@
    "since": "2026-11-20",
    "slug": "womens/beta-coat-9096"
   },
-  "X000009097": {
-   "colours": [
-    "Black"
-   ],
-   "gender": "womens",
-   "id": "X000009097",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Liatris-Long-Coat-W-Black.jpg",
-   "is_new": false,
-   "low": 375,
-   "low_d": "2026-12-03",
-   "low_max": 375,
-   "low_max_d": "2026-12-03",
-   "max": 375,
-   "min": 375,
-   "miss": 2,
-   "name": "Liatris Long Coat Women's",
-   "price": 750,
-   "seen": [
-    "Black"
-   ],
-   "since": "2026-12-03",
-   "slug": "womens/liatris-long-coat-9097"
-  },
   "X000009110": {
    "colours": [
     "Black"
@@ -2070,29 +2047,6 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/alpha-jacket-9898"
-  },
-  "X000009900": {
-   "colours": [
-    "Dynasty"
-   ],
-   "gender": "mens",
-   "id": "X000009900",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Alpha-SV-Bib-Pant-Dynasty.jpg",
-   "is_new": false,
-   "low": 375,
-   "low_d": "2026-12-03",
-   "low_max": 375,
-   "low_max_d": "2026-12-03",
-   "max": 375,
-   "min": 375,
-   "miss": 2,
-   "name": "Alpha SV Bib Pant Men's",
-   "price": 750,
-   "seen": [
-    "Dynasty"
-   ],
-   "since": "2026-12-03",
-   "slug": "mens/alpha-sv-bib-pant-9900"
   },
   "X000009926": {
    "colours": [
@@ -4177,30 +4131,6 @@
    "since": "2026-11-20",
    "slug": "mens/beta-jacket-0511"
   },
-  "X000010536": {
-   "colours": [
-    "Azalea / Forage"
-   ],
-   "gender": "mens",
-   "id": "X000010536",
-   "img": "https://images.arcteryx.com/F25/1350x1710/Sabre-Jacket-Azalea-Forage.jpg",
-   "is_new": false,
-   "low": 375,
-   "low_d": "2026-12-03",
-   "low_max": 375,
-   "low_max_d": "2026-12-15",
-   "max": 375,
-   "min": 375,
-   "miss": 2,
-   "name": "Sabre Jacket Men's",
-   "price": 750,
-   "seen": [
-    "Azalea / Forage",
-    "Vitality / Black Sapphire"
-   ],
-   "since": "2026-12-03",
-   "slug": "mens/sabre-jacket-0536"
-  },
   "X000010551": {
    "colours": [
     "Black",
@@ -4997,6 +4927,30 @@
    "since": "2026-11-20",
    "slug": "womens/satoro-sl-merino-wool-crew-neck-ls-9046"
   },
+  "X000009097": {
+   "colours": [
+    "Black"
+   ],
+   "gender": "womens",
+   "id": "X000009097",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Liatris-Long-Coat-W-Black.jpg",
+   "is_new": false,
+   "low": 375,
+   "low_d": "2026-12-03",
+   "low_max": 375,
+   "low_max_d": "2026-12-03",
+   "max": 375,
+   "min": 375,
+   "name": "Liatris Long Coat Women's",
+   "price": 750,
+   "removed": "2026-12-28",
+   "removed_at": "2026-12-28T18:12:35+00:00",
+   "seen": [
+    "Black"
+   ],
+   "since": "2026-12-03",
+   "slug": "womens/liatris-long-coat-9097"
+  },
   "X000009106": {
    "colours": [
     "Black"
@@ -5517,6 +5471,30 @@
    ],
    "since": "2026-11-20",
    "slug": "mens/alpha-sv-jacket-9899"
+  },
+  "X000009900": {
+   "colours": [
+    "Dynasty"
+   ],
+   "gender": "mens",
+   "id": "X000009900",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Alpha-SV-Bib-Pant-Dynasty.jpg",
+   "is_new": false,
+   "low": 375,
+   "low_d": "2026-12-03",
+   "low_max": 375,
+   "low_max_d": "2026-12-03",
+   "max": 375,
+   "min": 375,
+   "name": "Alpha SV Bib Pant Men's",
+   "price": 750,
+   "removed": "2026-12-28",
+   "removed_at": "2026-12-28T18:12:35+00:00",
+   "seen": [
+    "Dynasty"
+   ],
+   "since": "2026-12-03",
+   "slug": "mens/alpha-sv-bib-pant-9900"
   },
   "X000009905": {
    "colours": [
@@ -6158,6 +6136,31 @@
    ],
    "since": "2026-11-20",
    "slug": "womens/rho-zip-neck-0535"
+  },
+  "X000010536": {
+   "colours": [
+    "Azalea / Forage"
+   ],
+   "gender": "mens",
+   "id": "X000010536",
+   "img": "https://images.arcteryx.com/F25/1350x1710/Sabre-Jacket-Azalea-Forage.jpg",
+   "is_new": false,
+   "low": 375,
+   "low_d": "2026-12-03",
+   "low_max": 375,
+   "low_max_d": "2026-12-15",
+   "max": 375,
+   "min": 375,
+   "name": "Sabre Jacket Men's",
+   "price": 750,
+   "removed": "2026-12-28",
+   "removed_at": "2026-12-28T18:12:35+00:00",
+   "seen": [
+    "Azalea / Forage",
+    "Vitality / Black Sapphire"
+   ],
+   "since": "2026-12-03",
+   "slug": "mens/sabre-jacket-0536"
   },
   "X000010539": {
    "colours": [
