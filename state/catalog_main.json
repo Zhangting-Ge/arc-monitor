@@ -1405,6 +1405,7 @@
    "low_max_d": "2026-12-04",
    "max": 450,
    "min": 450,
+   "miss": 1,
    "name": "Norvan Jacket Women's",
    "price": 450,
    "seen": [
